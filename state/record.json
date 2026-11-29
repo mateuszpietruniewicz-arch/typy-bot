@@ -10983,7 +10983,9 @@
      "odds": 1.27,
      "fair": 1.37,
      "min_sts": 1.56,
-     "edge": -0.0714
+     "edge": -0.0714,
+     "result": "1:0",
+     "won": true
     },
     {
      "match_id": "LIGUE1:2026-11-29:toulouse-rennes",
@@ -11053,7 +11055,9 @@
      "odds": 1.23,
      "fair": 1.32,
      "min_sts": 1.5,
-     "edge": -0.0738
+     "edge": -0.0738,
+     "result": "0:2",
+     "won": true
     }
    ],
    "odds": 43.59,
@@ -11107,7 +11111,9 @@
      "odds": 1.87,
      "fair": 1.99,
      "min_sts": 2.26,
-     "edge": -0.0609
+     "edge": -0.0609,
+     "result": "0:2",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-11-29:sociedad-sevilla",
@@ -11163,7 +11169,9 @@
      "odds": 2.09,
      "fair": 2.23,
      "min_sts": 2.54,
-     "edge": -0.0651
+     "edge": -0.0651,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-11-29:hoffenheim-augsburg",
@@ -11183,7 +11191,8 @@
    "odds": 261.05,
    "p": 0.002327327064030118,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-11-29T18:11:06.224998+00:00"
   },
   {
    "uid": "2026-11-29:D3",
@@ -11203,7 +11212,9 @@
      "odds": 2.11,
      "fair": 2.29,
      "min_sts": 2.6,
-     "edge": -0.0755
+     "edge": -0.0755,
+     "result": "1:0",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-11-29:valencia-osasuna",
@@ -11217,7 +11228,9 @@
      "odds": 2.09,
      "fair": 2.23,
      "min_sts": 2.54,
-     "edge": -0.0651
+     "edge": -0.0651,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "EKSTRA:2026-11-29:lech-pogon_szczecin",
@@ -11245,7 +11258,9 @@
      "odds": 1.69,
      "fair": 1.78,
      "min_sts": 2.03,
-     "edge": -0.0551
+     "edge": -0.0551,
+     "result": "0:0",
+     "won": false
     },
     {
      "match_id": "LIGUE1:2026-11-29:auxerre-marseille",
@@ -11259,7 +11274,9 @@
      "odds": 1.87,
      "fair": 1.99,
      "min_sts": 2.26,
-     "edge": -0.0609
+     "edge": -0.0609,
+     "result": "0:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-11-29:crystal_palace-hull",
@@ -11315,7 +11332,9 @@
      "odds": 2.51,
      "fair": 2.71,
      "min_sts": 3.08,
-     "edge": -0.0737
+     "edge": -0.0737,
+     "result": "2:2",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-11-29:la_coruna-barcelona",
@@ -11329,7 +11348,9 @@
      "odds": 1.16,
      "fair": 1.24,
      "min_sts": 1.41,
-     "edge": -0.0633
+     "edge": -0.0633,
+     "result": "1:5",
+     "won": true
     },
     {
      "match_id": "LIGUE1:2026-11-29:toulouse-rennes",
@@ -11475,7 +11496,8 @@
    "odds": 372144.26,
    "p": 7.288104136724852e-07,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-11-29T18:11:06.225016+00:00"
   }
  ],
  "predictions": [
@@ -15688,7 +15710,10 @@
     "O2.5": 0.5588,
     "U2.5": 0.4412
    },
-   "result": null
+   "result": [
+    1,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-11-29:everton-liverpool",
@@ -15734,7 +15759,10 @@
     "O2.5": 0.4247,
     "U2.5": 0.5753
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "EKSTRA:2026-11-29:lech-pogon_szczecin",
@@ -15780,7 +15808,10 @@
     "O2.5": 0.6242,
     "U2.5": 0.3758
    },
-   "result": null
+   "result": [
+    0,
+    0
+   ]
   },
   {
    "match_id": "LIGUE1:2026-11-29:auxerre-marseille",
@@ -15803,7 +15834,10 @@
     "O2.5": 0.6065,
     "U2.5": 0.3935
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-11-29:fulham-bournemouth",
@@ -15918,7 +15952,10 @@
     "O2.5": 0.6502,
     "U2.5": 0.3498
    },
-   "result": null
+   "result": [
+    2,
+    2
+   ]
   },
   {
    "match_id": "LALIGA:2026-11-29:la_coruna-barcelona",
@@ -15941,7 +15978,10 @@
     "O2.5": 0.7879,
     "U2.5": 0.2121
    },
-   "result": null
+   "result": [
+    1,
+    5
+   ]
   },
   {
    "match_id": "LIGUE1:2026-11-29:toulouse-rennes",
