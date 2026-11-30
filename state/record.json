@@ -11548,6 +11548,84 @@
    "stake": 2.0,
    "status": "lost",
    "settled_at": "2026-11-29T18:11:06.225016+00:00"
+  },
+  {
+   "uid": "2026-11-30:S1",
+   "day": "2026-11-30",
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "SERIEA:2026-11-30:lecce-atalanta",
+     "league": "SERIEA",
+     "home": "Lecce",
+     "away": "Atalanta",
+     "kickoff": "2026-11-30T17:30:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.5338,
+     "odds": 1.77,
+     "fair": 1.87,
+     "min_sts": 2.13,
+     "edge": -0.0534
+    }
+   ],
+   "odds": 1.77,
+   "p": 0.5338,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-11-30:S2",
+   "day": "2026-11-30",
+   "id": "S2",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "SERIEA:2026-11-30:cagliari-milan",
+     "league": "SERIEA",
+     "home": "Cagliari",
+     "away": "Milan",
+     "kickoff": "2026-11-30T19:45:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.558,
+     "odds": 1.69,
+     "fair": 1.79,
+     "min_sts": 2.04,
+     "edge": -0.0575
+    }
+   ],
+   "odds": 1.69,
+   "p": 0.558,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-11-30:S3",
+   "day": "2026-11-30",
+   "id": "S3",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "LALIGA:2026-11-30:espanol-getafe",
+     "league": "LALIGA",
+     "home": "Espanol",
+     "away": "Getafe",
+     "kickoff": "2026-11-30T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4744,
+     "odds": 1.96,
+     "fair": 2.11,
+     "min_sts": 2.4,
+     "edge": -0.0724
+    }
+   ],
+   "odds": 1.96,
+   "p": 0.4744,
+   "stake": 10,
+   "status": "pending"
   }
  ],
  "predictions": [
@@ -16327,6 +16405,98 @@
     2,
     4
    ]
+  },
+  {
+   "match_id": "SERIEA:2026-11-30:lecce-atalanta",
+   "league": "SERIEA",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "kickoff": "2026-11-30T17:30:00+00:00",
+   "p1": 0.1912,
+   "px": 0.2212,
+   "p2": 0.5876,
+   "po25": 0.5347,
+   "pbtts": 0.5185,
+   "market": {
+    "1": 0.2307,
+    "X": 0.2415,
+    "2": 0.5278,
+    "1X": 0.4722,
+    "X2": 0.7693,
+    "12": 0.7585,
+    "O2.5": 0.6083,
+    "U2.5": 0.3917
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-11-30:korona-cracovia",
+   "league": "EKSTRA",
+   "home": "Korona Kielce",
+   "away": "Cracovia",
+   "kickoff": "2026-11-30T18:00:00+00:00",
+   "p1": 0.4102,
+   "px": 0.2981,
+   "p2": 0.2917,
+   "po25": 0.439,
+   "pbtts": 0.504,
+   "market": {
+    "1": 0.4579,
+    "X": 0.2659,
+    "2": 0.2762,
+    "1X": 0.7238,
+    "X2": 0.5421,
+    "12": 0.7341,
+    "O2.5": 0.5117,
+    "U2.5": 0.4883
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-11-30:cagliari-milan",
+   "league": "SERIEA",
+   "home": "Cagliari",
+   "away": "Milan",
+   "kickoff": "2026-11-30T19:45:00+00:00",
+   "p1": 0.1982,
+   "px": 0.226,
+   "p2": 0.5758,
+   "po25": 0.5239,
+   "pbtts": 0.5148,
+   "market": {
+    "1": 0.1955,
+    "X": 0.2485,
+    "2": 0.556,
+    "1X": 0.444,
+    "X2": 0.8045,
+    "12": 0.7515,
+    "O2.5": 0.5044,
+    "U2.5": 0.4956
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-11-30:espanol-getafe",
+   "league": "LALIGA",
+   "home": "Espanol",
+   "away": "Getafe",
+   "kickoff": "2026-11-30T20:00:00+00:00",
+   "p1": 0.4411,
+   "px": 0.3341,
+   "p2": 0.2248,
+   "po25": 0.2558,
+   "pbtts": 0.3281,
+   "market": {
+    "1": 0.4781,
+    "X": 0.2962,
+    "2": 0.2257,
+    "1X": 0.7743,
+    "X2": 0.5219,
+    "12": 0.7038,
+    "O2.5": 0.3957,
+    "U2.5": 0.6043
+   },
+   "result": null
   }
  ]
 }
