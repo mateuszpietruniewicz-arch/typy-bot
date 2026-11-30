@@ -11567,13 +11567,16 @@
      "odds": 1.77,
      "fair": 1.87,
      "min_sts": 2.13,
-     "edge": -0.0534
+     "edge": -0.0534,
+     "result": "1:2",
+     "won": true
     }
    ],
    "odds": 1.77,
    "p": 0.5338,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-11-30T22:09:20.433608+00:00"
   },
   {
    "uid": "2026-11-30:S2",
@@ -16427,7 +16430,10 @@
     "O2.5": 0.6083,
     "U2.5": 0.3917
    },
-   "result": null
+   "result": [
+    1,
+    2
+   ]
   },
   {
    "match_id": "EKSTRA:2026-11-30:korona-cracovia",
