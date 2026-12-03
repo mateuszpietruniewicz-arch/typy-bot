@@ -11683,13 +11683,16 @@
      "odds": 2.31,
      "fair": 2.45,
      "min_sts": 2.78,
-     "edge": -0.0547
+     "edge": -0.0547,
+     "result": "2:1",
+     "won": true
     }
    ],
    "odds": 2.31,
    "p": 0.4085,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-03T10:43:52.919228+00:00"
   },
   {
    "uid": "2026-12-02:S2",
@@ -11709,13 +11712,16 @@
      "odds": 1.35,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0594
+     "edge": -0.0594,
+     "result": "2:1",
+     "won": true
     }
    ],
    "odds": 1.35,
    "p": 0.6984,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-03T10:43:52.919242+00:00"
   },
   {
    "uid": "2026-12-02:S3",
@@ -11735,13 +11741,16 @@
      "odds": 1.54,
      "fair": 1.63,
      "min_sts": 1.86,
-     "edge": -0.0597
+     "edge": -0.0597,
+     "result": "2:1",
+     "won": true
     }
    ],
    "odds": 1.54,
    "p": 0.6121,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-03T10:43:52.919247+00:00"
   },
   {
    "uid": "2026-12-02:K1",
@@ -11761,7 +11770,9 @@
      "odds": 1.35,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0594
+     "edge": -0.0594,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:hull-nottm_forest",
@@ -11775,13 +11786,16 @@
      "odds": 1.82,
      "fair": 1.89,
      "min_sts": 2.14,
-     "edge": -0.0341
+     "edge": -0.0341,
+     "result": "1:1",
+     "won": true
     }
    ],
    "odds": 2.46,
    "p": 0.37029168,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-03T10:43:52.919252+00:00"
   },
   {
    "uid": "2026-12-02:K2",
@@ -11801,7 +11815,9 @@
      "odds": 1.82,
      "fair": 1.89,
      "min_sts": 2.14,
-     "edge": -0.0341
+     "edge": -0.0341,
+     "result": "1:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:liverpool-sunderland",
@@ -11815,7 +11831,9 @@
      "odds": 1.25,
      "fair": 1.33,
      "min_sts": 1.52,
-     "edge": -0.0667
+     "edge": -0.0667,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:newcastle-man_united",
@@ -11829,13 +11847,16 @@
      "odds": 1.42,
      "fair": 1.52,
      "min_sts": 1.73,
-     "edge": -0.0668
+     "edge": -0.0668,
+     "result": "2:1",
+     "won": true
     }
    ],
    "odds": 3.23,
    "p": 0.2611759898,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-03T10:43:52.919257+00:00"
   },
   {
    "uid": "2026-12-02:D1",
@@ -11855,7 +11876,9 @@
      "odds": 1.35,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0594
+     "edge": -0.0594,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:chelsea-crystal_palace",
@@ -11869,7 +11892,9 @@
      "odds": 1.54,
      "fair": 1.63,
      "min_sts": 1.86,
-     "edge": -0.0597
+     "edge": -0.0597,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:liverpool-sunderland",
@@ -11883,7 +11908,9 @@
      "odds": 1.25,
      "fair": 1.33,
      "min_sts": 1.52,
-     "edge": -0.0667
+     "edge": -0.0667,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-02:sociedad-real_madrid",
@@ -11897,7 +11924,9 @@
      "odds": 1.34,
      "fair": 1.44,
      "min_sts": 1.64,
-     "edge": -0.0668
+     "edge": -0.0668,
+     "result": "0:4",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:newcastle-man_united",
@@ -11911,7 +11940,9 @@
      "odds": 1.42,
      "fair": 1.52,
      "min_sts": 1.73,
-     "edge": -0.0668
+     "edge": -0.0668,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:bournemouth-brighton",
@@ -11925,7 +11956,9 @@
      "odds": 1.25,
      "fair": 1.35,
      "min_sts": 1.54,
-     "edge": -0.0769
+     "edge": -0.0769,
+     "result": "0:0",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-02:aston_villa-everton",
@@ -11939,7 +11972,9 @@
      "odds": 1.23,
      "fair": 1.33,
      "min_sts": 1.51,
-     "edge": -0.0782
+     "edge": -0.0782,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:man_city-leeds",
@@ -11953,7 +11988,9 @@
      "odds": 1.19,
      "fair": 1.29,
      "min_sts": 1.47,
-     "edge": -0.0789
+     "edge": -0.0789,
+     "result": "2:0",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:brentford-arsenal",
@@ -11967,7 +12004,9 @@
      "odds": 1.24,
      "fair": 1.35,
      "min_sts": 1.53,
-     "edge": -0.0792
+     "edge": -0.0792,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-02:hull-nottm_forest",
@@ -11981,13 +12020,16 @@
      "odds": 1.26,
      "fair": 1.37,
      "min_sts": 1.55,
-     "edge": -0.0796
+     "edge": -0.0796,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 14.14,
    "p": 0.03402936966088309,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-03T10:43:52.919267+00:00"
   },
   {
    "uid": "2026-12-02:D2",
@@ -12007,7 +12049,9 @@
      "odds": 2.31,
      "fair": 2.45,
      "min_sts": 2.78,
-     "edge": -0.0547
+     "edge": -0.0547,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:hull-nottm_forest",
@@ -12021,7 +12065,9 @@
      "odds": 1.82,
      "fair": 1.89,
      "min_sts": 2.14,
-     "edge": -0.0341
+     "edge": -0.0341,
+     "result": "1:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:aston_villa-everton",
@@ -12035,7 +12081,9 @@
      "odds": 1.88,
      "fair": 2.03,
      "min_sts": 2.3,
-     "edge": -0.0722
+     "edge": -0.0722,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-02:brentford-arsenal",
@@ -12049,7 +12097,9 @@
      "odds": 1.88,
      "fair": 2.03,
      "min_sts": 2.31,
-     "edge": -0.0758
+     "edge": -0.0758,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-02:bournemouth-brighton",
@@ -12063,7 +12113,9 @@
      "odds": 2.08,
      "fair": 2.27,
      "min_sts": 2.58,
-     "edge": -0.0829
+     "edge": -0.0829,
+     "result": "0:0",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-02:man_city-leeds",
@@ -12077,7 +12129,9 @@
      "odds": 2.24,
      "fair": 2.4,
      "min_sts": 2.73,
-     "edge": -0.0686
+     "edge": -0.0686,
+     "result": "2:0",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-02:chelsea-crystal_palace",
@@ -12091,11 +12145,808 @@
      "odds": 2.4,
      "fair": 2.58,
      "min_sts": 2.93,
-     "edge": -0.0704
+     "edge": -0.0704,
+     "result": "2:1",
+     "won": false
     }
    ],
    "odds": 166.16,
    "p": 0.0037455383283262595,
+   "stake": 2.0,
+   "status": "lost",
+   "settled_at": "2026-12-03T10:43:52.919275+00:00"
+  },
+  {
+   "uid": "2026-12-03:S1",
+   "day": "2026-12-03",
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "EPL:2026-12-03:tottenham-fulham",
+     "league": "EPL",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "kickoff": "2026-12-03T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5385,
+     "odds": 1.7,
+     "fair": 1.86,
+     "min_sts": 2.11,
+     "edge": -0.0838
+    }
+   ],
+   "odds": 1.7,
+   "p": 0.5385,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-03:WS1",
+   "day": "2026-12-03",
+   "id": "WS1",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
+     "league": "BUNDES",
+     "home": "Bayern Munich",
+     "away": "Paderborn",
+     "kickoff": "2026-12-04T19:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8467,
+     "odds": 1.12,
+     "fair": 1.18,
+     "min_sts": 1.34,
+     "edge": -0.0477
+    }
+   ],
+   "odds": 1.12,
+   "p": 0.8467,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-03:WS2",
+   "day": "2026-12-03",
+   "id": "WS2",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "LALIGA:2026-12-05:villarreal-sociedad",
+     "league": "LALIGA",
+     "home": "Villarreal",
+     "away": "Sociedad",
+     "kickoff": "2026-12-05T17:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5694,
+     "odds": 1.67,
+     "fair": 1.76,
+     "min_sts": 2.0,
+     "edge": -0.0505
+    }
+   ],
+   "odds": 1.67,
+   "p": 0.5694,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-03:WS3",
+   "day": "2026-12-03",
+   "id": "WS3",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "LIGUE1:2026-12-06:marseille-nice",
+     "league": "LIGUE1",
+     "home": "Marseille",
+     "away": "Nice",
+     "kickoff": "2026-12-06T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5075,
+     "odds": 1.87,
+     "fair": 1.97,
+     "min_sts": 2.24,
+     "edge": -0.0509
+    }
+   ],
+   "odds": 1.87,
+   "p": 0.5075,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-03:WK1",
+   "day": "2026-12-03",
+   "id": "WK1",
+   "type": "kupon 2",
+   "legs": [
+    {
+     "match_id": "LALIGA:2026-12-05:villarreal-sociedad",
+     "league": "LALIGA",
+     "home": "Villarreal",
+     "away": "Sociedad",
+     "kickoff": "2026-12-05T17:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5694,
+     "odds": 1.67,
+     "fair": 1.76,
+     "min_sts": 2.0,
+     "edge": -0.0505
+    },
+    {
+     "match_id": "LALIGA:2026-12-05:barcelona-celta",
+     "league": "LALIGA",
+     "home": "Barcelona",
+     "away": "Celta",
+     "kickoff": "2026-12-05T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8653,
+     "odds": 1.1,
+     "fair": 1.16,
+     "min_sts": 1.31,
+     "edge": -0.0523
+    }
+   ],
+   "odds": 1.84,
+   "p": 0.49270182,
+   "stake": 5,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-03:WK2",
+   "day": "2026-12-03",
+   "id": "WK2",
+   "type": "kupon 3",
+   "legs": [
+    {
+     "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
+     "league": "BUNDES",
+     "home": "Bayern Munich",
+     "away": "Paderborn",
+     "kickoff": "2026-12-04T19:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8467,
+     "odds": 1.12,
+     "fair": 1.18,
+     "min_sts": 1.34,
+     "edge": -0.0477
+    },
+    {
+     "match_id": "LIGUE1:2026-12-06:marseille-nice",
+     "league": "LIGUE1",
+     "home": "Marseille",
+     "away": "Nice",
+     "kickoff": "2026-12-06T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5075,
+     "odds": 1.87,
+     "fair": 1.97,
+     "min_sts": 2.24,
+     "edge": -0.0509
+    },
+    {
+     "match_id": "LALIGA:2026-12-05:barcelona-celta",
+     "league": "LALIGA",
+     "home": "Barcelona",
+     "away": "Celta",
+     "kickoff": "2026-12-05T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8653,
+     "odds": 1.1,
+     "fair": 1.16,
+     "min_sts": 1.31,
+     "edge": -0.0523
+    }
+   ],
+   "odds": 2.3,
+   "p": 0.37181962632499993,
+   "stake": 5,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-03:WD1",
+   "day": "2026-12-03",
+   "id": "WD1",
+   "type": "dużo zdarzeń · 12 zdarzeń",
+   "legs": [
+    {
+     "match_id": "LIGUE1:2026-12-05:lens-le_havre",
+     "league": "LIGUE1",
+     "home": "Lens",
+     "away": "Le Havre",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.7347,
+     "odds": 1.29,
+     "fair": 1.36,
+     "min_sts": 1.55,
+     "edge": -0.0538
+    },
+    {
+     "match_id": "SERIEA:2026-12-05:monza-como",
+     "league": "SERIEA",
+     "home": "Monza",
+     "away": "Como",
+     "kickoff": "2026-12-05T14:00:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6919,
+     "odds": 1.37,
+     "fair": 1.45,
+     "min_sts": 1.64,
+     "edge": -0.0539
+    },
+    {
+     "match_id": "BUNDES:2026-12-06:schalke-dortmund",
+     "league": "BUNDES",
+     "home": "Schalke 04",
+     "away": "Dortmund",
+     "kickoff": "2026-12-06T14:30:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6031,
+     "odds": 1.57,
+     "fair": 1.66,
+     "min_sts": 1.88,
+     "edge": -0.0546
+    },
+    {
+     "match_id": "BUNDES:2026-12-05:rb_leipzig-mainz",
+     "league": "BUNDES",
+     "home": "RB Leipzig",
+     "away": "Mainz",
+     "kickoff": "2026-12-05T14:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6404,
+     "odds": 1.47,
+     "fair": 1.56,
+     "min_sts": 1.77,
+     "edge": -0.0567
+    },
+    {
+     "match_id": "BUNDES:2026-12-05:leverkusen-mgladbach",
+     "league": "BUNDES",
+     "home": "Leverkusen",
+     "away": "M'gladbach",
+     "kickoff": "2026-12-05T14:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.7678,
+     "odds": 1.23,
+     "fair": 1.3,
+     "min_sts": 1.48,
+     "edge": -0.0585
+    },
+    {
+     "match_id": "SERIEA:2026-12-05:napoli-lecce",
+     "league": "SERIEA",
+     "home": "Napoli",
+     "away": "Lecce",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.7359,
+     "odds": 1.28,
+     "fair": 1.36,
+     "min_sts": 1.54,
+     "edge": -0.0586
+    },
+    {
+     "match_id": "LIGUE1:2026-12-05:monaco-angers",
+     "league": "LIGUE1",
+     "home": "Monaco",
+     "away": "Angers",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.7751,
+     "odds": 1.21,
+     "fair": 1.29,
+     "min_sts": 1.47,
+     "edge": -0.0587
+    },
+    {
+     "match_id": "EPL:2026-12-05:leeds-ipswich",
+     "league": "EPL",
+     "home": "Leeds",
+     "away": "Ipswich",
+     "kickoff": "2026-12-05T15:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6674,
+     "odds": 1.41,
+     "fair": 1.5,
+     "min_sts": 1.7,
+     "edge": -0.0593
+    },
+    {
+     "match_id": "EPL:2026-12-05:man_united-coventry",
+     "league": "EPL",
+     "home": "Man United",
+     "away": "Coventry",
+     "kickoff": "2026-12-05T15:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6517,
+     "odds": 1.44,
+     "fair": 1.53,
+     "min_sts": 1.74,
+     "edge": -0.0647
+    },
+    {
+     "match_id": "SERIEA:2026-12-06:juventus-udinese",
+     "league": "SERIEA",
+     "home": "Juventus",
+     "away": "Udinese",
+     "kickoff": "2026-12-06T17:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6833,
+     "odds": 1.37,
+     "fair": 1.46,
+     "min_sts": 1.66,
+     "edge": -0.0651
+    },
+    {
+     "match_id": "LIGUE1:2026-12-05:lille-auxerre",
+     "league": "LIGUE1",
+     "home": "Lille",
+     "away": "Auxerre",
+     "kickoff": "2026-12-05T16:15:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6361,
+     "odds": 1.47,
+     "fair": 1.57,
+     "min_sts": 1.79,
+     "edge": -0.0666
+    },
+    {
+     "match_id": "SERIEA:2026-12-05:frosinone-inter",
+     "league": "SERIEA",
+     "home": "Frosinone",
+     "away": "Inter",
+     "kickoff": "2026-12-05T17:00:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6506,
+     "odds": 1.43,
+     "fair": 1.54,
+     "min_sts": 1.75,
+     "edge": -0.0666
+    }
+   ],
+   "odds": 45.43,
+   "p": 0.010575562308084959,
+   "stake": 2.0,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-03:WD2",
+   "day": "2026-12-03",
+   "id": "WD2",
+   "type": "duży przelicznik · 8 zdarzeń",
+   "legs": [
+    {
+     "match_id": "LIGUE1:2026-12-06:marseille-nice",
+     "league": "LIGUE1",
+     "home": "Marseille",
+     "away": "Nice",
+     "kickoff": "2026-12-06T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5075,
+     "odds": 1.87,
+     "fair": 1.97,
+     "min_sts": 2.24,
+     "edge": -0.0509
+    },
+    {
+     "match_id": "BUNDES:2026-12-05:freiburg-hoffenheim",
+     "league": "BUNDES",
+     "home": "Freiburg",
+     "away": "Hoffenheim",
+     "kickoff": "2026-12-05T14:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5262,
+     "odds": 1.78,
+     "fair": 1.9,
+     "min_sts": 2.16,
+     "edge": -0.0621
+    },
+    {
+     "match_id": "BUNDES:2026-12-05:ein_frankfurt-werder_bremen",
+     "league": "BUNDES",
+     "home": "Ein Frankfurt",
+     "away": "Werder Bremen",
+     "kickoff": "2026-12-05T17:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4756,
+     "odds": 1.97,
+     "fair": 2.1,
+     "min_sts": 2.39,
+     "edge": -0.0622
+    },
+    {
+     "match_id": "LIGUE1:2026-12-06:troyes-lyon",
+     "league": "LIGUE1",
+     "home": "Troyes",
+     "away": "Lyon",
+     "kickoff": "2026-12-06T14:00:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.5126,
+     "odds": 1.83,
+     "fair": 1.95,
+     "min_sts": 2.22,
+     "edge": -0.0624
+    },
+    {
+     "match_id": "LALIGA:2026-12-05:santander-la_coruna",
+     "league": "LALIGA",
+     "home": "Santander",
+     "away": "La Coruna",
+     "kickoff": "2026-12-05T13:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4208,
+     "odds": 2.22,
+     "fair": 2.38,
+     "min_sts": 2.7,
+     "edge": -0.0641
+    },
+    {
+     "match_id": "BUNDES:2026-12-05:augsburg-koln",
+     "league": "BUNDES",
+     "home": "Augsburg",
+     "away": "FC Koln",
+     "kickoff": "2026-12-05T14:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4736,
+     "odds": 1.97,
+     "fair": 2.11,
+     "min_sts": 2.4,
+     "edge": -0.0662
+    },
+    {
+     "match_id": "LIGUE1:2026-12-06:rennes-brest",
+     "league": "LIGUE1",
+     "home": "Rennes",
+     "away": "Brest",
+     "kickoff": "2026-12-06T16:15:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4831,
+     "odds": 1.93,
+     "fair": 2.07,
+     "min_sts": 2.35,
+     "edge": -0.068
+    },
+    {
+     "match_id": "LIGUE1:2026-12-05:strasbourg-lorient",
+     "league": "LIGUE1",
+     "home": "Strasbourg",
+     "away": "Lorient",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4691,
+     "odds": 1.99,
+     "fair": 2.13,
+     "min_sts": 2.42,
+     "edge": -0.0687
+    }
+   ],
+   "odds": 201.56,
+   "p": 0.002940337842847582,
+   "stake": 2.0,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-03:WD3",
+   "day": "2026-12-03",
+   "id": "WD3",
+   "type": "szalona · 20 zdarzeń",
+   "legs": [
+    {
+     "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
+     "league": "BUNDES",
+     "home": "Bayern Munich",
+     "away": "Paderborn",
+     "kickoff": "2026-12-04T19:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8467,
+     "odds": 1.12,
+     "fair": 1.18,
+     "min_sts": 1.34,
+     "edge": -0.0477
+    },
+    {
+     "match_id": "EKSTRA:2026-12-04:zaglebie-wisla_krakow",
+     "league": "EKSTRA",
+     "home": "Zaglebie",
+     "away": "Wisla",
+     "kickoff": "2026-12-04T19:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.2893,
+     "odds": 3.13,
+     "fair": 3.46,
+     "min_sts": 3.93,
+     "edge": -0.0956
+    },
+    {
+     "match_id": "SERIEA:2026-12-04:bologna-roma",
+     "league": "SERIEA",
+     "home": "Bologna",
+     "away": "Roma",
+     "kickoff": "2026-12-04T19:45:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.5811,
+     "odds": 1.61,
+     "fair": 1.72,
+     "min_sts": 1.96,
+     "edge": -0.0639
+    },
+    {
+     "match_id": "SERIEA:2026-12-05:monza-como",
+     "league": "SERIEA",
+     "home": "Monza",
+     "away": "Como",
+     "kickoff": "2026-12-05T14:00:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6919,
+     "odds": 1.37,
+     "fair": 1.45,
+     "min_sts": 1.64,
+     "edge": -0.0539
+    },
+    {
+     "match_id": "BUNDES:2026-12-05:rb_leipzig-mainz",
+     "league": "BUNDES",
+     "home": "RB Leipzig",
+     "away": "Mainz",
+     "kickoff": "2026-12-05T14:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6404,
+     "odds": 1.47,
+     "fair": 1.56,
+     "min_sts": 1.77,
+     "edge": -0.0567
+    },
+    {
+     "match_id": "BUNDES:2026-12-05:leverkusen-mgladbach",
+     "league": "BUNDES",
+     "home": "Leverkusen",
+     "away": "M'gladbach",
+     "kickoff": "2026-12-05T14:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.7678,
+     "odds": 1.23,
+     "fair": 1.3,
+     "min_sts": 1.48,
+     "edge": -0.0585
+    },
+    {
+     "match_id": "EPL:2026-12-05:leeds-ipswich",
+     "league": "EPL",
+     "home": "Leeds",
+     "away": "Ipswich",
+     "kickoff": "2026-12-05T15:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6674,
+     "odds": 1.41,
+     "fair": 1.5,
+     "min_sts": 1.7,
+     "edge": -0.0593
+    },
+    {
+     "match_id": "EPL:2026-12-05:aston_villa-crystal_palace",
+     "league": "EPL",
+     "home": "Aston Villa",
+     "away": "Crystal Palace",
+     "kickoff": "2026-12-05T15:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5852,
+     "odds": 1.6,
+     "fair": 1.71,
+     "min_sts": 1.94,
+     "edge": -0.0617
+    },
+    {
+     "match_id": "EPL:2026-12-05:man_united-coventry",
+     "league": "EPL",
+     "home": "Man United",
+     "away": "Coventry",
+     "kickoff": "2026-12-05T15:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6517,
+     "odds": 1.44,
+     "fair": 1.53,
+     "min_sts": 1.74,
+     "edge": -0.0647
+    },
+    {
+     "match_id": "EKSTRA:2026-12-05:motor_lublin-lech",
+     "league": "EKSTRA",
+     "home": "Motor Lublin",
+     "away": "Lech Poznan",
+     "kickoff": "2026-12-05T16:30:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.4348,
+     "odds": 2.12,
+     "fair": 2.3,
+     "min_sts": 2.61,
+     "edge": -0.0791
+    },
+    {
+     "match_id": "LALIGA:2026-12-05:villarreal-sociedad",
+     "league": "LALIGA",
+     "home": "Villarreal",
+     "away": "Sociedad",
+     "kickoff": "2026-12-05T17:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5694,
+     "odds": 1.67,
+     "fair": 1.76,
+     "min_sts": 2.0,
+     "edge": -0.0505
+    },
+    {
+     "match_id": "LIGUE1:2026-12-05:lens-le_havre",
+     "league": "LIGUE1",
+     "home": "Lens",
+     "away": "Le Havre",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.7347,
+     "odds": 1.29,
+     "fair": 1.36,
+     "min_sts": 1.55,
+     "edge": -0.0538
+    },
+    {
+     "match_id": "SERIEA:2026-12-05:napoli-lecce",
+     "league": "SERIEA",
+     "home": "Napoli",
+     "away": "Lecce",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.7359,
+     "odds": 1.28,
+     "fair": 1.36,
+     "min_sts": 1.54,
+     "edge": -0.0586
+    },
+    {
+     "match_id": "LIGUE1:2026-12-05:monaco-angers",
+     "league": "LIGUE1",
+     "home": "Monaco",
+     "away": "Angers",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.7751,
+     "odds": 1.21,
+     "fair": 1.29,
+     "min_sts": 1.47,
+     "edge": -0.0587
+    },
+    {
+     "match_id": "LALIGA:2026-12-05:barcelona-celta",
+     "league": "LALIGA",
+     "home": "Barcelona",
+     "away": "Celta",
+     "kickoff": "2026-12-05T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8653,
+     "odds": 1.1,
+     "fair": 1.16,
+     "min_sts": 1.31,
+     "edge": -0.0523
+    },
+    {
+     "match_id": "EKSTRA:2026-12-06:pogon_szczecin-gornik_z",
+     "league": "EKSTRA",
+     "home": "Pogon Szczecin",
+     "away": "Gornik Zabrze",
+     "kickoff": "2026-12-06T13:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.2881,
+     "odds": 3.14,
+     "fair": 3.47,
+     "min_sts": 3.94,
+     "edge": -0.0957
+    },
+    {
+     "match_id": "LIGUE1:2026-12-06:troyes-lyon",
+     "league": "LIGUE1",
+     "home": "Troyes",
+     "away": "Lyon",
+     "kickoff": "2026-12-06T14:00:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.5126,
+     "odds": 1.83,
+     "fair": 1.95,
+     "min_sts": 2.22,
+     "edge": -0.0624
+    },
+    {
+     "match_id": "BUNDES:2026-12-06:schalke-dortmund",
+     "league": "BUNDES",
+     "home": "Schalke 04",
+     "away": "Dortmund",
+     "kickoff": "2026-12-06T14:30:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6031,
+     "odds": 1.57,
+     "fair": 1.66,
+     "min_sts": 1.88,
+     "edge": -0.0546
+    },
+    {
+     "match_id": "LIGUE1:2026-12-06:marseille-nice",
+     "league": "LIGUE1",
+     "home": "Marseille",
+     "away": "Nice",
+     "kickoff": "2026-12-06T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5075,
+     "odds": 1.87,
+     "fair": 1.97,
+     "min_sts": 2.24,
+     "edge": -0.0509
+    },
+    {
+     "match_id": "LALIGA:2026-12-06:ath_madrid-betis",
+     "league": "LALIGA",
+     "home": "Ath Madrid",
+     "away": "Betis",
+     "kickoff": "2026-12-06T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5978,
+     "odds": 1.57,
+     "fair": 1.67,
+     "min_sts": 1.9,
+     "edge": -0.064
+    }
+   ],
+   "odds": 9360.19,
+   "p": 2.9900145297160017e-05,
    "stake": 2.0,
    "status": "pending"
   }
@@ -17053,7 +17904,10 @@
     "O2.5": 0.7623,
     "U2.5": 0.2377
    },
-   "result": null
+   "result": [
+    0,
+    4
+   ]
   },
   {
    "match_id": "EPL:2026-12-02:chelsea-crystal_palace",
@@ -17076,7 +17930,10 @@
     "O2.5": 0.6491,
     "U2.5": 0.3509
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-02:hull-nottm_forest",
@@ -17099,7 +17956,10 @@
     "O2.5": 0.4822,
     "U2.5": 0.5178
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-02:liverpool-sunderland",
@@ -17122,7 +17982,10 @@
     "O2.5": 0.6138,
     "U2.5": 0.3862
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-02:man_city-leeds",
@@ -17145,7 +18008,10 @@
     "O2.5": 0.5933,
     "U2.5": 0.4067
    },
-   "result": null
+   "result": [
+    2,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-12-02:aston_villa-everton",
@@ -17168,7 +18034,10 @@
     "O2.5": 0.5418,
     "U2.5": 0.4582
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-02:bournemouth-brighton",
@@ -17191,7 +18060,10 @@
     "O2.5": 0.5697,
     "U2.5": 0.4303
    },
-   "result": null
+   "result": [
+    0,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-12-02:brentford-arsenal",
@@ -17214,7 +18086,10 @@
     "O2.5": 0.5334,
     "U2.5": 0.4666
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-02:newcastle-man_united",
@@ -17237,7 +18112,10 @@
     "O2.5": 0.6383,
     "U2.5": 0.3617
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-02:barcelona-ath_madrid",
@@ -17259,6 +18137,1228 @@
     "12": 0.8365,
     "O2.5": 0.7414,
     "U2.5": 0.2586
+   },
+   "result": [
+    2,
+    1
+   ]
+  },
+  {
+   "match_id": "EPL:2026-12-03:tottenham-fulham",
+   "league": "EPL",
+   "home": "Tottenham",
+   "away": "Fulham",
+   "kickoff": "2026-12-03T20:00:00+00:00",
+   "p1": 0.4084,
+   "px": 0.2911,
+   "p2": 0.3005,
+   "po25": 0.4334,
+   "pbtts": 0.4958,
+   "market": {
+    "1": 0.553,
+    "X": 0.2497,
+    "2": 0.1973,
+    "1X": 0.8027,
+    "X2": 0.447,
+    "12": 0.7503,
+    "O2.5": 0.5069,
+    "U2.5": 0.4931
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-04:wieczysta_krakow-korona",
+   "league": "EKSTRA",
+   "home": "Wieczysta Krakow",
+   "away": "Korona Kielce",
+   "kickoff": "2026-12-04T17:00:00+00:00",
+   "p1": 0.411,
+   "px": 0.2824,
+   "p2": 0.3066,
+   "po25": 0.4965,
+   "pbtts": 0.5495,
+   "market": {
+    "1": 0.3839,
+    "X": 0.2563,
+    "2": 0.3597,
+    "1X": 0.6403,
+    "X2": 0.6161,
+    "12": 0.7437,
+    "O2.5": 0.5973,
+    "U2.5": 0.4027
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
+   "league": "BUNDES",
+   "home": "Bayern Munich",
+   "away": "Paderborn",
+   "kickoff": "2026-12-04T19:30:00+00:00",
+   "p1": 0.8249,
+   "px": 0.1103,
+   "p2": 0.0648,
+   "po25": 0.7993,
+   "pbtts": 0.5874,
+   "market": {
+    "1": 0.8491,
+    "X": 0.0911,
+    "2": 0.0597,
+    "1X": 0.9403,
+    "X2": 0.1509,
+    "12": 0.9089,
+    "O2.5": 0.8227,
+    "U2.5": 0.1773
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-04:zaglebie-wisla_krakow",
+   "league": "EKSTRA",
+   "home": "Zaglebie",
+   "away": "Wisla",
+   "kickoff": "2026-12-04T19:30:00+00:00",
+   "p1": 0.387,
+   "px": 0.3094,
+   "p2": 0.3036,
+   "po25": 0.3991,
+   "pbtts": 0.4736,
+   "market": {
+    "1": 0.2785,
+    "X": 0.27,
+    "2": 0.4515,
+    "1X": 0.5485,
+    "X2": 0.7215,
+    "12": 0.73,
+    "O2.5": 0.5041,
+    "U2.5": 0.4959
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-04:bologna-roma",
+   "league": "SERIEA",
+   "home": "Bologna",
+   "away": "Roma",
+   "kickoff": "2026-12-04T19:45:00+00:00",
+   "p1": 0.2144,
+   "px": 0.2268,
+   "p2": 0.5588,
+   "po25": 0.5466,
+   "pbtts": 0.5419,
+   "market": {
+    "1": 0.1885,
+    "X": 0.228,
+    "2": 0.5836,
+    "1X": 0.4164,
+    "X2": 0.8115,
+    "12": 0.772,
+    "O2.5": 0.5732,
+    "U2.5": 0.4268
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-04:toulouse-paris_sg",
+   "league": "LIGUE1",
+   "home": "Toulouse",
+   "away": "Paris SG",
+   "kickoff": "2026-12-04T19:45:00+00:00",
+   "p1": 0.2129,
+   "px": 0.2288,
+   "p2": 0.5583,
+   "po25": 0.5791,
+   "pbtts": 0.5722,
+   "market": {
+    "1": 0.149,
+    "X": 0.1836,
+    "2": 0.6674,
+    "1X": 0.3326,
+    "X2": 0.851,
+    "12": 0.8164,
+    "O2.5": 0.6748,
+    "U2.5": 0.3252
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-04:alaves-espanol",
+   "league": "LALIGA",
+   "home": "Alaves",
+   "away": "Espanol",
+   "kickoff": "2026-12-04T20:00:00+00:00",
+   "p1": 0.4457,
+   "px": 0.2908,
+   "p2": 0.2635,
+   "po25": 0.3887,
+   "pbtts": 0.448,
+   "market": {
+    "1": 0.5002,
+    "X": 0.2718,
+    "2": 0.228,
+    "1X": 0.772,
+    "X2": 0.4998,
+    "12": 0.7282,
+    "O2.5": 0.4561,
+    "U2.5": 0.5439
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-05:chelsea-liverpool",
+   "league": "EPL",
+   "home": "Chelsea",
+   "away": "Liverpool",
+   "kickoff": "2026-12-05T12:30:00+00:00",
+   "p1": 0.3445,
+   "px": 0.2439,
+   "p2": 0.4116,
+   "po25": 0.6362,
+   "pbtts": 0.655,
+   "market": {
+    "1": 0.2862,
+    "X": 0.2441,
+    "2": 0.4697,
+    "1X": 0.5303,
+    "X2": 0.7138,
+    "12": 0.7559,
+    "O2.5": 0.6521,
+    "U2.5": 0.3479
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-05:santander-la_coruna",
+   "league": "LALIGA",
+   "home": "Santander",
+   "away": "La Coruna",
+   "kickoff": "2026-12-05T13:00:00+00:00",
+   "p1": 0.4607,
+   "px": 0.2192,
+   "p2": 0.3201,
+   "po25": 0.7128,
+   "pbtts": 0.7069,
+   "market": {
+    "1": 0.4163,
+    "X": 0.2528,
+    "2": 0.3309,
+    "1X": 0.6691,
+    "X2": 0.5837,
+    "12": 0.7472,
+    "O2.5": 0.6327,
+    "U2.5": 0.3673
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-05:cracovia-widzew_lodz",
+   "league": "EKSTRA",
+   "home": "Cracovia",
+   "away": "Widzew Lodz",
+   "kickoff": "2026-12-05T13:45:00+00:00",
+   "p1": 0.4084,
+   "px": 0.2945,
+   "p2": 0.297,
+   "po25": 0.4485,
+   "pbtts": 0.5114,
+   "market": {
+    "1": 0.4214,
+    "X": 0.2692,
+    "2": 0.3094,
+    "1X": 0.6906,
+    "X2": 0.5786,
+    "12": 0.7308,
+    "O2.5": 0.5102,
+    "U2.5": 0.4898
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-05:monza-como",
+   "league": "SERIEA",
+   "home": "Monza",
+   "away": "Como",
+   "kickoff": "2026-12-05T14:00:00+00:00",
+   "p1": 0.1338,
+   "px": 0.1737,
+   "p2": 0.6924,
+   "po25": 0.6501,
+   "pbtts": 0.5586,
+   "market": {
+    "1": 0.12,
+    "X": 0.1882,
+    "2": 0.6919,
+    "1X": 0.3081,
+    "X2": 0.88,
+    "12": 0.8118,
+    "O2.5": 0.646,
+    "U2.5": 0.354
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-05:union_berlin-hamburg",
+   "league": "BUNDES",
+   "home": "Union Berlin",
+   "away": "Hamburg",
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "p1": 0.4106,
+   "px": 0.2796,
+   "p2": 0.3098,
+   "po25": 0.4675,
+   "pbtts": 0.5219,
+   "market": {
+    "1": 0.3995,
+    "X": 0.2736,
+    "2": 0.3269,
+    "1X": 0.6731,
+    "X2": 0.6005,
+    "12": 0.7264,
+    "O2.5": 0.5327,
+    "U2.5": 0.4673
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-05:leverkusen-mgladbach",
+   "league": "BUNDES",
+   "home": "Leverkusen",
+   "away": "M'gladbach",
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "p1": 0.7059,
+   "px": 0.166,
+   "p2": 0.128,
+   "po25": 0.7308,
+   "pbtts": 0.6272,
+   "market": {
+    "1": 0.7747,
+    "X": 0.1328,
+    "2": 0.0925,
+    "1X": 0.9075,
+    "X2": 0.2253,
+    "12": 0.8672,
+    "O2.5": 0.7462,
+    "U2.5": 0.2538
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-05:rb_leipzig-mainz",
+   "league": "BUNDES",
+   "home": "RB Leipzig",
+   "away": "Mainz",
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "p1": 0.6429,
+   "px": 0.1877,
+   "p2": 0.1694,
+   "po25": 0.7178,
+   "pbtts": 0.6541,
+   "market": {
+    "1": 0.6401,
+    "X": 0.1851,
+    "2": 0.1748,
+    "1X": 0.8252,
+    "X2": 0.3599,
+    "12": 0.8149,
+    "O2.5": 0.7462,
+    "U2.5": 0.2538
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-05:freiburg-hoffenheim",
+   "league": "BUNDES",
+   "home": "Freiburg",
+   "away": "Hoffenheim",
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "p1": 0.538,
+   "px": 0.2226,
+   "p2": 0.2394,
+   "po25": 0.6581,
+   "pbtts": 0.6467,
+   "market": {
+    "1": 0.5249,
+    "X": 0.23,
+    "2": 0.2452,
+    "1X": 0.7548,
+    "X2": 0.4751,
+    "12": 0.77,
+    "O2.5": 0.6381,
+    "U2.5": 0.3619
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-05:augsburg-koln",
+   "league": "BUNDES",
+   "home": "Augsburg",
+   "away": "FC Koln",
+   "kickoff": "2026-12-05T14:30:00+00:00",
+   "p1": 0.4878,
+   "px": 0.2386,
+   "p2": 0.2735,
+   "po25": 0.6171,
+   "pbtts": 0.6273,
+   "market": {
+    "1": 0.472,
+    "X": 0.2366,
+    "2": 0.2914,
+    "1X": 0.7086,
+    "X2": 0.528,
+    "12": 0.7634,
+    "O2.5": 0.67,
+    "U2.5": 0.33
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-05:man_united-coventry",
+   "league": "EPL",
+   "home": "Man United",
+   "away": "Coventry",
+   "kickoff": "2026-12-05T15:00:00+00:00",
+   "p1": 0.5932,
+   "px": 0.2068,
+   "p2": 0.2,
+   "po25": 0.6904,
+   "pbtts": 0.654,
+   "market": {
+    "1": 0.6582,
+    "X": 0.1871,
+    "2": 0.1546,
+    "1X": 0.8454,
+    "X2": 0.3418,
+    "12": 0.8129,
+    "O2.5": 0.655,
+    "U2.5": 0.345
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-05:leeds-ipswich",
+   "league": "EPL",
+   "home": "Leeds",
+   "away": "Ipswich",
+   "kickoff": "2026-12-05T15:00:00+00:00",
+   "p1": 0.6395,
+   "px": 0.2091,
+   "p2": 0.1514,
+   "po25": 0.6005,
+   "pbtts": 0.5511,
+   "market": {
+    "1": 0.6705,
+    "X": 0.1974,
+    "2": 0.1321,
+    "1X": 0.8679,
+    "X2": 0.3295,
+    "12": 0.8026,
+    "O2.5": 0.5735,
+    "U2.5": 0.4265
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-05:bournemouth-hull",
+   "league": "EPL",
+   "home": "Bournemouth",
+   "away": "Hull",
+   "kickoff": "2026-12-05T15:00:00+00:00",
+   "p1": 0.4326,
+   "px": 0.2815,
+   "p2": 0.2859,
+   "po25": 0.4626,
+   "pbtts": 0.5158,
+   "market": {
+    "1": 0.7075,
+    "X": 0.1778,
+    "2": 0.1146,
+    "1X": 0.8854,
+    "X2": 0.2925,
+    "12": 0.8222,
+    "O2.5": 0.6033,
+    "U2.5": 0.3967
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-05:aston_villa-crystal_palace",
+   "league": "EPL",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "kickoff": "2026-12-05T15:00:00+00:00",
+   "p1": 0.5715,
+   "px": 0.2303,
+   "p2": 0.1982,
+   "po25": 0.5876,
+   "pbtts": 0.5758,
+   "market": {
+    "1": 0.5867,
+    "X": 0.2206,
+    "2": 0.1927,
+    "1X": 0.8073,
+    "X2": 0.4133,
+    "12": 0.7794,
+    "O2.5": 0.6127,
+    "U2.5": 0.3873
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-05:vallecano-levante",
+   "league": "LALIGA",
+   "home": "Vallecano",
+   "away": "Levante",
+   "kickoff": "2026-12-05T15:15:00+00:00",
+   "p1": 0.481,
+   "px": 0.2657,
+   "p2": 0.2533,
+   "po25": 0.4705,
+   "pbtts": 0.5081,
+   "market": {
+    "1": 0.5457,
+    "X": 0.2404,
+    "2": 0.2139,
+    "1X": 0.7861,
+    "X2": 0.4543,
+    "12": 0.7596,
+    "O2.5": 0.5603,
+    "U2.5": 0.4397
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-05:lille-auxerre",
+   "league": "LIGUE1",
+   "home": "Lille",
+   "away": "Auxerre",
+   "kickoff": "2026-12-05T16:15:00+00:00",
+   "p1": 0.5869,
+   "px": 0.2487,
+   "p2": 0.1644,
+   "po25": 0.4362,
+   "pbtts": 0.4345,
+   "market": {
+    "1": 0.6415,
+    "X": 0.2145,
+    "2": 0.144,
+    "1X": 0.856,
+    "X2": 0.3585,
+    "12": 0.7855,
+    "O2.5": 0.5168,
+    "U2.5": 0.4832
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-05:motor_lublin-lech",
+   "league": "EKSTRA",
+   "home": "Motor Lublin",
+   "away": "Lech Poznan",
+   "kickoff": "2026-12-05T16:30:00+00:00",
+   "p1": 0.2509,
+   "px": 0.2274,
+   "p2": 0.5217,
+   "po25": 0.6832,
+   "pbtts": 0.6747,
+   "market": {
+    "1": 0.3354,
+    "X": 0.2395,
+    "2": 0.4251,
+    "1X": 0.5749,
+    "X2": 0.6646,
+    "12": 0.7605,
+    "O2.5": 0.6572,
+    "U2.5": 0.3428
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-05:frosinone-inter",
+   "league": "SERIEA",
+   "home": "Frosinone",
+   "away": "Inter",
+   "kickoff": "2026-12-05T17:00:00+00:00",
+   "p1": 0.247,
+   "px": 0.1726,
+   "p2": 0.5805,
+   "po25": 0.8509,
+   "pbtts": 0.7988,
+   "market": {
+    "1": 0.1703,
+    "X": 0.1714,
+    "2": 0.6584,
+    "1X": 0.3416,
+    "X2": 0.8297,
+    "12": 0.8286,
+    "O2.5": 0.7776,
+    "U2.5": 0.2224
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-05:nottm_forest-brighton",
+   "league": "EPL",
+   "home": "Nott'm Forest",
+   "away": "Brighton",
+   "kickoff": "2026-12-05T17:30:00+00:00",
+   "p1": 0.3158,
+   "px": 0.2791,
+   "p2": 0.4051,
+   "po25": 0.4821,
+   "pbtts": 0.5355,
+   "market": {
+    "1": 0.3362,
+    "X": 0.2734,
+    "2": 0.3904,
+    "1X": 0.6096,
+    "X2": 0.6638,
+    "12": 0.7266,
+    "O2.5": 0.5263,
+    "U2.5": 0.4737
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-05:villarreal-sociedad",
+   "league": "LALIGA",
+   "home": "Villarreal",
+   "away": "Sociedad",
+   "kickoff": "2026-12-05T17:30:00+00:00",
+   "p1": 0.629,
+   "px": 0.1907,
+   "p2": 0.1803,
+   "po25": 0.7056,
+   "pbtts": 0.6493,
+   "market": {
+    "1": 0.5628,
+    "X": 0.2119,
+    "2": 0.2253,
+    "1X": 0.7747,
+    "X2": 0.4372,
+    "12": 0.7881,
+    "O2.5": 0.701,
+    "U2.5": 0.299
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-05:ein_frankfurt-werder_bremen",
+   "league": "BUNDES",
+   "home": "Ein Frankfurt",
+   "away": "Werder Bremen",
+   "kickoff": "2026-12-05T17:30:00+00:00",
+   "p1": 0.5115,
+   "px": 0.222,
+   "p2": 0.2666,
+   "po25": 0.6851,
+   "pbtts": 0.6764,
+   "market": {
+    "1": 0.4716,
+    "X": 0.2363,
+    "2": 0.2921,
+    "1X": 0.7079,
+    "X2": 0.5284,
+    "12": 0.7637,
+    "O2.5": 0.6748,
+    "U2.5": 0.3252
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-05:katowice-legia",
+   "league": "EKSTRA",
+   "home": "GKS Katowice",
+   "away": "Legia",
+   "kickoff": "2026-12-05T19:15:00+00:00",
+   "p1": 0.4051,
+   "px": 0.282,
+   "p2": 0.3129,
+   "po25": 0.4999,
+   "pbtts": 0.5529,
+   "market": {
+    "1": 0.356,
+    "X": 0.2618,
+    "2": 0.3822,
+    "1X": 0.6178,
+    "X2": 0.644,
+    "12": 0.7382,
+    "O2.5": 0.5785,
+    "U2.5": 0.4215
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-05:napoli-lecce",
+   "league": "SERIEA",
+   "home": "Napoli",
+   "away": "Lecce",
+   "kickoff": "2026-12-05T19:45:00+00:00",
+   "p1": 0.6857,
+   "px": 0.2024,
+   "p2": 0.1118,
+   "po25": 0.4687,
+   "pbtts": 0.3949,
+   "market": {
+    "1": 0.7415,
+    "X": 0.1605,
+    "2": 0.098,
+    "1X": 0.902,
+    "X2": 0.2585,
+    "12": 0.8395,
+    "O2.5": 0.611,
+    "U2.5": 0.389
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-05:monaco-angers",
+   "league": "LIGUE1",
+   "home": "Monaco",
+   "away": "Angers",
+   "kickoff": "2026-12-05T19:45:00+00:00",
+   "p1": 0.7092,
+   "px": 0.1802,
+   "p2": 0.1106,
+   "po25": 0.5981,
+   "pbtts": 0.4969,
+   "market": {
+    "1": 0.7824,
+    "X": 0.1401,
+    "2": 0.0775,
+    "1X": 0.9225,
+    "X2": 0.2176,
+    "12": 0.8599,
+    "O2.5": 0.646,
+    "U2.5": 0.354
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-05:lens-le_havre",
+   "league": "LIGUE1",
+   "home": "Lens",
+   "away": "Le Havre",
+   "kickoff": "2026-12-05T19:45:00+00:00",
+   "p1": 0.7217,
+   "px": 0.17,
+   "p2": 0.1083,
+   "po25": 0.6386,
+   "pbtts": 0.5247,
+   "market": {
+    "1": 0.7362,
+    "X": 0.1606,
+    "2": 0.1032,
+    "1X": 0.8968,
+    "X2": 0.2638,
+    "12": 0.8394,
+    "O2.5": 0.6654,
+    "U2.5": 0.3346
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-05:strasbourg-lorient",
+   "league": "LIGUE1",
+   "home": "Strasbourg",
+   "away": "Lorient",
+   "kickoff": "2026-12-05T19:45:00+00:00",
+   "p1": 0.4797,
+   "px": 0.2515,
+   "p2": 0.2688,
+   "po25": 0.5357,
+   "pbtts": 0.5618,
+   "market": {
+    "1": 0.4679,
+    "X": 0.274,
+    "2": 0.2581,
+    "1X": 0.7419,
+    "X2": 0.5321,
+    "12": 0.726,
+    "O2.5": 0.4765,
+    "U2.5": 0.5235
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-05:paris-le_mans",
+   "league": "LIGUE1",
+   "home": "Paris FC",
+   "away": "Le Mans",
+   "kickoff": "2026-12-05T19:45:00+00:00",
+   "p1": 0.5618,
+   "px": 0.2236,
+   "p2": 0.2146,
+   "po25": 0.6041,
+   "pbtts": 0.5917,
+   "market": {
+    "1": 0.6758,
+    "X": 0.1924,
+    "2": 0.1317,
+    "1X": 0.8683,
+    "X2": 0.3242,
+    "12": 0.8076,
+    "O2.5": 0.6,
+    "U2.5": 0.4
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-05:brentford-man_city",
+   "league": "EPL",
+   "home": "Brentford",
+   "away": "Man City",
+   "kickoff": "2026-12-05T20:00:00+00:00",
+   "p1": 0.3514,
+   "px": 0.2551,
+   "p2": 0.3935,
+   "po25": 0.5883,
+   "pbtts": 0.6193,
+   "market": {
+    "1": 0.2814,
+    "X": 0.2377,
+    "2": 0.4809,
+    "1X": 0.5191,
+    "X2": 0.7186,
+    "12": 0.7623,
+    "O2.5": 0.6398,
+    "U2.5": 0.3602
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-05:barcelona-celta",
+   "league": "LALIGA",
+   "home": "Barcelona",
+   "away": "Celta",
+   "kickoff": "2026-12-05T20:00:00+00:00",
+   "p1": 0.7969,
+   "px": 0.1271,
+   "p2": 0.076,
+   "po25": 0.7434,
+   "pbtts": 0.5564,
+   "market": {
+    "1": 0.8729,
+    "X": 0.0805,
+    "2": 0.0465,
+    "1X": 0.9535,
+    "X2": 0.1271,
+    "12": 0.9195,
+    "O2.5": 0.8049,
+    "U2.5": 0.1951
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-06:radomiak-rakow",
+   "league": "EKSTRA",
+   "home": "Radomiak Radom",
+   "away": "Rakow",
+   "kickoff": "2026-12-06T11:15:00+00:00",
+   "p1": 0.3557,
+   "px": 0.2505,
+   "p2": 0.3938,
+   "po25": 0.6362,
+   "pbtts": 0.6588,
+   "market": {
+    "1": 0.2799,
+    "X": 0.2442,
+    "2": 0.4759,
+    "1X": 0.5241,
+    "X2": 0.7201,
+    "12": 0.7558,
+    "O2.5": 0.6143,
+    "U2.5": 0.3857
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-06:genoa-torino",
+   "league": "SERIEA",
+   "home": "Genoa",
+   "away": "Torino",
+   "kickoff": "2026-12-06T11:30:00+00:00",
+   "p1": 0.4147,
+   "px": 0.2641,
+   "p2": 0.3212,
+   "po25": 0.4662,
+   "pbtts": 0.5133,
+   "market": {
+    "1": 0.4293,
+    "X": 0.2985,
+    "2": 0.2722,
+    "1X": 0.7278,
+    "X2": 0.5707,
+    "12": 0.7015,
+    "O2.5": 0.4143,
+    "U2.5": 0.5857
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-06:osasuna-elche",
+   "league": "LALIGA",
+   "home": "Osasuna",
+   "away": "Elche",
+   "kickoff": "2026-12-06T13:00:00+00:00",
+   "p1": 0.4168,
+   "px": 0.2668,
+   "p2": 0.3165,
+   "po25": 0.4986,
+   "pbtts": 0.5439,
+   "market": {
+    "1": 0.4638,
+    "X": 0.2724,
+    "2": 0.2638,
+    "1X": 0.7362,
+    "X2": 0.5362,
+    "12": 0.7276,
+    "O2.5": 0.4565,
+    "U2.5": 0.5435
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-06:pogon_szczecin-gornik_z",
+   "league": "EKSTRA",
+   "home": "Pogon Szczecin",
+   "away": "Gornik Zabrze",
+   "kickoff": "2026-12-06T13:45:00+00:00",
+   "p1": 0.4024,
+   "px": 0.2897,
+   "p2": 0.3079,
+   "po25": 0.4694,
+   "pbtts": 0.529,
+   "market": {
+    "1": 0.2754,
+    "X": 0.2697,
+    "2": 0.4549,
+    "1X": 0.5451,
+    "X2": 0.7246,
+    "12": 0.7303,
+    "O2.5": 0.5146,
+    "U2.5": 0.4854
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-06:newcastle-sunderland",
+   "league": "EPL",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "kickoff": "2026-12-06T14:00:00+00:00",
+   "p1": 0.5217,
+   "px": 0.2667,
+   "p2": 0.2116,
+   "po25": 0.4626,
+   "pbtts": 0.4905,
+   "market": {
+    "1": 0.5566,
+    "X": 0.2435,
+    "2": 0.1999,
+    "1X": 0.8001,
+    "X2": 0.4434,
+    "12": 0.7565,
+    "O2.5": 0.5353,
+    "U2.5": 0.4647
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-06:everton-fulham",
+   "league": "EPL",
+   "home": "Everton",
+   "away": "Fulham",
+   "kickoff": "2026-12-06T14:00:00+00:00",
+   "p1": 0.404,
+   "px": 0.3073,
+   "p2": 0.2887,
+   "po25": 0.3751,
+   "pbtts": 0.4478,
+   "market": {
+    "1": 0.409,
+    "X": 0.2783,
+    "2": 0.3127,
+    "1X": 0.6873,
+    "X2": 0.591,
+    "12": 0.7217,
+    "O2.5": 0.5021,
+    "U2.5": 0.4979
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-06:lazio-atalanta",
+   "league": "SERIEA",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "kickoff": "2026-12-06T14:00:00+00:00",
+   "p1": 0.4457,
+   "px": 0.2412,
+   "p2": 0.3131,
+   "po25": 0.5629,
+   "pbtts": 0.5867,
+   "market": {
+    "1": 0.4842,
+    "X": 0.2401,
+    "2": 0.2756,
+    "1X": 0.7244,
+    "X2": 0.5158,
+    "12": 0.7599,
+    "O2.5": 0.6509,
+    "U2.5": 0.3491
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-06:troyes-lyon",
+   "league": "LIGUE1",
+   "home": "Troyes",
+   "away": "Lyon",
+   "kickoff": "2026-12-06T14:00:00+00:00",
+   "p1": 0.2152,
+   "px": 0.2467,
+   "p2": 0.538,
+   "po25": 0.5076,
+   "pbtts": 0.52,
+   "market": {
+    "1": 0.2357,
+    "X": 0.2545,
+    "2": 0.5098,
+    "1X": 0.4902,
+    "X2": 0.7643,
+    "12": 0.7455,
+    "O2.5": 0.523,
+    "U2.5": 0.477
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-06:schalke-dortmund",
+   "league": "BUNDES",
+   "home": "Schalke 04",
+   "away": "Dortmund",
+   "kickoff": "2026-12-06T14:30:00+00:00",
+   "p1": 0.1227,
+   "px": 0.2399,
+   "p2": 0.6374,
+   "po25": 0.4172,
+   "pbtts": 0.3857,
+   "market": {
+    "1": 0.1843,
+    "X": 0.2164,
+    "2": 0.5993,
+    "1X": 0.4007,
+    "X2": 0.8157,
+    "12": 0.7836,
+    "O2.5": 0.6113,
+    "U2.5": 0.3887
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-06:ath_bilbao-real_madrid",
+   "league": "LALIGA",
+   "home": "Ath Bilbao",
+   "away": "Real Madrid",
+   "kickoff": "2026-12-06T15:15:00+00:00",
+   "p1": 0.2298,
+   "px": 0.2482,
+   "p2": 0.522,
+   "po25": 0.5188,
+   "pbtts": 0.5355,
+   "market": {
+    "1": 0.1804,
+    "X": 0.2014,
+    "2": 0.6182,
+    "1X": 0.3818,
+    "X2": 0.8196,
+    "12": 0.7986,
+    "O2.5": 0.6509,
+    "U2.5": 0.3491
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-06:rennes-brest",
+   "league": "LIGUE1",
+   "home": "Rennes",
+   "away": "Brest",
+   "kickoff": "2026-12-06T16:15:00+00:00",
+   "p1": 0.4962,
+   "px": 0.2192,
+   "p2": 0.2846,
+   "po25": 0.6911,
+   "pbtts": 0.6832,
+   "market": {
+    "1": 0.4816,
+    "X": 0.2512,
+    "2": 0.2672,
+    "1X": 0.7328,
+    "X2": 0.5184,
+    "12": 0.7488,
+    "O2.5": 0.5784,
+    "U2.5": 0.4216
+   },
+   "result": null
+  },
+  {
+   "match_id": "BUNDES:2026-12-06:elversberg-stuttgart",
+   "league": "BUNDES",
+   "home": "Elversberg",
+   "away": "Stuttgart",
+   "kickoff": "2026-12-06T16:30:00+00:00",
+   "p1": 0.3007,
+   "px": 0.2169,
+   "p2": 0.4824,
+   "po25": 0.73,
+   "pbtts": 0.7188,
+   "market": {
+    "1": 0.2584,
+    "X": 0.2139,
+    "2": 0.5277,
+    "1X": 0.4723,
+    "X2": 0.7416,
+    "12": 0.7861,
+    "O2.5": 0.7173,
+    "U2.5": 0.2827
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-06:piast-jagiellonia",
+   "league": "EKSTRA",
+   "home": "Piast Gliwice",
+   "away": "Jagiellonia",
+   "kickoff": "2026-12-06T16:30:00+00:00",
+   "p1": 0.421,
+   "px": 0.276,
+   "p2": 0.303,
+   "po25": 0.5195,
+   "pbtts": 0.5664,
+   "market": {
+    "1": 0.354,
+    "X": 0.244,
+    "2": 0.4021,
+    "1X": 0.5979,
+    "X2": 0.646,
+    "12": 0.756,
+    "O2.5": 0.624,
+    "U2.5": 0.376
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-06:juventus-udinese",
+   "league": "SERIEA",
+   "home": "Juventus",
+   "away": "Udinese",
+   "kickoff": "2026-12-06T17:00:00+00:00",
+   "p1": 0.6164,
+   "px": 0.2141,
+   "p2": 0.1696,
+   "po25": 0.5366,
+   "pbtts": 0.5053,
+   "market": {
+    "1": 0.6908,
+    "X": 0.193,
+    "2": 0.1162,
+    "1X": 0.8838,
+    "X2": 0.3092,
+    "12": 0.807,
+    "O2.5": 0.5378,
+    "U2.5": 0.4622
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-06:getafe-valencia",
+   "league": "LALIGA",
+   "home": "Getafe",
+   "away": "Valencia",
+   "kickoff": "2026-12-06T17:30:00+00:00",
+   "p1": 0.3632,
+   "px": 0.3438,
+   "p2": 0.2931,
+   "po25": 0.254,
+   "pbtts": 0.3412,
+   "market": {
+    "1": 0.391,
+    "X": 0.3201,
+    "2": 0.2889,
+    "1X": 0.7111,
+    "X2": 0.609,
+    "12": 0.6799,
+    "O2.5": 0.3397,
+    "U2.5": 0.6603
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-06:milan-parma",
+   "league": "SERIEA",
+   "home": "Milan",
+   "away": "Parma",
+   "kickoff": "2026-12-06T19:45:00+00:00",
+   "p1": 0.6694,
+   "px": 0.203,
+   "p2": 0.1276,
+   "po25": 0.5015,
+   "pbtts": 0.4385,
+   "market": {
+    "1": 0.8164,
+    "X": 0.1247,
+    "2": 0.0589,
+    "1X": 0.9411,
+    "X2": 0.1836,
+    "12": 0.8753,
+    "O2.5": 0.6127,
+    "U2.5": 0.3873
+   },
+   "result": null
+  },
+  {
+   "match_id": "LIGUE1:2026-12-06:marseille-nice",
+   "league": "LIGUE1",
+   "home": "Marseille",
+   "away": "Nice",
+   "kickoff": "2026-12-06T19:45:00+00:00",
+   "p1": 0.5854,
+   "px": 0.2027,
+   "p2": 0.2119,
+   "po25": 0.6954,
+   "pbtts": 0.6598,
+   "market": {
+    "1": 0.4988,
+    "X": 0.2385,
+    "2": 0.2627,
+    "1X": 0.7373,
+    "X2": 0.5012,
+    "12": 0.7615,
+    "O2.5": 0.6381,
+    "U2.5": 0.3619
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-06:ath_madrid-betis",
+   "league": "LALIGA",
+   "home": "Ath Madrid",
+   "away": "Betis",
+   "kickoff": "2026-12-06T20:00:00+00:00",
+   "p1": 0.5675,
+   "px": 0.2319,
+   "p2": 0.2006,
+   "po25": 0.5524,
+   "pbtts": 0.5458,
+   "market": {
+    "1": 0.6011,
+    "X": 0.2104,
+    "2": 0.1885,
+    "1X": 0.8115,
+    "X2": 0.3989,
+    "12": 0.7896,
+    "O2.5": 0.6381,
+    "U2.5": 0.3619
    },
    "result": null
   }
