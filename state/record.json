@@ -12174,13 +12174,16 @@
      "odds": 1.7,
      "fair": 1.86,
      "min_sts": 2.11,
-     "edge": -0.0838
+     "edge": -0.0838,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 1.7,
    "p": 0.5385,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-04T07:15:54.405975+00:00"
   },
   {
    "uid": "2026-12-03:WS1",
@@ -18164,7 +18167,10 @@
     "O2.5": 0.5069,
     "U2.5": 0.4931
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "EKSTRA:2026-12-04:wieczysta_krakow-korona",
