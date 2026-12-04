@@ -1,0 +1,3030 @@
+{
+ "singles": [
+  {
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "value": false,
+   "legs": [
+    {
+     "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
+     "league": "BUNDES",
+     "home": "Bayern Munich",
+     "away": "Paderborn",
+     "kickoff": "2026-12-04T19:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8539,
+     "odds": 1.12,
+     "fair": 1.17,
+     "min_sts": 1.33,
+     "edge": -0.0474
+    }
+   ],
+   "p": 0.8539,
+   "odds": 1.12,
+   "payout": 9.86,
+   "stake": 10,
+   "ev": -1.58,
+   "ev_pct": -0.1584,
+   "one_in": 1.2
+  },
+  {
+   "id": "S2",
+   "type": "single (bez przewagi)",
+   "value": false,
+   "legs": [
+    {
+     "match_id": "SERIEA:2026-12-04:bologna-roma",
+     "league": "SERIEA",
+     "home": "Bologna",
+     "away": "Roma",
+     "kickoff": "2026-12-04T19:45:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.5611,
+     "odds": 1.67,
+     "fair": 1.78,
+     "min_sts": 2.03,
+     "edge": -0.0602
+    }
+   ],
+   "p": 0.5611,
+   "odds": 1.67,
+   "payout": 14.7,
+   "stake": 10,
+   "ev": -1.75,
+   "ev_pct": -0.1754,
+   "one_in": 1.8
+  },
+  {
+   "id": "S3",
+   "type": "single (bez przewagi)",
+   "value": false,
+   "legs": [
+    {
+     "match_id": "LIGUE1:2026-12-04:toulouse-paris_sg",
+     "league": "LIGUE1",
+     "home": "Toulouse",
+     "away": "Paris SG",
+     "kickoff": "2026-12-04T19:45:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6854,
+     "odds": 1.36,
+     "fair": 1.46,
+     "min_sts": 1.66,
+     "edge": -0.0708
+    }
+   ],
+   "p": 0.6854,
+   "odds": 1.36,
+   "payout": 11.97,
+   "stake": 10,
+   "ev": -1.8,
+   "ev_pct": -0.1797,
+   "one_in": 1.5
+  }
+ ],
+ "combos": [
+  {
+   "id": "K1",
+   "type": "kupon 2",
+   "legs": [
+    {
+     "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
+     "league": "BUNDES",
+     "home": "Bayern Munich",
+     "away": "Paderborn",
+     "kickoff": "2026-12-04T19:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8539,
+     "odds": 1.12,
+     "fair": 1.17,
+     "min_sts": 1.33,
+     "edge": -0.0474
+    },
+    {
+     "match_id": "EKSTRA:2026-12-04:zaglebie-wisla_krakow",
+     "league": "EKSTRA",
+     "home": "Zaglebie",
+     "away": "Wisla",
+     "kickoff": "2026-12-04T19:30:00+00:00",
+     "market": "1X",
+     "label": "1X",
+     "p": 0.5769,
+     "odds": 1.64,
+     "fair": 1.73,
+     "min_sts": 1.97,
+     "edge": -0.0544
+    }
+   ],
+   "p": 0.49261490999999996,
+   "odds": 1.84,
+   "payout": 8.08,
+   "stake": 5,
+   "ev": -1.02,
+   "ev_pct": -0.2037,
+   "one_in": 2.0
+  },
+  {
+   "id": "K2",
+   "type": "kupon 3",
+   "legs": [
+    {
+     "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
+     "league": "BUNDES",
+     "home": "Bayern Munich",
+     "away": "Paderborn",
+     "kickoff": "2026-12-04T19:30:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8539,
+     "odds": 1.12,
+     "fair": 1.17,
+     "min_sts": 1.33,
+     "edge": -0.0474
+    },
+    {
+     "match_id": "SERIEA:2026-12-04:bologna-roma",
+     "league": "SERIEA",
+     "home": "Bologna",
+     "away": "Roma",
+     "kickoff": "2026-12-04T19:45:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.5611,
+     "odds": 1.67,
+     "fair": 1.78,
+     "min_sts": 2.03,
+     "edge": -0.0602
+    },
+    {
+     "match_id": "LIGUE1:2026-12-04:toulouse-paris_sg",
+     "league": "LIGUE1",
+     "home": "Toulouse",
+     "away": "Paris SG",
+     "kickoff": "2026-12-04T19:45:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6854,
+     "odds": 1.36,
+     "fair": 1.46,
+     "min_sts": 1.66,
+     "edge": -0.0708
+    }
+   ],
+   "p": 0.32839110296600005,
+   "odds": 2.54,
+   "payout": 11.19,
+   "stake": 5,
+   "ev": -1.32,
+   "ev_pct": -0.2649,
+   "one_in": 3.0
+  }
+ ],
+ "long": [],
+ "long_skipped": {
+  "D3": "tylko 6 meczów z prawdziwymi kursami (potrzeba co najmniej 15)"
+ },
+ "matches": [
+  {
+   "id": "EKSTRA:2026-12-04:wieczysta_krakow-korona",
+   "league": "EKSTRA",
+   "league_name": "Ekstraklasa",
+   "flag": "🇵🇱",
+   "kickoff": "2026-12-04T17:00:00+00:00",
+   "time_unknown": false,
+   "home": "Wieczysta Krakow",
+   "away": "Korona Kielce",
+   "lambdas": [
+    1.443,
+    1.217
+   ],
+   "lambdas_raw": [
+    1.443,
+    1.217
+   ],
+   "lineup": null,
+   "why": [],
+   "probs": {
+    "1": 0.411,
+    "X": 0.2824,
+    "2": 0.3066,
+    "1X": 0.6934,
+    "X2": 0.589,
+    "12": 0.7176,
+    "O0.5": 0.9181,
+    "U0.5": 0.0819,
+    "O1.5": 0.7559,
+    "U1.5": 0.2441,
+    "O2.5": 0.4965,
+    "U2.5": 0.5035,
+    "O3.5": 0.2771,
+    "U3.5": 0.7229,
+    "O4.5": 0.1312,
+    "U4.5": 0.8688,
+    "BTTS": 0.5495,
+    "BTTS_NO": 0.4505
+   },
+   "top_scores": [
+    [
+     0.135,
+     "1:1"
+    ],
+    [
+     0.089,
+     "1:0"
+    ],
+    [
+     0.089,
+     "2:1"
+    ],
+    [
+     0.082,
+     "0:0"
+    ],
+    [
+     0.075,
+     "1:2"
+    ]
+   ],
+   "market_probs": {
+    "1": 0.4013,
+    "X": 0.2555,
+    "2": 0.3432,
+    "1X": 0.6568,
+    "X2": 0.5987,
+    "12": 0.7445,
+    "O2.5": 0.6019,
+    "U2.5": 0.3981
+   },
+   "odds_h": 2.3209999999999993,
+   "odds_d": 3.5194999999999994,
+   "odds_a": 2.6814999999999998,
+   "odds_o25": 1.563,
+   "odds_u25": 2.248,
+   "max_h": 2.48,
+   "max_d": 3.75,
+   "max_a": 2.94,
+   "pin_h": 2.41,
+   "pin_d": 3.72,
+   "pin_a": 2.85,
+   "n_books": 20,
+   "absences": {
+    "home": [],
+    "away": []
+   },
+   "news": {
+    "home": [
+     {
+      "title": "Sławomir Peszko uczy się podstaw piłki. Tylko szkoda, że na żywym organizmie",
+      "link": "https://weszlo.com/zaskakujace-odkrycie-slawomira-peszki-jakosc-sztabu-szkoleniowego-jednak-ma-znaczenie",
+      "summary": "  Latem łudziliśmy się, że Wieczysta Kraków w Ekstraklasie nie okaże się tym, na co najwięcej wskazywało, czyli spalarnią pieniędzy wydawanych bez większego ładu i składu. Tyle dobrze, że przynajmniej pieniędzy prywatnych, ale dym z pieca jest ten sam. Praktyka pokazała, że niestety wszystkie obawy się potwierdziły. Nie mogło być jednak inaczej, skoro dyrektor sportowy Sławomir Peszko najwyraźniej",
+      "published": "2026-12-04T13:09:58+00:00",
+      "source": "weszlo.com",
+      "injury": false
+     },
+     {
+      "title": "Wieczysta na zakręcie. Peszko przyznaje się do błędów",
+      "link": "https://weszlo.com/peszko-nie-szuka-wymowek-zdradzil-kulisy-ostatnich-miesiecy",
+      "summary": "  Wieczysta zamyka tabelę Ekstraklasy, a w klubie coraz głośniej mówi się o błędach popełnionych w ostatnich miesiącach. Dyrektor sportowy, Sławomir Peszko, w Kanale Sportowym przyznał, że żałuje zatrudnienia Żeljko Kopicia, nie ukrywał rozczarowania postawą jednego z letnich nabytków, a także zdradził, dlaczego klub jest skazany na przepłacanie piłkarzy. Opowiedział również o problemach infrastru",
+      "published": "2026-12-04T13:06:25+00:00",
+      "source": "weszlo.com",
+      "injury": false
+     },
+     {
+      "title": "Rozwiał wątpliwości. Peszko mówi otwarcie, kogo chce pozyskać Wieczysta",
+      "link": "https://sportowefakty.wp.pl/pilka-nozna/1287505/rozwial-watpliwosci-peszko-mowi-otwarcie-kogo-chce-pozyskac-wieczysta",
+      "summary": "Defensywny pomocnik ma być priorytetem Wieczystej Kraków na zimowe okno transferowe. - Potrzebujemy dwóch, trzech piłkarzy, którzy są gotowi na walkę o Ekstraklasę i mniej więcej znający ligę - mówi wiceprezes klubu Sławomir Peszko.",
+      "published": "2026-12-04T11:34:12+00:00",
+      "source": "Piłka nożna - aktualne informacje ze świata sportu",
+      "injury": false
+     }
+    ],
+    "away": []
+   },
+   "rest": {
+    "home": 5,
+    "away": 4
+   },
+   "source": "Dixon-Coles (gole)",
+   "unknown": [],
+   "market_margin": 0.0879,
+   "options": [
+    {
+     "key": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4023,
+     "p_model": 0.411,
+     "p_market": 0.4013,
+     "odds_market": 2.32,
+     "odds_estimated": false,
+     "odds_sts_est": 2.25,
+     "fair": 2.49,
+     "min_sts": 2.82,
+     "edge": -0.0943,
+     "ev_after_tax": -0.203,
+     "disagreement": 0.0097,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X",
+     "label": "X (remis)",
+     "p": 0.2582,
+     "p_model": 0.2824,
+     "p_market": 0.2555,
+     "odds_market": 3.52,
+     "odds_estimated": false,
+     "odds_sts_est": 3.41,
+     "fair": 3.87,
+     "min_sts": 4.4,
+     "edge": -0.1185,
+     "ev_after_tax": -0.2243,
+     "disagreement": 0.0269,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "2",
+     "label": "2 (gość)",
+     "p": 0.3395,
+     "p_model": 0.3066,
+     "p_market": 0.3432,
+     "odds_market": 2.68,
+     "odds_estimated": false,
+     "odds_sts_est": 2.6,
+     "fair": 2.95,
+     "min_sts": 3.35,
+     "edge": -0.1169,
+     "ev_after_tax": -0.2229,
+     "disagreement": -0.0366,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.6605,
+     "p_model": 0.6934,
+     "p_market": 0.6568,
+     "odds_market": 1.45,
+     "odds_estimated": true,
+     "odds_sts_est": 1.41,
+     "fair": 1.51,
+     "min_sts": 1.72,
+     "edge": -0.071,
+     "ev_after_tax": -0.1825,
+     "disagreement": 0.0366,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.5977,
+     "p_model": 0.589,
+     "p_market": 0.5987,
+     "odds_market": 1.59,
+     "odds_estimated": true,
+     "odds_sts_est": 1.54,
+     "fair": 1.67,
+     "min_sts": 1.9,
+     "edge": -0.0777,
+     "ev_after_tax": -0.1884,
+     "disagreement": -0.0097,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "12",
+     "label": "12",
+     "p": 0.7418,
+     "p_model": 0.7176,
+     "p_market": 0.7445,
+     "odds_market": 1.28,
+     "odds_estimated": true,
+     "odds_sts_est": 1.24,
+     "fair": 1.35,
+     "min_sts": 1.53,
+     "edge": -0.0795,
+     "ev_after_tax": -0.19,
+     "disagreement": -0.0269,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "O1.5",
+     "label": "Powyżej 1.5 gola",
+     "p": 0.7559,
+     "p_model": 0.7559,
+     "p_market": null,
+     "odds_market": 1.24,
+     "odds_estimated": true,
+     "odds_sts_est": 1.2,
+     "fair": 1.32,
+     "min_sts": 1.5,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U1.5",
+     "label": "Poniżej 1.5 gola",
+     "p": 0.2441,
+     "p_model": 0.2441,
+     "p_market": null,
+     "odds_market": 3.83,
+     "odds_estimated": true,
+     "odds_sts_est": 3.71,
+     "fair": 4.1,
+     "min_sts": 4.66,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O2.5",
+     "label": "Powyżej 2.5 gola",
+     "p": 0.5913,
+     "p_model": 0.4965,
+     "p_market": 0.6019,
+     "odds_market": 1.56,
+     "odds_estimated": false,
+     "odds_sts_est": 1.52,
+     "fair": 1.69,
+     "min_sts": 1.92,
+     "edge": -0.1035,
+     "ev_after_tax": -0.2111,
+     "disagreement": -0.1054,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U2.5",
+     "label": "Poniżej 2.5 gola",
+     "p": 0.4087,
+     "p_model": 0.5035,
+     "p_market": 0.3981,
+     "odds_market": 2.25,
+     "odds_estimated": false,
+     "odds_sts_est": 2.18,
+     "fair": 2.45,
+     "min_sts": 2.78,
+     "edge": -0.1088,
+     "ev_after_tax": -0.2158,
+     "disagreement": 0.1054,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O3.5",
+     "label": "Powyżej 3.5 gola",
+     "p": 0.2771,
+     "p_model": 0.2771,
+     "p_market": null,
+     "odds_market": 3.37,
+     "odds_estimated": true,
+     "odds_sts_est": 3.27,
+     "fair": 3.61,
+     "min_sts": 4.1,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U3.5",
+     "label": "Poniżej 3.5 gola",
+     "p": 0.7229,
+     "p_model": 0.7229,
+     "p_market": null,
+     "odds_market": 1.29,
+     "odds_estimated": true,
+     "odds_sts_est": 1.25,
+     "fair": 1.38,
+     "min_sts": 1.57,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS",
+     "label": "Obie strzelą: TAK",
+     "p": 0.5495,
+     "p_model": 0.5495,
+     "p_market": null,
+     "odds_market": 1.72,
+     "odds_estimated": true,
+     "odds_sts_est": 1.67,
+     "fair": 1.82,
+     "min_sts": 2.07,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS_NO",
+     "label": "Obie strzelą: NIE",
+     "p": 0.4505,
+     "p_model": 0.4505,
+     "p_market": null,
+     "odds_market": 2.09,
+     "odds_estimated": true,
+     "odds_sts_est": 2.03,
+     "fair": 2.22,
+     "min_sts": 2.52,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    }
+   ]
+  },
+  {
+   "id": "BUNDES:2026-12-04:bayern_munich-paderborn",
+   "league": "BUNDES",
+   "league_name": "Bundesliga",
+   "flag": "🇩🇪",
+   "kickoff": "2026-12-04T19:30:00+00:00",
+   "time_unknown": false,
+   "home": "Bayern Munich",
+   "away": "Paderborn",
+   "lambdas": [
+    3.342,
+    0.933
+   ],
+   "lambdas_raw": [
+    3.342,
+    0.933
+   ],
+   "lineup": null,
+   "why": [],
+   "probs": {
+    "1": 0.8249,
+    "X": 0.1103,
+    "2": 0.0648,
+    "1X": 0.9352,
+    "X2": 0.1751,
+    "12": 0.8897,
+    "O0.5": 0.9836,
+    "U0.5": 0.0164,
+    "O1.5": 0.929,
+    "U1.5": 0.071,
+    "O2.5": 0.7993,
+    "U2.5": 0.2007,
+    "O3.5": 0.6179,
+    "U3.5": 0.3821,
+    "O4.5": 0.4242,
+    "U4.5": 0.5758,
+    "BTTS": 0.5874,
+    "BTTS_NO": 0.4126
+   },
+   "top_scores": [
+    [
+     0.087,
+     "3:0"
+    ],
+    [
+     0.081,
+     "3:1"
+    ],
+    [
+     0.078,
+     "2:0"
+    ],
+    [
+     0.073,
+     "2:1"
+    ],
+    [
+     0.072,
+     "4:0"
+    ]
+   ],
+   "market_probs": {
+    "1": 0.8572,
+    "X": 0.0894,
+    "2": 0.0534,
+    "1X": 0.9466,
+    "X2": 0.1428,
+    "12": 0.9106,
+    "O2.5": 0.8343,
+    "U2.5": 0.1657
+   },
+   "odds_h": 1.15,
+   "odds_d": 8.931363636363637,
+   "odds_a": 14.25590909090909,
+   "odds_o25": 1.1749999999999998,
+   "odds_u25": 4.955,
+   "max_h": 1.2,
+   "max_d": 10.0,
+   "max_a": 18.0,
+   "pin_h": 1.17,
+   "pin_d": 8.48,
+   "pin_a": 15.12,
+   "n_books": 22,
+   "absences": {
+    "home": [],
+    "away": []
+   },
+   "news": {
+    "home": [
+     {
+      "title": "Schalke - Dortmund : le retour du derby de la Ruhr en Bundesliga / After Allemagne",
+      "link": "https://rmcsport.bfmtv.com/football/bundesliga/video-schalke-dortmund-le-retour-du-derby-de-la-ruhr-en-bundesliga-after-allemagne_VN-202612040606.html",
+      "summary": "Il n'y a pas que Bayern Munich vs Dormtund en Allemagne ! Ce week-end un derby historique de l'Allemagne fait son retour après 3 ans d'attente : Schalke vs Dortmund. Un choc autant déséquilibré qu'important pour les deux clubs.\n\nL'After Allemagne se penche sur l'historique de ce duel qui a marqué des générations de supporters et de fans de Bundesliga. Les meilleures anecdotes, l'historique des con",
+      "published": "2026-12-04T15:06:06+00:00",
+      "source": "Home Football - actualités",
+      "injury": false
+     },
+     {
+      "title": "Gegen Paderborn erneut im Kader: FC Bayern bindet 16-jährigen Podar-Stiube",
+      "link": "https://www.kicker.de/gegen-paderborn-erneut-im-kader-fc-bayern-bindet-16-jaehrigen-podar-stiube-1277812/artikel#omrss",
+      "summary": "David Podar-Stiube bleibt dem FC Bayern länger erhalten. Die Münchner verlängerten den Vertrag mit dem Nachwuchskeeper, der in dieser Saison mit 16 Jahren bereits Profiluft schnuppern durfte, vorzeitig.",
+      "published": "2026-12-04T14:43:02+00:00",
+      "source": "kicker Bundesliga News",
+      "injury": false
+     },
+     {
+      "title": "Ma 16 lat i może zostać zmiennikiem Musiali. Bayern już rozmawia",
+      "link": "https://sportowefakty.wp.pl/pilka-nozna/1287535/ma-16-lat-i-moze-zostac-zmiennikiem-musiali-bayern-juz-rozmawia",
+      "summary": "Bayern Monachium chce sprowadzić 16-letniego Linusa Güthera z Unionu Berlin. Według \"Bilda\" Vincent Kompany widzi w nim zmiennika Jamala Musiali, a transfer może dojść do skutku już zimą. W grze jest około 10 mln euro.",
+      "published": "2026-12-04T13:55:09+00:00",
+      "source": "Piłka nożna - aktualne informacje ze świata sportu",
+      "injury": false
+     },
+     {
+      "title": "Solo-Lauf von der Mittellinie: Als Donis Bayerns Niederlage einleitete",
+      "link": "https://www.kicker.de/solo-lauf-von-der-mittellinie-als-donis-bayerns-niederlage-einleitete-1277727/video#omrss",
+      "summary": "Mit einem Solo-Lauf von der Mittellinie hat Anastasios Donis die Niederlage des FC Bayern am letzten Spieltag der Saison 2017/18 eingeleitet. Nach seinem 2:1-Treffer kurz vor der Halbzeit sind die Münchner nicht mehr zurückgekommen, der VfB hingegen gewann als Aufsteiger mit 4:1 beim Meister.",
+      "published": "2026-12-04T11:28:54+00:00",
+      "source": "kicker Bundesliga News",
+      "injury": false
+     }
+    ],
+    "away": [
+     {
+      "title": "Gegen Paderborn erneut im Kader: FC Bayern bindet 16-jährigen Podar-Stiube",
+      "link": "https://www.kicker.de/gegen-paderborn-erneut-im-kader-fc-bayern-bindet-16-jaehrigen-podar-stiube-1277812/artikel#omrss",
+      "summary": "David Podar-Stiube bleibt dem FC Bayern länger erhalten. Die Münchner verlängerten den Vertrag mit dem Nachwuchskeeper, der in dieser Saison mit 16 Jahren bereits Profiluft schnuppern durfte, vorzeitig.",
+      "published": "2026-12-04T14:43:02+00:00",
+      "source": "kicker Bundesliga News",
+      "injury": false
+     }
+    ]
+   },
+   "rest": {
+    "home": 6,
+    "away": 6
+   },
+   "source": "Dixon-Coles (gole + xG)",
+   "unknown": [],
+   "market_margin": 0.0517,
+   "options": [
+    {
+     "key": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.8539,
+     "p_model": 0.8249,
+     "p_market": 0.8572,
+     "odds_market": 1.15,
+     "odds_estimated": false,
+     "odds_sts_est": 1.12,
+     "fair": 1.17,
+     "min_sts": 1.33,
+     "edge": -0.0474,
+     "ev_after_tax": -0.1617,
+     "disagreement": -0.0323,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X",
+     "label": "X (remis)",
+     "p": 0.0915,
+     "p_model": 0.1103,
+     "p_market": 0.0894,
+     "odds_market": 8.93,
+     "odds_estimated": false,
+     "odds_sts_est": 8.66,
+     "fair": 10.93,
+     "min_sts": 12.42,
+     "edge": -0.2072,
+     "ev_after_tax": -0.3023,
+     "disagreement": 0.0209,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "2",
+     "label": "2 (gość)",
+     "p": 0.0545,
+     "p_model": 0.0648,
+     "p_market": 0.0534,
+     "odds_market": 14.26,
+     "odds_estimated": false,
+     "odds_sts_est": 13.83,
+     "fair": 18.34,
+     "min_sts": 20.84,
+     "edge": -0.2458,
+     "ev_after_tax": -0.3363,
+     "disagreement": 0.0114,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.9455,
+     "p_model": 0.9352,
+     "p_market": 0.9466,
+     "odds_market": 1.01,
+     "odds_estimated": true,
+     "odds_sts_est": 0.98,
+     "fair": 1.06,
+     "min_sts": 1.2,
+     "edge": -0.0773,
+     "ev_after_tax": -0.188,
+     "disagreement": -0.0114,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.1461,
+     "p_model": 0.1751,
+     "p_market": 0.1428,
+     "odds_market": 6.67,
+     "odds_estimated": true,
+     "odds_sts_est": 6.47,
+     "fair": 6.85,
+     "min_sts": 7.78,
+     "edge": -0.0553,
+     "ev_after_tax": -0.1687,
+     "disagreement": 0.0323,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "12",
+     "label": "12",
+     "p": 0.9085,
+     "p_model": 0.8897,
+     "p_market": 0.9106,
+     "odds_market": 1.05,
+     "odds_estimated": true,
+     "odds_sts_est": 1.01,
+     "fair": 1.1,
+     "min_sts": 1.25,
+     "edge": -0.0783,
+     "ev_after_tax": -0.1889,
+     "disagreement": -0.0209,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "O1.5",
+     "label": "Powyżej 1.5 gola",
+     "p": 0.929,
+     "p_model": 0.929,
+     "p_market": null,
+     "odds_market": 1.01,
+     "odds_estimated": true,
+     "odds_sts_est": 0.98,
+     "fair": 1.08,
+     "min_sts": 1.22,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U1.5",
+     "label": "Poniżej 1.5 gola",
+     "p": 0.071,
+     "p_model": 0.071,
+     "p_market": null,
+     "odds_market": 13.16,
+     "odds_estimated": true,
+     "odds_sts_est": 12.77,
+     "fair": 14.08,
+     "min_sts": 16.01,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O2.5",
+     "label": "Powyżej 2.5 gola",
+     "p": 0.8308,
+     "p_model": 0.7993,
+     "p_market": 0.8343,
+     "odds_market": 1.17,
+     "odds_estimated": false,
+     "odds_sts_est": 1.14,
+     "fair": 1.2,
+     "min_sts": 1.37,
+     "edge": -0.0531,
+     "ev_after_tax": -0.1667,
+     "disagreement": -0.035,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U2.5",
+     "label": "Poniżej 2.5 gola",
+     "p": 0.1692,
+     "p_model": 0.2007,
+     "p_market": 0.1657,
+     "odds_market": 4.96,
+     "odds_estimated": false,
+     "odds_sts_est": 4.81,
+     "fair": 5.91,
+     "min_sts": 6.72,
+     "edge": -0.1868,
+     "ev_after_tax": -0.2844,
+     "disagreement": 0.035,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O3.5",
+     "label": "Powyżej 3.5 gola",
+     "p": 0.6179,
+     "p_model": 0.6179,
+     "p_market": null,
+     "odds_market": 1.51,
+     "odds_estimated": true,
+     "odds_sts_est": 1.47,
+     "fair": 1.62,
+     "min_sts": 1.84,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U3.5",
+     "label": "Poniżej 3.5 gola",
+     "p": 0.3821,
+     "p_model": 0.3821,
+     "p_market": null,
+     "odds_market": 2.45,
+     "odds_estimated": true,
+     "odds_sts_est": 2.37,
+     "fair": 2.62,
+     "min_sts": 2.97,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS",
+     "label": "Obie strzelą: TAK",
+     "p": 0.5874,
+     "p_model": 0.5874,
+     "p_market": null,
+     "odds_market": 1.61,
+     "odds_estimated": true,
+     "odds_sts_est": 1.56,
+     "fair": 1.7,
+     "min_sts": 1.93,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS_NO",
+     "label": "Obie strzelą: NIE",
+     "p": 0.4126,
+     "p_model": 0.4126,
+     "p_market": null,
+     "odds_market": 2.29,
+     "odds_estimated": true,
+     "odds_sts_est": 2.22,
+     "fair": 2.42,
+     "min_sts": 2.75,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    }
+   ]
+  },
+  {
+   "id": "EKSTRA:2026-12-04:zaglebie-wisla_krakow",
+   "league": "EKSTRA",
+   "league_name": "Ekstraklasa",
+   "flag": "🇵🇱",
+   "kickoff": "2026-12-04T19:30:00+00:00",
+   "time_unknown": false,
+   "home": "Zaglebie",
+   "away": "Wisla",
+   "lambdas": [
+    1.225,
+    1.057
+   ],
+   "lambdas_raw": [
+    1.225,
+    1.057
+   ],
+   "lineup": null,
+   "why": [],
+   "probs": {
+    "1": 0.387,
+    "X": 0.3094,
+    "2": 0.3036,
+    "1X": 0.6964,
+    "X2": 0.613,
+    "12": 0.6906,
+    "O0.5": 0.8851,
+    "U0.5": 0.1149,
+    "O1.5": 0.6777,
+    "U1.5": 0.3223,
+    "O2.5": 0.3991,
+    "U2.5": 0.6009,
+    "O3.5": 0.1969,
+    "U3.5": 0.8031,
+    "O4.5": 0.0816,
+    "U4.5": 0.9184,
+    "BTTS": 0.4736,
+    "BTTS_NO": 0.5264
+   },
+   "top_scores": [
+    [
+     0.145,
+     "1:1"
+    ],
+    [
+     0.115,
+     "0:0"
+    ],
+    [
+     0.112,
+     "1:0"
+    ],
+    [
+     0.095,
+     "0:1"
+    ],
+    [
+     0.081,
+     "2:1"
+    ]
+   ],
+   "market_probs": {
+    "1": 0.284,
+    "X": 0.2797,
+    "2": 0.4364,
+    "1X": 0.5636,
+    "X2": 0.716,
+    "12": 0.7203,
+    "O2.5": 0.4658,
+    "U2.5": 0.5342
+   },
+   "odds_h": 3.1955,
+   "odds_d": 3.2405,
+   "odds_a": 2.1495000000000006,
+   "odds_o25": 1.9708333333333332,
+   "odds_u25": 1.7449999999999999,
+   "max_h": 3.55,
+   "max_d": 3.4,
+   "max_a": 2.28,
+   "pin_h": 3.5,
+   "pin_d": 3.28,
+   "pin_a": 2.24,
+   "n_books": 20,
+   "absences": {
+    "home": [],
+    "away": []
+   },
+   "news": {
+    "home": [],
+    "away": [
+     {
+      "title": "Sławomir Peszko uczy się podstaw piłki. Tylko szkoda, że na żywym organizmie",
+      "link": "https://weszlo.com/zaskakujace-odkrycie-slawomira-peszki-jakosc-sztabu-szkoleniowego-jednak-ma-znaczenie",
+      "summary": "  Latem łudziliśmy się, że Wieczysta Kraków w Ekstraklasie nie okaże się tym, na co najwięcej wskazywało, czyli spalarnią pieniędzy wydawanych bez większego ładu i składu. Tyle dobrze, że przynajmniej pieniędzy prywatnych, ale dym z pieca jest ten sam. Praktyka pokazała, że niestety wszystkie obawy się potwierdziły. Nie mogło być jednak inaczej, skoro dyrektor sportowy Sławomir Peszko najwyraźniej",
+      "published": "2026-12-04T13:09:58+00:00",
+      "source": "weszlo.com",
+      "injury": false
+     },
+     {
+      "title": "Rozwiał wątpliwości. Peszko mówi otwarcie, kogo chce pozyskać Wieczysta",
+      "link": "https://sportowefakty.wp.pl/pilka-nozna/1287505/rozwial-watpliwosci-peszko-mowi-otwarcie-kogo-chce-pozyskac-wieczysta",
+      "summary": "Defensywny pomocnik ma być priorytetem Wieczystej Kraków na zimowe okno transferowe. - Potrzebujemy dwóch, trzech piłkarzy, którzy są gotowi na walkę o Ekstraklasę i mniej więcej znający ligę - mówi wiceprezes klubu Sławomir Peszko.",
+      "published": "2026-12-04T11:34:12+00:00",
+      "source": "Piłka nożna - aktualne informacje ze świata sportu",
+      "injury": false
+     }
+    ]
+   },
+   "rest": {
+    "home": 6,
+    "away": 6
+   },
+   "source": "Dixon-Coles (gole)",
+   "unknown": [],
+   "market_margin": 0.0868,
+   "options": [
+    {
+     "key": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.2943,
+     "p_model": 0.387,
+     "p_market": 0.284,
+     "odds_market": 3.2,
+     "odds_estimated": false,
+     "odds_sts_est": 3.1,
+     "fair": 3.4,
+     "min_sts": 3.86,
+     "edge": -0.0879,
+     "ev_after_tax": -0.1974,
+     "disagreement": 0.103,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X",
+     "label": "X (remis)",
+     "p": 0.2827,
+     "p_model": 0.3094,
+     "p_market": 0.2797,
+     "odds_market": 3.24,
+     "odds_estimated": false,
+     "odds_sts_est": 3.14,
+     "fair": 3.54,
+     "min_sts": 4.02,
+     "edge": -0.1115,
+     "ev_after_tax": -0.2182,
+     "disagreement": 0.0297,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "2",
+     "label": "2 (gość)",
+     "p": 0.4231,
+     "p_model": 0.3036,
+     "p_market": 0.4364,
+     "odds_market": 2.15,
+     "odds_estimated": false,
+     "odds_sts_est": 2.09,
+     "fair": 2.36,
+     "min_sts": 2.69,
+     "edge": -0.1178,
+     "ev_after_tax": -0.2237,
+     "disagreement": -0.1328,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.5769,
+     "p_model": 0.6964,
+     "p_market": 0.5636,
+     "odds_market": 1.69,
+     "odds_estimated": true,
+     "odds_sts_est": 1.64,
+     "fair": 1.73,
+     "min_sts": 1.97,
+     "edge": -0.0544,
+     "ev_after_tax": -0.1679,
+     "disagreement": 0.1328,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.7057,
+     "p_model": 0.613,
+     "p_market": 0.716,
+     "odds_market": 1.33,
+     "odds_estimated": true,
+     "odds_sts_est": 1.29,
+     "fair": 1.42,
+     "min_sts": 1.61,
+     "edge": -0.0895,
+     "ev_after_tax": -0.1987,
+     "disagreement": -0.103,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "12",
+     "label": "12",
+     "p": 0.7173,
+     "p_model": 0.6906,
+     "p_market": 0.7203,
+     "odds_market": 1.32,
+     "odds_estimated": true,
+     "odds_sts_est": 1.28,
+     "fair": 1.39,
+     "min_sts": 1.58,
+     "edge": -0.08,
+     "ev_after_tax": -0.1904,
+     "disagreement": -0.0297,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "O1.5",
+     "label": "Powyżej 1.5 gola",
+     "p": 0.6777,
+     "p_model": 0.6777,
+     "p_market": null,
+     "odds_market": 1.38,
+     "odds_estimated": true,
+     "odds_sts_est": 1.34,
+     "fair": 1.48,
+     "min_sts": 1.68,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U1.5",
+     "label": "Poniżej 1.5 gola",
+     "p": 0.3223,
+     "p_model": 0.3223,
+     "p_market": null,
+     "odds_market": 2.9,
+     "odds_estimated": true,
+     "odds_sts_est": 2.81,
+     "fair": 3.1,
+     "min_sts": 3.53,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O2.5",
+     "label": "Powyżej 2.5 gola",
+     "p": 0.4591,
+     "p_model": 0.3991,
+     "p_market": 0.4658,
+     "odds_market": 1.97,
+     "odds_estimated": false,
+     "odds_sts_est": 1.91,
+     "fair": 2.18,
+     "min_sts": 2.48,
+     "edge": -0.1223,
+     "ev_after_tax": -0.2276,
+     "disagreement": -0.0667,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U2.5",
+     "label": "Poniżej 2.5 gola",
+     "p": 0.5409,
+     "p_model": 0.6009,
+     "p_market": 0.5342,
+     "odds_market": 1.74,
+     "odds_estimated": false,
+     "odds_sts_est": 1.69,
+     "fair": 1.85,
+     "min_sts": 2.1,
+     "edge": -0.0845,
+     "ev_after_tax": -0.1943,
+     "disagreement": 0.0667,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O3.5",
+     "label": "Powyżej 3.5 gola",
+     "p": 0.1969,
+     "p_model": 0.1969,
+     "p_market": null,
+     "odds_market": 4.75,
+     "odds_estimated": true,
+     "odds_sts_est": 4.6,
+     "fair": 5.08,
+     "min_sts": 5.77,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U3.5",
+     "label": "Poniżej 3.5 gola",
+     "p": 0.8031,
+     "p_model": 0.8031,
+     "p_market": null,
+     "odds_market": 1.16,
+     "odds_estimated": true,
+     "odds_sts_est": 1.13,
+     "fair": 1.25,
+     "min_sts": 1.41,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS",
+     "label": "Obie strzelą: TAK",
+     "p": 0.4736,
+     "p_model": 0.4736,
+     "p_market": null,
+     "odds_market": 1.99,
+     "odds_estimated": true,
+     "odds_sts_est": 1.93,
+     "fair": 2.11,
+     "min_sts": 2.4,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS_NO",
+     "label": "Obie strzelą: NIE",
+     "p": 0.5264,
+     "p_model": 0.5264,
+     "p_market": null,
+     "odds_market": 1.79,
+     "odds_estimated": true,
+     "odds_sts_est": 1.74,
+     "fair": 1.9,
+     "min_sts": 2.16,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    }
+   ]
+  },
+  {
+   "id": "LIGUE1:2026-12-04:toulouse-paris_sg",
+   "league": "LIGUE1",
+   "league_name": "Ligue 1",
+   "flag": "🇫🇷",
+   "kickoff": "2026-12-04T19:45:00+00:00",
+   "time_unknown": false,
+   "home": "Toulouse",
+   "away": "Paris SG",
+   "lambdas": [
+    1.102,
+    1.908
+   ],
+   "lambdas_raw": [
+    1.102,
+    1.908
+   ],
+   "lineup": null,
+   "why": [],
+   "probs": {
+    "1": 0.2129,
+    "X": 0.2288,
+    "2": 0.5583,
+    "1X": 0.4417,
+    "X2": 0.7871,
+    "12": 0.7712,
+    "O0.5": 0.9473,
+    "U0.5": 0.0527,
+    "O1.5": 0.8058,
+    "U1.5": 0.1942,
+    "O2.5": 0.5791,
+    "U2.5": 0.4209,
+    "O3.5": 0.3551,
+    "U3.5": 0.6449,
+    "O4.5": 0.1865,
+    "U4.5": 0.8135,
+    "BTTS": 0.5722,
+    "BTTS_NO": 0.4278
+   },
+   "top_scores": [
+    [
+     0.107,
+     "1:1"
+    ],
+    [
+     0.099,
+     "1:2"
+    ],
+    [
+     0.091,
+     "0:1"
+    ],
+    [
+     0.09,
+     "0:2"
+    ],
+    [
+     0.063,
+     "1:3"
+    ]
+   ],
+   "market_probs": {
+    "1": 0.1277,
+    "X": 0.1728,
+    "2": 0.6995,
+    "1X": 0.3005,
+    "X2": 0.8723,
+    "12": 0.8272,
+    "O2.5": 0.6877,
+    "U2.5": 0.3123
+   },
+   "odds_h": 6.873809523809523,
+   "odds_d": 5.178571428571429,
+   "odds_a": 1.3976190476190473,
+   "odds_o25": 1.41,
+   "odds_u25": 2.91,
+   "max_h": 7.85,
+   "max_d": 5.5,
+   "max_a": 1.49,
+   "pin_h": 7.33,
+   "pin_d": 5.26,
+   "pin_a": 1.42,
+   "n_books": 21,
+   "absences": {
+    "home": [],
+    "away": []
+   },
+   "news": {
+    "home": [
+     {
+      "title": "Ligue 1 : Le programme de la 13e journée avec OM - Nice",
+      "link": "https://rmcsport.bfmtv.com/football/ligue-1/video-ligue-1-le-programme-de-la-13e-journee-avec-om-nice_VN-202612040407.html",
+      "summary": "Neuf rencontres à suivre, du 4 au 6 décembre pour le compte de la J13 de la saison 2026/27. Le leader PSG se déplace à Toulouse. Son dauphin le Paris FC accueille Le Mans. Dimanche soir, l'OM reçoit l'OGC Nice.   ",
+      "published": "2026-12-04T10:11:35+00:00",
+      "source": "Home Football - actualités",
+      "injury": false
+     },
+     {
+      "title": "Toulouse - PSG en direct : à quelle heure et sur quelle chaîne TV regarder le match de Ligue 1 ?",
+      "link": "https://rmcsport.bfmtv.com/football/ligue-1/toulouse-psg-en-direct-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-match-de-ligue-1_AN-202612040017.html",
+      "summary": "Le PSG veut conforter sa place de leader ! Malgré plusieurs absences dans le secteur offensif, les hommes de Luis Enrique poursuivent leur marche en avant en championnat face à Toulouse. Voici toutes les informations pour suivre cette affiche en direct.     ",
+      "published": "2026-12-04T05:20:00+00:00",
+      "source": "Home Football - actualités",
+      "injury": false
+     }
+    ],
+    "away": [
+     {
+      "title": "Paris FC - Le Mans : \"Même menés 3-0, ils vont y croire\", Maxime Lopez \"méfiant\" mais confiant",
+      "link": "https://rmcsport.bfmtv.com/football/ligue-1/video-paris-fc-le-mans-meme-menes-3-0-ils-vont-y-croire-maxime-lopez-mefiant-mais-confiant_VN-202612040561.html",
+      "summary": "Le Mans a pris pour habitude de marquer, et de marquer beaucoup, en fin de rencontre. Une force clairement identifiée par le Paris FC assure Maxime Lopez, avant de recevoir les promus lors de la 13e journée de Ligue 1.   ",
+      "published": "2026-12-04T14:08:26+00:00",
+      "source": "Home Football - actualités",
+      "injury": false
+     },
+     {
+      "title": "Ligue 1 : Le programme de la 13e journée avec OM - Nice",
+      "link": "https://rmcsport.bfmtv.com/football/ligue-1/video-ligue-1-le-programme-de-la-13e-journee-avec-om-nice_VN-202612040407.html",
+      "summary": "Neuf rencontres à suivre, du 4 au 6 décembre pour le compte de la J13 de la saison 2026/27. Le leader PSG se déplace à Toulouse. Son dauphin le Paris FC accueille Le Mans. Dimanche soir, l'OM reçoit l'OGC Nice.   ",
+      "published": "2026-12-04T10:11:35+00:00",
+      "source": "Home Football - actualités",
+      "injury": false
+     }
+    ]
+   },
+   "rest": {
+    "home": 5,
+    "away": 6
+   },
+   "source": "Dixon-Coles (gole + xG)",
+   "unknown": [],
+   "market_margin": 0.0541,
+   "options": [
+    {
+     "key": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.1362,
+     "p_model": 0.2129,
+     "p_market": 0.1277,
+     "odds_market": 6.87,
+     "odds_estimated": false,
+     "odds_sts_est": 6.67,
+     "fair": 7.34,
+     "min_sts": 8.34,
+     "edge": -0.0917,
+     "ev_after_tax": -0.2007,
+     "disagreement": 0.0852,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X",
+     "label": "X (remis)",
+     "p": 0.1784,
+     "p_model": 0.2288,
+     "p_market": 0.1728,
+     "odds_market": 5.18,
+     "odds_estimated": false,
+     "odds_sts_est": 5.02,
+     "fair": 5.61,
+     "min_sts": 6.37,
+     "edge": -0.1039,
+     "ev_after_tax": -0.2114,
+     "disagreement": 0.056,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "2",
+     "label": "2 (gość)",
+     "p": 0.6854,
+     "p_model": 0.5583,
+     "p_market": 0.6995,
+     "odds_market": 1.4,
+     "odds_estimated": false,
+     "odds_sts_est": 1.36,
+     "fair": 1.46,
+     "min_sts": 1.66,
+     "edge": -0.0708,
+     "ev_after_tax": -0.1823,
+     "disagreement": -0.1412,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.3146,
+     "p_model": 0.4417,
+     "p_market": 0.3005,
+     "odds_market": 3.17,
+     "odds_estimated": true,
+     "odds_sts_est": 3.07,
+     "fair": 3.18,
+     "min_sts": 3.61,
+     "edge": -0.0328,
+     "ev_after_tax": -0.1488,
+     "disagreement": 0.1412,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.8638,
+     "p_model": 0.7871,
+     "p_market": 0.8723,
+     "odds_market": 1.09,
+     "odds_estimated": true,
+     "odds_sts_est": 1.06,
+     "fair": 1.16,
+     "min_sts": 1.32,
+     "edge": -0.0852,
+     "ev_after_tax": -0.195,
+     "disagreement": -0.0852,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "12",
+     "label": "12",
+     "p": 0.8216,
+     "p_model": 0.7712,
+     "p_market": 0.8272,
+     "odds_market": 1.15,
+     "odds_estimated": true,
+     "odds_sts_est": 1.12,
+     "fair": 1.22,
+     "min_sts": 1.38,
+     "edge": -0.0824,
+     "ev_after_tax": -0.1926,
+     "disagreement": -0.056,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "O1.5",
+     "label": "Powyżej 1.5 gola",
+     "p": 0.8058,
+     "p_model": 0.8058,
+     "p_market": null,
+     "odds_market": 1.16,
+     "odds_estimated": true,
+     "odds_sts_est": 1.13,
+     "fair": 1.24,
+     "min_sts": 1.41,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U1.5",
+     "label": "Poniżej 1.5 gola",
+     "p": 0.1942,
+     "p_model": 0.1942,
+     "p_market": null,
+     "odds_market": 4.81,
+     "odds_estimated": true,
+     "odds_sts_est": 4.67,
+     "fair": 5.15,
+     "min_sts": 5.85,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O2.5",
+     "label": "Powyżej 2.5 gola",
+     "p": 0.6769,
+     "p_model": 0.5791,
+     "p_market": 0.6877,
+     "odds_market": 1.41,
+     "odds_estimated": false,
+     "odds_sts_est": 1.37,
+     "fair": 1.48,
+     "min_sts": 1.68,
+     "edge": -0.0743,
+     "ev_after_tax": -0.1854,
+     "disagreement": -0.1086,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U2.5",
+     "label": "Poniżej 2.5 gola",
+     "p": 0.3231,
+     "p_model": 0.4209,
+     "p_market": 0.3123,
+     "odds_market": 2.91,
+     "odds_estimated": false,
+     "odds_sts_est": 2.82,
+     "fair": 3.09,
+     "min_sts": 3.52,
+     "edge": -0.0879,
+     "ev_after_tax": -0.1973,
+     "disagreement": 0.1086,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O3.5",
+     "label": "Powyżej 3.5 gola",
+     "p": 0.3551,
+     "p_model": 0.3551,
+     "p_market": null,
+     "odds_market": 2.63,
+     "odds_estimated": true,
+     "odds_sts_est": 2.55,
+     "fair": 2.82,
+     "min_sts": 3.2,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U3.5",
+     "label": "Poniżej 3.5 gola",
+     "p": 0.6449,
+     "p_model": 0.6449,
+     "p_market": null,
+     "odds_market": 1.45,
+     "odds_estimated": true,
+     "odds_sts_est": 1.41,
+     "fair": 1.55,
+     "min_sts": 1.76,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS",
+     "label": "Obie strzelą: TAK",
+     "p": 0.5722,
+     "p_model": 0.5722,
+     "p_market": null,
+     "odds_market": 1.65,
+     "odds_estimated": true,
+     "odds_sts_est": 1.6,
+     "fair": 1.75,
+     "min_sts": 1.99,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS_NO",
+     "label": "Obie strzelą: NIE",
+     "p": 0.4278,
+     "p_model": 0.4278,
+     "p_market": null,
+     "odds_market": 2.21,
+     "odds_estimated": true,
+     "odds_sts_est": 2.14,
+     "fair": 2.34,
+     "min_sts": 2.66,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    }
+   ]
+  },
+  {
+   "id": "SERIEA:2026-12-04:bologna-roma",
+   "league": "SERIEA",
+   "league_name": "Serie A",
+   "flag": "🇮🇹",
+   "kickoff": "2026-12-04T19:45:00+00:00",
+   "time_unknown": false,
+   "home": "Bologna",
+   "away": "Roma",
+   "lambdas": [
+    1.041,
+    1.827
+   ],
+   "lambdas_raw": [
+    1.041,
+    1.827
+   ],
+   "lineup": null,
+   "why": [],
+   "probs": {
+    "1": 0.2144,
+    "X": 0.2268,
+    "2": 0.5588,
+    "1X": 0.4412,
+    "X2": 0.7856,
+    "12": 0.7732,
+    "O0.5": 0.944,
+    "U0.5": 0.056,
+    "O1.5": 0.7794,
+    "U1.5": 0.2206,
+    "O2.5": 0.5466,
+    "U2.5": 0.4534,
+    "O3.5": 0.3232,
+    "U3.5": 0.6768,
+    "O4.5": 0.163,
+    "U4.5": 0.837,
+    "BTTS": 0.5419,
+    "BTTS_NO": 0.4581
+   },
+   "top_scores": [
+    [
+     0.107,
+     "1:1"
+    ],
+    [
+     0.105,
+     "0:1"
+    ],
+    [
+     0.099,
+     "1:2"
+    ],
+    [
+     0.095,
+     "0:2"
+    ],
+    [
+     0.06,
+     "1:3"
+    ]
+   ],
+   "market_probs": {
+    "1": 0.1924,
+    "X": 0.2462,
+    "2": 0.5614,
+    "1X": 0.4386,
+    "X2": 0.8076,
+    "12": 0.7538,
+    "O2.5": 0.5251,
+    "U2.5": 0.4749
+   },
+   "odds_h": 4.75375,
+   "odds_d": 3.765,
+   "odds_a": 1.7266666666666666,
+   "odds_o25": 1.815294117647059,
+   "odds_u25": 1.9923529411764709,
+   "max_h": 5.2,
+   "max_d": 3.96,
+   "max_a": 1.82,
+   "pin_h": 5.0,
+   "pin_d": 3.79,
+   "pin_a": 1.76,
+   "n_books": 24,
+   "absences": {
+    "home": [],
+    "away": []
+   },
+   "news": {
+    "home": [],
+    "away": []
+   },
+   "rest": {
+    "home": 7,
+    "away": 5
+   },
+   "source": "Dixon-Coles (gole + xG)",
+   "unknown": [],
+   "market_margin": 0.0551,
+   "options": [
+    {
+     "key": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.1946,
+     "p_model": 0.2144,
+     "p_market": 0.1924,
+     "odds_market": 4.75,
+     "odds_estimated": false,
+     "odds_sts_est": 4.61,
+     "fair": 5.14,
+     "min_sts": 5.84,
+     "edge": -0.1026,
+     "ev_after_tax": -0.2103,
+     "disagreement": 0.022,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X",
+     "label": "X (remis)",
+     "p": 0.2443,
+     "p_model": 0.2268,
+     "p_market": 0.2462,
+     "odds_market": 3.77,
+     "odds_estimated": false,
+     "odds_sts_est": 3.65,
+     "fair": 4.09,
+     "min_sts": 4.65,
+     "edge": -0.1079,
+     "ev_after_tax": -0.2149,
+     "disagreement": -0.0194,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "2",
+     "label": "2 (gość)",
+     "p": 0.5611,
+     "p_model": 0.5588,
+     "p_market": 0.5614,
+     "odds_market": 1.73,
+     "odds_estimated": false,
+     "odds_sts_est": 1.67,
+     "fair": 1.78,
+     "min_sts": 2.03,
+     "edge": -0.0602,
+     "ev_after_tax": -0.173,
+     "disagreement": -0.0026,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.4389,
+     "p_model": 0.4412,
+     "p_market": 0.4386,
+     "odds_market": 2.17,
+     "odds_estimated": true,
+     "odds_sts_est": 2.11,
+     "fair": 2.28,
+     "min_sts": 2.59,
+     "edge": -0.0757,
+     "ev_after_tax": -0.1866,
+     "disagreement": 0.0026,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.8054,
+     "p_model": 0.7856,
+     "p_market": 0.8076,
+     "odds_market": 1.18,
+     "odds_estimated": true,
+     "odds_sts_est": 1.14,
+     "fair": 1.24,
+     "min_sts": 1.41,
+     "edge": -0.0787,
+     "ev_after_tax": -0.1893,
+     "disagreement": -0.022,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "12",
+     "label": "12",
+     "p": 0.7557,
+     "p_model": 0.7732,
+     "p_market": 0.7538,
+     "odds_market": 1.26,
+     "odds_estimated": true,
+     "odds_sts_est": 1.23,
+     "fair": 1.32,
+     "min_sts": 1.5,
+     "edge": -0.0738,
+     "ev_after_tax": -0.185,
+     "disagreement": 0.0194,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "O1.5",
+     "label": "Powyżej 1.5 gola",
+     "p": 0.7794,
+     "p_model": 0.7794,
+     "p_market": null,
+     "odds_market": 1.2,
+     "odds_estimated": true,
+     "odds_sts_est": 1.16,
+     "fair": 1.28,
+     "min_sts": 1.46,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U1.5",
+     "label": "Poniżej 1.5 gola",
+     "p": 0.2206,
+     "p_model": 0.2206,
+     "p_market": null,
+     "odds_market": 4.24,
+     "odds_estimated": true,
+     "odds_sts_est": 4.11,
+     "fair": 4.53,
+     "min_sts": 5.15,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O2.5",
+     "label": "Powyżej 2.5 gola",
+     "p": 0.5273,
+     "p_model": 0.5466,
+     "p_market": 0.5251,
+     "odds_market": 1.82,
+     "odds_estimated": false,
+     "odds_sts_est": 1.76,
+     "fair": 1.9,
+     "min_sts": 2.16,
+     "edge": -0.0716,
+     "ev_after_tax": -0.183,
+     "disagreement": 0.0215,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U2.5",
+     "label": "Poniżej 2.5 gola",
+     "p": 0.4727,
+     "p_model": 0.4534,
+     "p_market": 0.4749,
+     "odds_market": 1.99,
+     "odds_estimated": false,
+     "odds_sts_est": 1.93,
+     "fair": 2.12,
+     "min_sts": 2.4,
+     "edge": -0.0864,
+     "ev_after_tax": -0.196,
+     "disagreement": -0.0215,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O3.5",
+     "label": "Powyżej 3.5 gola",
+     "p": 0.3232,
+     "p_model": 0.3232,
+     "p_market": null,
+     "odds_market": 2.89,
+     "odds_estimated": true,
+     "odds_sts_est": 2.8,
+     "fair": 3.09,
+     "min_sts": 3.52,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U3.5",
+     "label": "Poniżej 3.5 gola",
+     "p": 0.6768,
+     "p_model": 0.6768,
+     "p_market": null,
+     "odds_market": 1.38,
+     "odds_estimated": true,
+     "odds_sts_est": 1.34,
+     "fair": 1.48,
+     "min_sts": 1.68,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS",
+     "label": "Obie strzelą: TAK",
+     "p": 0.5419,
+     "p_model": 0.5419,
+     "p_market": null,
+     "odds_market": 1.74,
+     "odds_estimated": true,
+     "odds_sts_est": 1.69,
+     "fair": 1.85,
+     "min_sts": 2.1,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS_NO",
+     "label": "Obie strzelą: NIE",
+     "p": 0.4581,
+     "p_model": 0.4581,
+     "p_market": null,
+     "odds_market": 2.06,
+     "odds_estimated": true,
+     "odds_sts_est": 2.0,
+     "fair": 2.18,
+     "min_sts": 2.48,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    }
+   ]
+  },
+  {
+   "id": "LALIGA:2026-12-04:alaves-espanol",
+   "league": "LALIGA",
+   "league_name": "LaLiga",
+   "flag": "🇪🇸",
+   "kickoff": "2026-12-04T20:00:00+00:00",
+   "time_unknown": false,
+   "home": "Alaves",
+   "away": "Espanol",
+   "lambdas": [
+    1.302,
+    0.94
+   ],
+   "lambdas_raw": [
+    1.302,
+    0.94
+   ],
+   "lineup": null,
+   "why": [],
+   "probs": {
+    "1": 0.4442,
+    "X": 0.2912,
+    "2": 0.2646,
+    "1X": 0.7354,
+    "X2": 0.5558,
+    "12": 0.7088,
+    "O0.5": 0.8891,
+    "U0.5": 0.1109,
+    "O1.5": 0.6601,
+    "U1.5": 0.3399,
+    "O2.5": 0.3885,
+    "U2.5": 0.6115,
+    "O3.5": 0.1889,
+    "U3.5": 0.8111,
+    "O4.5": 0.0771,
+    "U4.5": 0.9229,
+    "BTTS": 0.4482,
+    "BTTS_NO": 0.5518
+   },
+   "top_scores": [
+    [
+     0.135,
+     "1:1"
+    ],
+    [
+     0.134,
+     "1:0"
+    ],
+    [
+     0.111,
+     "0:0"
+    ],
+    [
+     0.095,
+     "0:1"
+    ],
+    [
+     0.09,
+     "2:0"
+    ]
+   ],
+   "market_probs": {
+    "1": 0.4981,
+    "X": 0.2772,
+    "2": 0.2247,
+    "1X": 0.7753,
+    "X2": 0.5019,
+    "12": 0.7228,
+    "O2.5": 0.4413,
+    "U2.5": 0.5587
+   },
+   "odds_h": 1.9375000000000004,
+   "odds_d": 3.3795,
+   "odds_a": 4.123500000000001,
+   "odds_o25": 2.126923076923077,
+   "odds_u25": 1.7107692307692308,
+   "max_h": 2.02,
+   "max_d": 3.56,
+   "max_a": 4.4,
+   "pin_h": 1.99,
+   "pin_d": 3.43,
+   "pin_a": 4.3,
+   "n_books": 20,
+   "absences": {
+    "home": [],
+    "away": []
+   },
+   "news": {
+    "home": [
+     {
+      "title": "Alavés - Espanyol | El efecto Sarabia, a prueba en Vitoria: previa, análisis, pronóstico y predicción",
+      "link": "https://www.marca.com/futbol/primera-division/2026/12/03/alaves-espanyol-efecto-sarabia-prueba-vitoria-previa-analisis-pronostico-prediccion.html",
+      "summary": "Partido de la jornada 15 de LaLiga EA Sports",
+      "published": "2026-12-03T20:53:31+00:00",
+      "source": "Primera División",
+      "injury": false
+     },
+     {
+      "title": "Eder Sarabia: \"El Alavés es uno de los equipos más en forma\"",
+      "link": "https://www.marca.com/futbol/espanyol/2026/12/03/eder-sarabia-alaves-equipos-forma.html",
+      "summary": "El técnico del Espanyol comparecía en la previa de mañana del duelo ante el Alavés",
+      "published": "2026-12-03T19:35:26+00:00",
+      "source": "Primera División",
+      "injury": false
+     }
+    ],
+    "away": []
+   },
+   "rest": {
+    "home": 6,
+    "away": 4
+   },
+   "source": "Dixon-Coles (gole + xG)",
+   "unknown": [],
+   "market_margin": 0.0545,
+   "options": [
+    {
+     "key": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4927,
+     "p_model": 0.4442,
+     "p_market": 0.4981,
+     "odds_market": 1.94,
+     "odds_estimated": false,
+     "odds_sts_est": 1.88,
+     "fair": 2.03,
+     "min_sts": 2.31,
+     "edge": -0.074,
+     "ev_after_tax": -0.1851,
+     "disagreement": -0.0539,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X",
+     "label": "X (remis)",
+     "p": 0.2786,
+     "p_model": 0.2912,
+     "p_market": 0.2772,
+     "odds_market": 3.38,
+     "odds_estimated": false,
+     "odds_sts_est": 3.28,
+     "fair": 3.59,
+     "min_sts": 4.08,
+     "edge": -0.0868,
+     "ev_after_tax": -0.1964,
+     "disagreement": 0.014,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "2",
+     "label": "2 (gość)",
+     "p": 0.2287,
+     "p_model": 0.2646,
+     "p_market": 0.2247,
+     "odds_market": 4.12,
+     "odds_estimated": false,
+     "odds_sts_est": 4.0,
+     "fair": 4.37,
+     "min_sts": 4.97,
+     "edge": -0.0852,
+     "ev_after_tax": -0.1949,
+     "disagreement": 0.0399,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.7713,
+     "p_model": 0.7354,
+     "p_market": 0.7753,
+     "odds_market": 1.23,
+     "odds_estimated": true,
+     "odds_sts_est": 1.19,
+     "fair": 1.3,
+     "min_sts": 1.47,
+     "edge": -0.0809,
+     "ev_after_tax": -0.1912,
+     "disagreement": -0.0399,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.5073,
+     "p_model": 0.5558,
+     "p_market": 0.5019,
+     "odds_market": 1.9,
+     "odds_estimated": true,
+     "odds_sts_est": 1.84,
+     "fair": 1.97,
+     "min_sts": 2.24,
+     "edge": -0.0663,
+     "ev_after_tax": -0.1783,
+     "disagreement": 0.0539,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "12",
+     "label": "12",
+     "p": 0.7214,
+     "p_model": 0.7088,
+     "p_market": 0.7228,
+     "odds_market": 1.32,
+     "odds_estimated": true,
+     "odds_sts_est": 1.28,
+     "fair": 1.39,
+     "min_sts": 1.58,
+     "edge": -0.078,
+     "ev_after_tax": -0.1886,
+     "disagreement": -0.014,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "O1.5",
+     "label": "Powyżej 1.5 gola",
+     "p": 0.6601,
+     "p_model": 0.6601,
+     "p_market": null,
+     "odds_market": 1.42,
+     "odds_estimated": true,
+     "odds_sts_est": 1.37,
+     "fair": 1.51,
+     "min_sts": 1.72,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U1.5",
+     "label": "Poniżej 1.5 gola",
+     "p": 0.3399,
+     "p_model": 0.3399,
+     "p_market": null,
+     "odds_market": 2.75,
+     "odds_estimated": true,
+     "odds_sts_est": 2.67,
+     "fair": 2.94,
+     "min_sts": 3.34,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O2.5",
+     "label": "Powyżej 2.5 gola",
+     "p": 0.436,
+     "p_model": 0.3885,
+     "p_market": 0.4413,
+     "odds_market": 2.13,
+     "odds_estimated": false,
+     "odds_sts_est": 2.06,
+     "fair": 2.29,
+     "min_sts": 2.61,
+     "edge": -0.1005,
+     "ev_after_tax": -0.2084,
+     "disagreement": -0.0528,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U2.5",
+     "label": "Poniżej 2.5 gola",
+     "p": 0.564,
+     "p_model": 0.6115,
+     "p_market": 0.5587,
+     "odds_market": 1.71,
+     "odds_estimated": false,
+     "odds_sts_est": 1.66,
+     "fair": 1.77,
+     "min_sts": 2.01,
+     "edge": -0.0641,
+     "ev_after_tax": -0.1764,
+     "disagreement": 0.0528,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O3.5",
+     "label": "Powyżej 3.5 gola",
+     "p": 0.1889,
+     "p_model": 0.1889,
+     "p_market": null,
+     "odds_market": 4.95,
+     "odds_estimated": true,
+     "odds_sts_est": 4.8,
+     "fair": 5.29,
+     "min_sts": 6.02,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U3.5",
+     "label": "Poniżej 3.5 gola",
+     "p": 0.8111,
+     "p_model": 0.8111,
+     "p_market": null,
+     "odds_market": 1.15,
+     "odds_estimated": true,
+     "odds_sts_est": 1.12,
+     "fair": 1.23,
+     "min_sts": 1.4,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS",
+     "label": "Obie strzelą: TAK",
+     "p": 0.4482,
+     "p_model": 0.4482,
+     "p_market": null,
+     "odds_market": 2.1,
+     "odds_estimated": true,
+     "odds_sts_est": 2.04,
+     "fair": 2.23,
+     "min_sts": 2.54,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS_NO",
+     "label": "Obie strzelą: NIE",
+     "p": 0.5518,
+     "p_model": 0.5518,
+     "p_market": null,
+     "odds_market": 1.71,
+     "odds_estimated": true,
+     "odds_sts_est": 1.66,
+     "fair": 1.81,
+     "min_sts": 2.06,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    }
+   ]
+  }
+ ],
+ "generated": "2026-12-04T16:03:23.372001+00:00",
+ "models": {
+  "EPL": {
+   "n": 890,
+   "home_adv": 0.198,
+   "rho": -0.089,
+   "avg_goals": 2.79,
+   "last": "2026-12-03",
+   "table": [
+    [
+     "Arsenal",
+     0.807
+    ],
+    [
+     "Man City",
+     0.629
+    ],
+    [
+     "Liverpool",
+     0.441
+    ],
+    [
+     "Brighton",
+     0.416
+    ],
+    [
+     "Brentford",
+     0.357
+    ],
+    [
+     "Bournemouth",
+     0.264
+    ],
+    [
+     "Hull",
+     0.188
+    ],
+    [
+     "Leeds",
+     0.182
+    ],
+    [
+     "Chelsea",
+     0.156
+    ],
+    [
+     "Aston Villa",
+     0.153
+    ],
+    [
+     "Newcastle",
+     0.134
+    ],
+    [
+     "Nott'm Forest",
+     0.077
+    ],
+    [
+     "Man United",
+     0.019
+    ],
+    [
+     "Everton",
+     -0.006
+    ],
+    [
+     "Fulham",
+     -0.011
+    ],
+    [
+     "Tottenham",
+     -0.024
+    ],
+    [
+     "West Ham",
+     -0.174
+    ],
+    [
+     "Sunderland",
+     -0.22
+    ],
+    [
+     "Crystal Palace",
+     -0.26
+    ],
+    [
+     "Coventry",
+     -0.3
+    ],
+    [
+     "Ipswich",
+     -0.462
+    ],
+    [
+     "Wolves",
+     -0.465
+    ],
+    [
+     "Burnley",
+     -0.488
+    ]
+   ]
+  },
+  "LALIGA": {
+   "n": 901,
+   "home_adv": 0.245,
+   "rho": -0.036,
+   "avg_goals": 2.76,
+   "last": "2026-12-02",
+   "table": [
+    [
+     "Barcelona",
+     1.094
+    ],
+    [
+     "Real Madrid",
+     0.905
+    ],
+    [
+     "Ath Madrid",
+     0.645
+    ],
+    [
+     "Villarreal",
+     0.429
+    ],
+    [
+     "Betis",
+     0.288
+    ],
+    [
+     "Ath Bilbao",
+     0.127
+    ],
+    [
+     "Celta",
+     0.111
+    ],
+    [
+     "Alaves",
+     0.013
+    ],
+    [
+     "Vallecano",
+     0.002
+    ],
+    [
+     "Sociedad",
+     -0.024
+    ],
+    [
+     "Sevilla",
+     -0.027
+    ],
+    [
+     "Mallorca",
+     -0.047
+    ],
+    [
+     "Elche",
+     -0.052
+    ],
+    [
+     "Espanol",
+     -0.068
+    ],
+    [
+     "Valencia",
+     -0.125
+    ],
+    [
+     "Levante",
+     -0.134
+    ],
+    [
+     "Osasuna",
+     -0.14
+    ],
+    [
+     "Girona",
+     -0.149
+    ],
+    [
+     "La Coruna",
+     -0.149
+    ],
+    [
+     "Santander",
+     -0.206
+    ],
+    [
+     "Getafe",
+     -0.23
+    ],
+    [
+     "Oviedo",
+     -0.509
+    ],
+    [
+     "Malaga",
+     -0.581
+    ]
+   ]
+  },
+  "SERIEA": {
+   "n": 890,
+   "home_adv": 0.121,
+   "rho": 0.008,
+   "avg_goals": 2.65,
+   "last": "2026-11-30",
+   "table": [
+    [
+     "Inter",
+     0.837
+    ],
+    [
+     "Roma",
+     0.831
+    ],
+    [
+     "Como",
+     0.647
+    ],
+    [
+     "Napoli",
+     0.52
+    ],
+    [
+     "Milan",
+     0.506
+    ],
+    [
+     "Juventus",
+     0.459
+    ],
+    [
+     "Lazio",
+     0.397
+    ],
+    [
+     "Atalanta",
+     0.314
+    ],
+    [
+     "Frosinone",
+     0.304
+    ],
+    [
+     "Bologna",
+     0.146
+    ],
+    [
+     "Fiorentina",
+     -0.065
+    ],
+    [
+     "Genoa",
+     -0.127
+    ],
+    [
+     "Torino",
+     -0.162
+    ],
+    [
+     "Udinese",
+     -0.186
+    ],
+    [
+     "Sassuolo",
+     -0.197
+    ],
+    [
+     "Cagliari",
+     -0.214
+    ],
+    [
+     "Parma",
+     -0.384
+    ],
+    [
+     "Monza",
+     -0.392
+    ],
+    [
+     "Cremonese",
+     -0.436
+    ],
+    [
+     "Lecce",
+     -0.49
+    ],
+    [
+     "Venezia",
+     -0.562
+    ],
+    [
+     "Verona",
+     -0.607
+    ],
+    [
+     "Pisa",
+     -0.776
+    ]
+   ]
+  },
+  "BUNDES": {
+   "n": 711,
+   "home_adv": 0.25,
+   "rho": -0.056,
+   "avg_goals": 3.28,
+   "last": "2026-11-29",
+   "table": [
+    [
+     "Bayern Munich",
+     1.092
+    ],
+    [
+     "Dortmund",
+     0.637
+    ],
+    [
+     "RB Leipzig",
+     0.47
+    ],
+    [
+     "Leverkusen",
+     0.46
+    ],
+    [
+     "Stuttgart",
+     0.334
+    ],
+    [
+     "Freiburg",
+     0.184
+    ],
+    [
+     "Ein Frankfurt",
+     0.082
+    ],
+    [
+     "Paderborn",
+     0.066
+    ],
+    [
+     "Mainz",
+     0.021
+    ],
+    [
+     "Augsburg",
+     0.012
+    ],
+    [
+     "Hoffenheim",
+     -0.004
+    ],
+    [
+     "Werder Bremen",
+     -0.015
+    ],
+    [
+     "FC Koln",
+     -0.058
+    ],
+    [
+     "Elversberg",
+     -0.162
+    ],
+    [
+     "Wolfsburg",
+     -0.169
+    ],
+    [
+     "M'gladbach",
+     -0.181
+    ],
+    [
+     "Hamburg",
+     -0.28
+    ],
+    [
+     "Heidenheim",
+     -0.354
+    ],
+    [
+     "Union Berlin",
+     -0.361
+    ],
+    [
+     "St Pauli",
+     -0.448
+    ],
+    [
+     "Schalke 04",
+     -0.64
+    ]
+   ]
+  },
+  "LIGUE1": {
+   "n": 720,
+   "home_adv": 0.205,
+   "rho": -0.033,
+   "avg_goals": 2.91,
+   "last": "2026-11-29",
+   "table": [
+    [
+     "Paris SG",
+     0.904
+    ],
+    [
+     "Lens",
+     0.437
+    ],
+    [
+     "Marseille",
+     0.407
+    ],
+    [
+     "Lille",
+     0.398
+    ],
+    [
+     "Lyon",
+     0.362
+    ],
+    [
+     "Monaco",
+     0.326
+    ],
+    [
+     "Paris FC",
+     0.311
+    ],
+    [
+     "Strasbourg",
+     0.203
+    ],
+    [
+     "Rennes",
+     0.176
+    ],
+    [
+     "Toulouse",
+     0.149
+    ],
+    [
+     "Brest",
+     0.084
+    ],
+    [
+     "Lorient",
+     0.071
+    ],
+    [
+     "Nice",
+     0.07
+    ],
+    [
+     "Le Mans",
+     -0.025
+    ],
+    [
+     "Auxerre",
+     -0.184
+    ],
+    [
+     "Nantes",
+     -0.304
+    ],
+    [
+     "Troyes",
+     -0.386
+    ],
+    [
+     "Le Havre",
+     -0.415
+    ],
+    [
+     "Angers",
+     -0.529
+    ],
+    [
+     "Metz",
+     -0.606
+    ]
+   ]
+  },
+  "EKSTRA": {
+   "n": 754,
+   "home_adv": 0.256,
+   "rho": -0.097,
+   "avg_goals": 2.8,
+   "last": "2026-11-30",
+   "table": [
+    [
+     "Lech Poznan",
+     0.572
+    ],
+    [
+     "Legia",
+     0.354
+    ],
+    [
+     "Gornik Zabrze",
+     0.322
+    ],
+    [
+     "GKS Katowice",
+     0.247
+    ],
+    [
+     "Pogon Szczecin",
+     0.224
+    ],
+    [
+     "Jagiellonia",
+     0.208
+    ],
+    [
+     "Rakow",
+     0.166
+    ],
+    [
+     "Wisla",
+     0.159
+    ],
+    [
+     "Piast Gliwice",
+     0.141
+    ],
+    [
+     "Zaglebie",
+     0.051
+    ],
+    [
+     "Widzew Lodz",
+     0.025
+    ],
+    [
+     "Cracovia",
+     -0.042
+    ],
+    [
+     "Lechia Gdansk",
+     -0.044
+    ],
+    [
+     "Motor Lublin",
+     -0.071
+    ],
+    [
+     "Radomiak Radom",
+     -0.145
+    ],
+    [
+     "Korona Kielce",
+     -0.156
+    ],
+    [
+     "Wisla Plock",
+     -0.215
+    ],
+    [
+     "Wieczysta Krakow",
+     -0.242
+    ],
+    [
+     "Slask Wroclaw",
+     -0.257
+    ],
+    [
+     "Termalica B-B.",
+     -0.31
+    ],
+    [
+     "Arka Gdynia",
+     -0.414
+    ]
+   ]
+  }
+ },
+ "bridge_k": 0.0,
+ "day": "2026-12-04",
+ "kind": "daily",
+ "message": "🎯 <b>Typy · pt 04.12</b>\nMecze w analizie: 6\n\n<b>SINGLE</b> (graj tylko, gdy kurs STS ≥ „opłaca się od”)\n<code>S1</code> pt 20:30 🇩🇪 Bayern Munich – Paderborn: <b>1 (gospodarz)</b> (85%, ~1.12)\n     przewaga -4.7% · fair 1.17 · opłaca się od <b>1.33</b>\n<code>S2</code> pt 20:45 🇮🇹 Bologna – Roma: <b>2 (gość)</b> (56%, ~1.67)\n     przewaga -6.0% · fair 1.78 · opłaca się od <b>2.03</b>\n<code>S3</code> pt 20:45 🇫🇷 Toulouse – Paris SG: <b>2 (gość)</b> (69%, ~1.36)\n     przewaga -7.1% · fair 1.46 · opłaca się od <b>1.66</b>\n<i>Dziś brak wyraźnej przewagi – to typy najbliżej wartości. Graj tylko, gdy STS da „opłaca się od”.</i>\n\n<b>KUPONY 2–3</b>\n<code>K1</code> kupon 2 · kurs ~1.84 · szansa 49% · wartość -20% (po podatku)\n   • 🇩🇪 Bayern Munich – Paderborn: <b>1 (gospodarz)</b> (85%, ~1.12)\n   • 🇵🇱 Zaglebie – Wisla: <b>1X</b> (58%, ~1.64)\n<code>K2</code> kupon 3 · kurs ~2.54 · szansa 33% · wartość -26% (po podatku)\n   • 🇩🇪 Bayern Munich – Paderborn: <b>1 (gospodarz)</b> (85%, ~1.12)\n   • 🇮🇹 Bologna – Roma: <b>2 (gość)</b> (56%, ~1.67)\n   • 🇫🇷 Toulouse – Paris SG: <b>2 (gość)</b> (69%, ~1.36)\n<code>D3</code> szalona: dziś nie ma – tylko 6 meczów z prawdziwymi kursami (potrzeba co najmniej 15).\n\nZapisz zagrany: /zagrane ID stawka kurs\n📊 <a href=\"https://mateuszpietruniewicz-arch.github.io/typy-bot/\">Pełna analiza meczów</a>"
+}
