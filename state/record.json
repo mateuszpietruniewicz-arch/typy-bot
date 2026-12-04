@@ -12707,7 +12707,9 @@
      "odds": 1.61,
      "fair": 1.72,
      "min_sts": 1.96,
-     "edge": -0.0639
+     "edge": -0.0639,
+     "result": "1:0",
+     "won": false
     },
     {
      "match_id": "SERIEA:2026-12-05:monza-como",
@@ -12951,7 +12953,8 @@
    "odds": 9360.19,
    "p": 2.9900145297160017e-05,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-04T23:16:29.341468+00:00"
   },
   {
    "uid": "2026-12-04:S1",
@@ -12997,13 +13000,16 @@
      "odds": 1.67,
      "fair": 1.78,
      "min_sts": 2.03,
-     "edge": -0.0602
+     "edge": -0.0602,
+     "result": "1:0",
+     "won": false
     }
    ],
    "odds": 1.67,
    "p": 0.5611,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-04T23:16:29.341490+00:00"
   },
   {
    "uid": "2026-12-04:S3",
@@ -13023,13 +13029,16 @@
      "odds": 1.36,
      "fair": 1.46,
      "min_sts": 1.66,
-     "edge": -0.0708
+     "edge": -0.0708,
+     "result": "0:2",
+     "won": true
     }
    ],
    "odds": 1.36,
    "p": 0.6854,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-04T23:16:29.341494+00:00"
   },
   {
    "uid": "2026-12-04:K1",
@@ -13103,7 +13112,9 @@
      "odds": 1.67,
      "fair": 1.78,
      "min_sts": 2.03,
-     "edge": -0.0602
+     "edge": -0.0602,
+     "result": "1:0",
+     "won": false
     },
     {
      "match_id": "LIGUE1:2026-12-04:toulouse-paris_sg",
@@ -13117,13 +13128,16 @@
      "odds": 1.36,
      "fair": 1.46,
      "min_sts": 1.66,
-     "edge": -0.0708
+     "edge": -0.0708,
+     "result": "0:2",
+     "won": true
     }
    ],
    "odds": 2.54,
    "p": 0.32839110296600005,
    "stake": 5,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-04T23:16:29.341498+00:00"
   },
   {
    "uid": "2026-12-04:WS1",
@@ -13661,7 +13675,9 @@
      "odds": 1.67,
      "fair": 1.78,
      "min_sts": 2.03,
-     "edge": -0.0602
+     "edge": -0.0602,
+     "result": "1:0",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-12-05:santander-la_coruna",
@@ -13891,7 +13907,8 @@
    "odds": 14243.95,
    "p": 2.0109085527606834e-05,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-04T23:16:29.341510+00:00"
   }
  ],
  "predictions": [
@@ -19202,7 +19219,10 @@
     "O2.5": 0.5732,
     "U2.5": 0.4268
    },
-   "result": null
+   "result": [
+    1,
+    0
+   ]
   },
   {
    "match_id": "LIGUE1:2026-12-04:toulouse-paris_sg",
@@ -19225,7 +19245,10 @@
     "O2.5": 0.6748,
     "U2.5": 0.3252
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-04:alaves-espanol",
@@ -19248,7 +19271,10 @@
     "O2.5": 0.4561,
     "U2.5": 0.5439
    },
-   "result": null
+   "result": [
+    2,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-05:chelsea-liverpool",
