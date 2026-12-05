@@ -12203,13 +12203,16 @@
      "odds": 1.12,
      "fair": 1.18,
      "min_sts": 1.34,
-     "edge": -0.0477
+     "edge": -0.0477,
+     "result": "1:0",
+     "won": true
     }
    ],
    "odds": 1.12,
    "p": 0.8467,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-05T04:28:56.551540+00:00"
   },
   {
    "uid": "2026-12-03:WS2",
@@ -12321,7 +12324,9 @@
      "odds": 1.12,
      "fair": 1.18,
      "min_sts": 1.34,
-     "edge": -0.0477
+     "edge": -0.0477,
+     "result": "1:0",
+     "won": true
     },
     {
      "match_id": "LIGUE1:2026-12-06:marseille-nice",
@@ -12974,13 +12979,16 @@
      "odds": 1.12,
      "fair": 1.17,
      "min_sts": 1.33,
-     "edge": -0.0474
+     "edge": -0.0474,
+     "result": "1:0",
+     "won": true
     }
    ],
    "odds": 1.12,
    "p": 0.8539,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-05T04:28:56.551579+00:00"
   },
   {
    "uid": "2026-12-04:S2",
@@ -13058,7 +13066,9 @@
      "odds": 1.12,
      "fair": 1.17,
      "min_sts": 1.33,
-     "edge": -0.0474
+     "edge": -0.0474,
+     "result": "1:0",
+     "won": true
     },
     {
      "match_id": "EKSTRA:2026-12-04:zaglebie-wisla_krakow",
@@ -13183,13 +13193,16 @@
      "odds": 1.12,
      "fair": 1.17,
      "min_sts": 1.33,
-     "edge": -0.0474
+     "edge": -0.0474,
+     "result": "1:0",
+     "won": true
     }
    ],
    "odds": 1.12,
    "p": 0.8539,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-05T04:28:56.551589+00:00"
   },
   {
    "uid": "2026-12-04:WS3",
@@ -13249,7 +13262,9 @@
      "odds": 1.12,
      "fair": 1.17,
      "min_sts": 1.33,
-     "edge": -0.0474
+     "edge": -0.0474,
+     "result": "1:0",
+     "won": true
     }
    ],
    "odds": 1.97,
@@ -13275,7 +13290,9 @@
      "odds": 1.12,
      "fair": 1.17,
      "min_sts": 1.33,
-     "edge": -0.0474
+     "edge": -0.0474,
+     "result": "1:0",
+     "won": true
     },
     {
      "match_id": "LIGUE1:2026-12-06:marseille-nice",
@@ -19173,7 +19190,10 @@
     "O2.5": 0.8227,
     "U2.5": 0.1773
    },
-   "result": null
+   "result": [
+    1,
+    0
+   ]
   },
   {
    "match_id": "EKSTRA:2026-12-04:zaglebie-wisla_krakow",
