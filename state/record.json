@@ -12232,13 +12232,16 @@
      "odds": 1.67,
      "fair": 1.76,
      "min_sts": 2.0,
-     "edge": -0.0505
+     "edge": -0.0505,
+     "result": "3:1",
+     "won": true
     }
    ],
    "odds": 1.67,
    "p": 0.5694,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-05T21:32:45.246719+00:00"
   },
   {
    "uid": "2026-12-03:WS3",
@@ -12284,7 +12287,9 @@
      "odds": 1.67,
      "fair": 1.76,
      "min_sts": 2.0,
-     "edge": -0.0505
+     "edge": -0.0505,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-05:barcelona-celta",
@@ -12394,7 +12399,9 @@
      "odds": 1.37,
      "fair": 1.45,
      "min_sts": 1.64,
-     "edge": -0.0539
+     "edge": -0.0539,
+     "result": "2:0",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-06:schalke-dortmund",
@@ -12478,7 +12485,9 @@
      "odds": 1.41,
      "fair": 1.5,
      "min_sts": 1.7,
-     "edge": -0.0593
+     "edge": -0.0593,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-05:man_united-coventry",
@@ -12492,7 +12501,9 @@
      "odds": 1.44,
      "fair": 1.53,
      "min_sts": 1.74,
-     "edge": -0.0647
+     "edge": -0.0647,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-06:juventus-udinese",
@@ -12520,7 +12531,9 @@
      "odds": 1.47,
      "fair": 1.57,
      "min_sts": 1.79,
-     "edge": -0.0666
+     "edge": -0.0666,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "SERIEA:2026-12-05:frosinone-inter",
@@ -12534,13 +12547,16 @@
      "odds": 1.43,
      "fair": 1.54,
      "min_sts": 1.75,
-     "edge": -0.0666
+     "edge": -0.0666,
+     "result": "4:4",
+     "won": false
     }
    ],
    "odds": 45.43,
    "p": 0.010575562308084959,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-05T21:32:45.246770+00:00"
   },
   {
    "uid": "2026-12-03:WD2",
@@ -12616,7 +12632,9 @@
      "odds": 2.22,
      "fair": 2.38,
      "min_sts": 2.7,
-     "edge": -0.0641
+     "edge": -0.0641,
+     "result": "1:2",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-05:augsburg-koln",
@@ -12664,7 +12682,8 @@
    "odds": 201.56,
    "p": 0.002940337842847582,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-05T21:32:45.246780+00:00"
   },
   {
    "uid": "2026-12-03:WD3",
@@ -13167,13 +13186,16 @@
      "odds": 1.76,
      "fair": 1.84,
      "min_sts": 2.09,
-     "edge": -0.0437
+     "edge": -0.0437,
+     "result": "3:1",
+     "won": true
     }
    ],
    "odds": 1.76,
    "p": 0.5425,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-05T21:32:45.246786+00:00"
   },
   {
    "uid": "2026-12-04:WS2",
@@ -13248,7 +13270,9 @@
      "odds": 1.76,
      "fair": 1.84,
      "min_sts": 2.09,
-     "edge": -0.0437
+     "edge": -0.0437,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
@@ -13270,7 +13294,8 @@
    "odds": 1.97,
    "p": 0.46324075,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-05T21:32:45.246792+00:00"
   },
   {
    "uid": "2026-12-04:WK2",
@@ -13346,7 +13371,9 @@
      "odds": 1.38,
      "fair": 1.46,
      "min_sts": 1.66,
-     "edge": -0.0524
+     "edge": -0.0524,
+     "result": "2:0",
+     "won": false
     },
     {
      "match_id": "LIGUE1:2026-12-05:lens-le_havre",
@@ -13444,7 +13471,9 @@
      "odds": 1.4,
      "fair": 1.49,
      "min_sts": 1.69,
-     "edge": -0.0585
+     "edge": -0.0585,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-06:ath_madrid-betis",
@@ -13486,7 +13515,9 @@
      "odds": 1.48,
      "fair": 1.59,
      "min_sts": 1.8,
-     "edge": -0.0661
+     "edge": -0.0661,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-05:frosinone-inter",
@@ -13500,13 +13531,16 @@
      "odds": 1.44,
      "fair": 1.54,
      "min_sts": 1.75,
-     "edge": -0.0664
+     "edge": -0.0664,
+     "result": "4:4",
+     "won": false
     }
    ],
    "odds": 49.04,
    "p": 0.009726522807000338,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-05T21:32:45.246799+00:00"
   },
   {
    "uid": "2026-12-04:WD2",
@@ -13526,7 +13560,9 @@
      "odds": 1.76,
      "fair": 1.84,
      "min_sts": 2.09,
-     "edge": -0.0437
+     "edge": -0.0437,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "LIGUE1:2026-12-06:marseille-nice",
@@ -13596,7 +13632,9 @@
      "odds": 2.27,
      "fair": 2.42,
      "min_sts": 2.75,
-     "edge": -0.0611
+     "edge": -0.0611,
+     "result": "1:2",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-05:freiburg-hoffenheim",
@@ -13630,7 +13668,8 @@
    "odds": 159.99,
    "p": 0.0038637686734181824,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-05T21:32:45.246803+00:00"
   },
   {
    "uid": "2026-12-04:WD3",
@@ -13945,13 +13984,16 @@
      "odds": 1.93,
      "fair": 2.0,
      "min_sts": 2.27,
-     "edge": -0.0352
+     "edge": -0.0352,
+     "result": "3:1",
+     "won": true
     }
    ],
    "odds": 1.93,
    "p": 0.5009,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-05T21:32:45.246806+00:00"
   },
   {
    "uid": "2026-12-05:S2",
@@ -14023,7 +14065,9 @@
      "odds": 1.93,
      "fair": 2.0,
      "min_sts": 2.27,
-     "edge": -0.0352
+     "edge": -0.0352,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-05:barcelona-celta",
@@ -14063,7 +14107,9 @@
      "odds": 1.93,
      "fair": 2.0,
      "min_sts": 2.27,
-     "edge": -0.0352
+     "edge": -0.0352,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-05:monza-como",
@@ -14077,7 +14123,9 @@
      "odds": 1.39,
      "fair": 1.47,
      "min_sts": 1.67,
-     "edge": -0.0521
+     "edge": -0.0521,
+     "result": "2:0",
+     "won": false
     },
     {
      "match_id": "LIGUE1:2026-12-05:lens-le_havre",
@@ -14097,7 +14145,8 @@
    "odds": 3.43,
    "p": 0.252372814848,
    "stake": 5,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-05T21:32:45.246813+00:00"
   },
   {
    "uid": "2026-12-05:D1",
@@ -14117,7 +14166,9 @@
      "odds": 1.39,
      "fair": 1.47,
      "min_sts": 1.67,
-     "edge": -0.0521
+     "edge": -0.0521,
+     "result": "2:0",
+     "won": false
     },
     {
      "match_id": "LIGUE1:2026-12-05:lens-le_havre",
@@ -14159,7 +14210,9 @@
      "odds": 1.4,
      "fair": 1.49,
      "min_sts": 1.69,
-     "edge": -0.0572
+     "edge": -0.0572,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-05:napoli-lecce",
@@ -14201,7 +14254,9 @@
      "odds": 1.53,
      "fair": 1.63,
      "min_sts": 1.85,
-     "edge": -0.0636
+     "edge": -0.0636,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-05:frosinone-inter",
@@ -14215,7 +14270,9 @@
      "odds": 1.44,
      "fair": 1.54,
      "min_sts": 1.75,
-     "edge": -0.0652
+     "edge": -0.0652,
+     "result": "4:4",
+     "won": false
     },
     {
      "match_id": "LIGUE1:2026-12-05:lille-auxerre",
@@ -14229,7 +14286,9 @@
      "odds": 1.35,
      "fair": 1.45,
      "min_sts": 1.64,
-     "edge": -0.0677
+     "edge": -0.0677,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "LIGUE1:2026-12-05:paris-le_mans",
@@ -14257,7 +14316,9 @@
      "odds": 1.33,
      "fair": 1.46,
      "min_sts": 1.65,
-     "edge": -0.0881
+     "edge": -0.0881,
+     "result": "0:2",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-12-05:villarreal-sociedad",
@@ -14271,13 +14332,16 @@
      "odds": 1.29,
      "fair": 1.37,
      "min_sts": 1.56,
-     "edge": -0.0617
+     "edge": -0.0617,
+     "result": "3:1",
+     "won": true
     }
    ],
    "odds": 36.13,
    "p": 0.0127876253544626,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-05T21:32:45.246820+00:00"
   },
   {
    "uid": "2026-12-05:D2",
@@ -14297,7 +14361,9 @@
      "odds": 1.93,
      "fair": 2.0,
      "min_sts": 2.27,
-     "edge": -0.0352
+     "edge": -0.0352,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-05:ein_frankfurt-werder_bremen",
@@ -14367,7 +14433,9 @@
      "odds": 2.42,
      "fair": 2.59,
      "min_sts": 2.95,
-     "edge": -0.067
+     "edge": -0.067,
+     "result": "1:2",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-05:union_berlin-hamburg",
@@ -14401,7 +14469,8 @@
    "odds": 315.21,
    "p": 0.0018970755199040758,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-05T21:32:45.246825+00:00"
   },
   {
    "uid": "2026-12-05:D3",
@@ -14421,7 +14490,9 @@
      "odds": 2.42,
      "fair": 2.59,
      "min_sts": 2.95,
-     "edge": -0.067
+     "edge": -0.067,
+     "result": "1:2",
+     "won": false
     },
     {
      "match_id": "EKSTRA:2026-12-05:cracovia-widzew_lodz",
@@ -14449,7 +14520,9 @@
      "odds": 1.39,
      "fair": 1.47,
      "min_sts": 1.67,
-     "edge": -0.0521
+     "edge": -0.0521,
+     "result": "2:0",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-05:rb_leipzig-mainz",
@@ -14505,7 +14578,9 @@
      "odds": 1.4,
      "fair": 1.49,
      "min_sts": 1.69,
-     "edge": -0.0572
+     "edge": -0.0572,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-05:aston_villa-crystal_palace",
@@ -14519,7 +14594,9 @@
      "odds": 1.61,
      "fair": 1.71,
      "min_sts": 1.94,
-     "edge": -0.0592
+     "edge": -0.0592,
+     "result": "3:3",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-05:man_united-coventry",
@@ -14533,7 +14610,9 @@
      "odds": 1.53,
      "fair": 1.63,
      "min_sts": 1.85,
-     "edge": -0.0636
+     "edge": -0.0636,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "EKSTRA:2026-12-05:motor_lublin-lech",
@@ -14561,7 +14640,9 @@
      "odds": 1.44,
      "fair": 1.54,
      "min_sts": 1.75,
-     "edge": -0.0652
+     "edge": -0.0652,
+     "result": "4:4",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-12-05:villarreal-sociedad",
@@ -14575,7 +14656,9 @@
      "odds": 1.93,
      "fair": 2.0,
      "min_sts": 2.27,
-     "edge": -0.0352
+     "edge": -0.0352,
+     "result": "3:1",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-05:ein_frankfurt-werder_bremen",
@@ -14693,7 +14776,8 @@
    "odds": 44522.59,
    "p": 6.337960821821479e-06,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-05T21:32:45.246831+00:00"
   }
  ],
  "predictions": [
@@ -20085,7 +20169,10 @@
     "O2.5": 0.6521,
     "U2.5": 0.3479
    },
-   "result": null
+   "result": [
+    3,
+    0
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-05:santander-la_coruna",
@@ -20108,7 +20195,10 @@
     "O2.5": 0.6327,
     "U2.5": 0.3673
    },
-   "result": null
+   "result": [
+    1,
+    2
+   ]
   },
   {
    "match_id": "EKSTRA:2026-12-05:cracovia-widzew_lodz",
@@ -20154,7 +20244,10 @@
     "O2.5": 0.646,
     "U2.5": 0.354
    },
-   "result": null
+   "result": [
+    2,
+    0
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-05:union_berlin-hamburg",
@@ -20292,7 +20385,10 @@
     "O2.5": 0.655,
     "U2.5": 0.345
    },
-   "result": null
+   "result": [
+    3,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-05:leeds-ipswich",
@@ -20315,7 +20411,10 @@
     "O2.5": 0.5735,
     "U2.5": 0.4265
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-05:bournemouth-hull",
@@ -20338,7 +20437,10 @@
     "O2.5": 0.6033,
     "U2.5": 0.3967
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-05:aston_villa-crystal_palace",
@@ -20361,7 +20463,10 @@
     "O2.5": 0.6127,
     "U2.5": 0.3873
    },
-   "result": null
+   "result": [
+    3,
+    3
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-05:vallecano-levante",
@@ -20384,7 +20489,10 @@
     "O2.5": 0.5603,
     "U2.5": 0.4397
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "LIGUE1:2026-12-05:lille-auxerre",
@@ -20407,7 +20515,10 @@
     "O2.5": 0.5168,
     "U2.5": 0.4832
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "EKSTRA:2026-12-05:motor_lublin-lech",
@@ -20453,7 +20564,10 @@
     "O2.5": 0.7776,
     "U2.5": 0.2224
    },
-   "result": null
+   "result": [
+    4,
+    4
+   ]
   },
   {
    "match_id": "EPL:2026-12-05:nottm_forest-brighton",
@@ -20476,7 +20590,10 @@
     "O2.5": 0.5263,
     "U2.5": 0.4737
    },
-   "result": null
+   "result": [
+    0,
+    0
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-05:villarreal-sociedad",
@@ -20499,7 +20616,10 @@
     "O2.5": 0.701,
     "U2.5": 0.299
    },
-   "result": null
+   "result": [
+    3,
+    1
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-05:ein_frankfurt-werder_bremen",
