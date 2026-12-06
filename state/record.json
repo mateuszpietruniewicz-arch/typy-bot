@@ -12303,13 +12303,16 @@
      "odds": 1.1,
      "fair": 1.16,
      "min_sts": 1.31,
-     "edge": -0.0523
+     "edge": -0.0523,
+     "result": "4:1",
+     "won": true
     }
    ],
    "odds": 1.84,
    "p": 0.49270182,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-06T02:47:21.682775+00:00"
   },
   {
    "uid": "2026-12-03:WK2",
@@ -12359,7 +12362,9 @@
      "odds": 1.1,
      "fair": 1.16,
      "min_sts": 1.31,
-     "edge": -0.0523
+     "edge": -0.0523,
+     "result": "4:1",
+     "won": true
     }
    ],
    "odds": 2.3,
@@ -13345,13 +13350,16 @@
      "odds": 1.28,
      "fair": 1.35,
      "min_sts": 1.54,
-     "edge": -0.0536
+     "edge": -0.0536,
+     "result": "0:1",
+     "won": false
     }
    ],
    "odds": 2.68,
    "p": 0.319385224602,
    "stake": 5,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-06T02:47:21.682797+00:00"
   },
   {
    "uid": "2026-12-04:WD1",
@@ -14013,13 +14021,16 @@
      "odds": 1.68,
      "fair": 1.76,
      "min_sts": 2.0,
-     "edge": -0.0469
+     "edge": -0.0469,
+     "result": "1:3",
+     "won": false
     }
    ],
    "odds": 1.68,
    "p": 0.5683,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-06T02:47:21.682802+00:00"
   },
   {
    "uid": "2026-12-05:S3",
@@ -14039,13 +14050,16 @@
      "odds": 1.14,
      "fair": 1.2,
      "min_sts": 1.36,
-     "edge": -0.0498
+     "edge": -0.0498,
+     "result": "4:1",
+     "won": true
     }
    ],
    "odds": 1.14,
    "p": 0.8348,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-06T02:47:21.682805+00:00"
   },
   {
    "uid": "2026-12-05:K1",
@@ -14081,13 +14095,16 @@
      "odds": 1.14,
      "fair": 1.2,
      "min_sts": 1.36,
-     "edge": -0.0498
+     "edge": -0.0498,
+     "result": "4:1",
+     "won": true
     }
    ],
    "odds": 2.2,
    "p": 0.41815132,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-06T02:47:21.682808+00:00"
   },
   {
    "uid": "2026-12-05:K2",
@@ -20270,7 +20287,10 @@
     "O2.5": 0.5327,
     "U2.5": 0.4673
    },
-   "result": null
+   "result": [
+    1,
+    2
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-05:leverkusen-mgladbach",
@@ -20293,7 +20313,10 @@
     "O2.5": 0.7462,
     "U2.5": 0.2538
    },
-   "result": null
+   "result": [
+    3,
+    1
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-05:rb_leipzig-mainz",
@@ -20316,7 +20339,10 @@
     "O2.5": 0.7462,
     "U2.5": 0.2538
    },
-   "result": null
+   "result": [
+    1,
+    3
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-05:freiburg-hoffenheim",
@@ -20339,7 +20365,10 @@
     "O2.5": 0.6381,
     "U2.5": 0.3619
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-05:augsburg-koln",
@@ -20362,7 +20391,10 @@
     "O2.5": 0.67,
     "U2.5": 0.33
    },
-   "result": null
+   "result": [
+    2,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-12-05:man_united-coventry",
@@ -20642,7 +20674,10 @@
     "O2.5": 0.6748,
     "U2.5": 0.3252
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "EKSTRA:2026-12-05:katowice-legia",
@@ -20688,7 +20723,10 @@
     "O2.5": 0.611,
     "U2.5": 0.389
    },
-   "result": null
+   "result": [
+    0,
+    1
+   ]
   },
   {
    "match_id": "LIGUE1:2026-12-05:monaco-angers",
@@ -20711,7 +20749,10 @@
     "O2.5": 0.646,
     "U2.5": 0.354
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "LIGUE1:2026-12-05:lens-le_havre",
@@ -20734,7 +20775,10 @@
     "O2.5": 0.6654,
     "U2.5": 0.3346
    },
-   "result": null
+   "result": [
+    0,
+    1
+   ]
   },
   {
    "match_id": "LIGUE1:2026-12-05:strasbourg-lorient",
@@ -20757,7 +20801,10 @@
     "O2.5": 0.4765,
     "U2.5": 0.5235
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "LIGUE1:2026-12-05:paris-le_mans",
@@ -20780,7 +20827,10 @@
     "O2.5": 0.6,
     "U2.5": 0.4
    },
-   "result": null
+   "result": [
+    0,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-12-05:brentford-man_city",
@@ -20826,7 +20876,10 @@
     "O2.5": 0.8049,
     "U2.5": 0.1951
    },
-   "result": null
+   "result": [
+    4,
+    1
+   ]
   },
   {
    "match_id": "EKSTRA:2026-12-06:radomiak-rakow",
