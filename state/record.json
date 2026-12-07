@@ -12261,13 +12261,16 @@
      "odds": 1.87,
      "fair": 1.97,
      "min_sts": 2.24,
-     "edge": -0.0509
+     "edge": -0.0509,
+     "result": "1:0",
+     "won": true
     }
    ],
    "odds": 1.87,
    "p": 0.5075,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-07T01:14:24.928084+00:00"
   },
   {
    "uid": "2026-12-03:WK1",
@@ -12348,7 +12351,9 @@
      "odds": 1.87,
      "fair": 1.97,
      "min_sts": 2.24,
-     "edge": -0.0509
+     "edge": -0.0509,
+     "result": "1:0",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-05:barcelona-celta",
@@ -12370,7 +12375,8 @@
    "odds": 2.3,
    "p": 0.37181962632499993,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-07T01:14:24.928103+00:00"
   },
   {
    "uid": "2026-12-03:WD1",
@@ -13249,13 +13255,16 @@
      "odds": 1.87,
      "fair": 1.98,
      "min_sts": 2.24,
-     "edge": -0.0508
+     "edge": -0.0508,
+     "result": "1:0",
+     "won": true
     }
    ],
    "odds": 1.87,
    "p": 0.5062,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-07T01:14:24.928113+00:00"
   },
   {
    "uid": "2026-12-04:WK1",
@@ -14814,13 +14823,16 @@
      "odds": 1.96,
      "fair": 2.05,
      "min_sts": 2.33,
-     "edge": -0.0465
+     "edge": -0.0465,
+     "result": "1:0",
+     "won": true
     }
    ],
    "odds": 1.96,
    "p": 0.4873,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-07T01:14:24.928117+00:00"
   },
   {
    "uid": "2026-12-06:S2",
@@ -14914,13 +14926,16 @@
      "odds": 1.44,
      "fair": 1.53,
      "min_sts": 1.74,
-     "edge": -0.0606
+     "edge": -0.0606,
+     "result": "4:0",
+     "won": true
     }
    ],
    "odds": 2.28,
    "p": 0.39062374000000005,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-07T01:14:24.928122+00:00"
   },
   {
    "uid": "2026-12-06:K2",
@@ -21762,7 +21777,10 @@
     "O2.5": 0.4565,
     "U2.5": 0.5435
    },
-   "result": null
+   "result": [
+    2,
+    0
+   ]
   },
   {
    "match_id": "EKSTRA:2026-12-06:pogon_szczecin-gornik_z",
@@ -21938,7 +21956,10 @@
     "O2.5": 0.6509,
     "U2.5": 0.3491
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "LIGUE1:2026-12-06:rennes-brest",
@@ -22036,7 +22057,10 @@
     "O2.5": 0.5378,
     "U2.5": 0.4622
    },
-   "result": null
+   "result": [
+    4,
+    0
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-06:getafe-valencia",
@@ -22059,7 +22083,10 @@
     "O2.5": 0.3397,
     "U2.5": 0.6603
    },
-   "result": null
+   "result": [
+    0,
+    3
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-06:milan-parma",
@@ -22082,7 +22109,10 @@
     "O2.5": 0.6127,
     "U2.5": 0.3873
    },
-   "result": null
+   "result": [
+    1,
+    0
+   ]
   },
   {
    "match_id": "LIGUE1:2026-12-06:marseille-nice",
@@ -22105,7 +22135,10 @@
     "O2.5": 0.6381,
     "U2.5": 0.3619
    },
-   "result": null
+   "result": [
+    1,
+    0
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-06:ath_madrid-betis",
@@ -22128,7 +22161,10 @@
     "O2.5": 0.6381,
     "U2.5": 0.3619
    },
-   "result": null
+   "result": [
+    5,
+    6
+   ]
   },
   {
    "match_id": "EPL:2026-12-06:tottenham-arsenal",
