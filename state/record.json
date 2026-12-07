@@ -15637,13 +15637,16 @@
      "odds": 3.07,
      "fair": 3.21,
      "min_sts": 3.64,
-     "edge": -0.0418
+     "edge": -0.0418,
+     "result": "2:1",
+     "won": false
     }
    ],
    "odds": 3.07,
    "p": 0.3119,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-07T23:40:23.357941+00:00"
   },
   {
    "uid": "2026-12-07:S2",
@@ -15663,13 +15666,16 @@
      "odds": 1.39,
      "fair": 1.48,
      "min_sts": 1.68,
-     "edge": -0.0597
+     "edge": -0.0597,
+     "result": "6:1",
+     "won": true
     }
    ],
    "odds": 1.39,
    "p": 0.6765,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-07T23:40:23.357955+00:00"
   },
   {
    "uid": "2026-12-07:S3",
@@ -15689,13 +15695,16 @@
      "odds": 1.67,
      "fair": 1.81,
      "min_sts": 2.05,
-     "edge": -0.0782
+     "edge": -0.0782,
+     "result": "3:1",
+     "won": true
     }
    ],
    "odds": 1.67,
    "p": 0.5531,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-07T23:40:23.357960+00:00"
   },
   {
    "uid": "2026-12-07:K1",
@@ -15715,7 +15724,9 @@
      "odds": 1.39,
      "fair": 1.48,
      "min_sts": 1.68,
-     "edge": -0.0597
+     "edge": -0.0597,
+     "result": "6:1",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-07:venezia-sassuolo",
@@ -15729,13 +15740,16 @@
      "odds": 1.61,
      "fair": 1.7,
      "min_sts": 1.93,
-     "edge": -0.0558
+     "edge": -0.0558,
+     "result": "2:1",
+     "won": false
     }
    ],
    "odds": 2.24,
    "p": 0.39771435,
    "stake": 5,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-07T23:40:23.357966+00:00"
   }
  ],
  "predictions": [
@@ -22331,7 +22345,10 @@
     "O2.5": 0.52,
     "U2.5": 0.48
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "EKSTRA:2026-12-07:plock-slask_wroclaw",
@@ -22377,7 +22394,10 @@
     "O2.5": 0.5463,
     "U2.5": 0.4537
    },
-   "result": null
+   "result": [
+    3,
+    1
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-07:sevilla-malaga",
@@ -22400,7 +22420,10 @@
     "O2.5": 0.5428,
     "U2.5": 0.4572
    },
-   "result": null
+   "result": [
+    6,
+    1
+   ]
   }
  ]
 }
