@@ -15618,6 +15618,124 @@
    "stake": 2.0,
    "status": "lost",
    "settled_at": "2026-12-06T19:08:57.460989+00:00"
+  },
+  {
+   "uid": "2026-12-07:S1",
+   "day": "2026-12-07",
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "SERIEA:2026-12-07:venezia-sassuolo",
+     "league": "SERIEA",
+     "home": "Venezia",
+     "away": "Sassuolo",
+     "kickoff": "2026-12-07T17:30:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.3119,
+     "odds": 3.07,
+     "fair": 3.21,
+     "min_sts": 3.64,
+     "edge": -0.0418
+    }
+   ],
+   "odds": 3.07,
+   "p": 0.3119,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-07:S2",
+   "day": "2026-12-07",
+   "id": "S2",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "LALIGA:2026-12-07:sevilla-malaga",
+     "league": "LALIGA",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "kickoff": "2026-12-07T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6765,
+     "odds": 1.39,
+     "fair": 1.48,
+     "min_sts": 1.68,
+     "edge": -0.0597
+    }
+   ],
+   "odds": 1.39,
+   "p": 0.6765,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-07:S3",
+   "day": "2026-12-07",
+   "id": "S3",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "SERIEA:2026-12-07:fiorentina-cagliari",
+     "league": "SERIEA",
+     "home": "Fiorentina",
+     "away": "Cagliari",
+     "kickoff": "2026-12-07T19:45:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5531,
+     "odds": 1.67,
+     "fair": 1.81,
+     "min_sts": 2.05,
+     "edge": -0.0782
+    }
+   ],
+   "odds": 1.67,
+   "p": 0.5531,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-07:K1",
+   "day": "2026-12-07",
+   "id": "K1",
+   "type": "kupon 2",
+   "legs": [
+    {
+     "match_id": "LALIGA:2026-12-07:sevilla-malaga",
+     "league": "LALIGA",
+     "home": "Sevilla",
+     "away": "Malaga",
+     "kickoff": "2026-12-07T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.6765,
+     "odds": 1.39,
+     "fair": 1.48,
+     "min_sts": 1.68,
+     "edge": -0.0597
+    },
+    {
+     "match_id": "SERIEA:2026-12-07:venezia-sassuolo",
+     "league": "SERIEA",
+     "home": "Venezia",
+     "away": "Sassuolo",
+     "kickoff": "2026-12-07T17:30:00+00:00",
+     "market": "X2",
+     "label": "X2",
+     "p": 0.5879,
+     "odds": 1.61,
+     "fair": 1.7,
+     "min_sts": 1.93,
+     "edge": -0.0558
+    }
+   ],
+   "odds": 2.24,
+   "p": 0.39771435,
+   "stake": 5,
+   "status": "pending"
   }
  ],
  "predictions": [
@@ -22191,6 +22309,98 @@
     1,
     1
    ]
+  },
+  {
+   "match_id": "SERIEA:2026-12-07:venezia-sassuolo",
+   "league": "SERIEA",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "kickoff": "2026-12-07T17:30:00+00:00",
+   "p1": 0.2977,
+   "px": 0.2573,
+   "p2": 0.445,
+   "po25": 0.485,
+   "pbtts": 0.5242,
+   "market": {
+    "1": 0.4248,
+    "X": 0.2781,
+    "2": 0.2971,
+    "1X": 0.7029,
+    "X2": 0.5752,
+    "12": 0.7219,
+    "O2.5": 0.52,
+    "U2.5": 0.48
+   },
+   "result": null
+  },
+  {
+   "match_id": "EKSTRA:2026-12-07:plock-slask_wroclaw",
+   "league": "EKSTRA",
+   "home": "Wisla Plock",
+   "away": "Slask Wroclaw",
+   "kickoff": "2026-12-07T18:00:00+00:00",
+   "p1": 0.4448,
+   "px": 0.2865,
+   "p2": 0.2687,
+   "po25": 0.4647,
+   "pbtts": 0.5181,
+   "market": {
+    "1": 0.5074,
+    "X": 0.2494,
+    "2": 0.2432,
+    "1X": 0.7568,
+    "X2": 0.4926,
+    "12": 0.7506,
+    "O2.5": 0.548,
+    "U2.5": 0.452
+   },
+   "result": null
+  },
+  {
+   "match_id": "SERIEA:2026-12-07:fiorentina-cagliari",
+   "league": "SERIEA",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "kickoff": "2026-12-07T19:45:00+00:00",
+   "p1": 0.4516,
+   "px": 0.2588,
+   "p2": 0.2896,
+   "po25": 0.4752,
+   "pbtts": 0.515,
+   "market": {
+    "1": 0.5643,
+    "X": 0.2402,
+    "2": 0.1955,
+    "1X": 0.8045,
+    "X2": 0.4357,
+    "12": 0.7598,
+    "O2.5": 0.5463,
+    "U2.5": 0.4537
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-07:sevilla-malaga",
+   "league": "LALIGA",
+   "home": "Sevilla",
+   "away": "Malaga",
+   "kickoff": "2026-12-07T20:00:00+00:00",
+   "p1": 0.6335,
+   "px": 0.2095,
+   "p2": 0.157,
+   "po25": 0.5782,
+   "pbtts": 0.5337,
+   "market": {
+    "1": 0.6812,
+    "X": 0.1975,
+    "2": 0.1212,
+    "1X": 0.8788,
+    "X2": 0.3188,
+    "12": 0.8025,
+    "O2.5": 0.5428,
+    "U2.5": 0.4572
+   },
+   "result": null
   }
  ]
 }
