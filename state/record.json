@@ -13112,13 +13112,16 @@
      "odds": 1.64,
      "fair": 1.73,
      "min_sts": 1.97,
-     "edge": -0.0544
+     "edge": -0.0544,
+     "result": "1:0",
+     "won": true
     }
    ],
    "odds": 1.84,
    "p": 0.49261490999999996,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-08T20:54:50.245975+00:00"
   },
   {
    "uid": "2026-12-04:K2",
@@ -15795,13 +15798,16 @@
      "odds": 2.1,
      "fair": 2.19,
      "min_sts": 2.49,
-     "edge": -0.0406
+     "edge": -0.0406,
+     "result": "3:2",
+     "won": true
     }
    ],
    "odds": 2.1,
    "p": 0.457,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-08T20:54:50.246001+00:00"
   },
   {
    "uid": "2026-12-08:S3",
@@ -15915,7 +15921,9 @@
      "odds": 1.13,
      "fair": 1.19,
      "min_sts": 1.35,
-     "edge": -0.0507
+     "edge": -0.0507,
+     "result": "4:2",
+     "won": true
     }
    ],
    "odds": 2.47,
@@ -15941,7 +15949,9 @@
      "odds": 1.36,
      "fair": 1.45,
      "min_sts": 1.65,
-     "edge": -0.0595
+     "edge": -0.0595,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "UCL:2026-12-08:aek-galatasaray",
@@ -16051,7 +16061,9 @@
      "odds": 2.1,
      "fair": 2.19,
      "min_sts": 2.49,
-     "edge": -0.0406
+     "edge": -0.0406,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "UCL:2026-12-08:barcelona-man_city",
@@ -21355,7 +21367,10 @@
     "O2.5": 0.5973,
     "U2.5": 0.4027
    },
-   "result": null
+   "result": [
+    2,
+    3
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-04:bayern_munich-paderborn",
@@ -21404,7 +21419,10 @@
     "O2.5": 0.5041,
     "U2.5": 0.4959
    },
-   "result": null
+   "result": [
+    1,
+    0
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-04:bologna-roma",
@@ -21557,7 +21575,10 @@
     "O2.5": 0.5102,
     "U2.5": 0.4898
    },
-   "result": null
+   "result": [
+    3,
+    1
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-05:monza-como",
@@ -21892,7 +21913,10 @@
     "O2.5": 0.6572,
     "U2.5": 0.3428
    },
-   "result": null
+   "result": [
+    2,
+    2
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-05:frosinone-inter",
@@ -22019,7 +22043,10 @@
     "O2.5": 0.5785,
     "U2.5": 0.4215
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-05:napoli-lecce",
@@ -22224,7 +22251,10 @@
     "O2.5": 0.6143,
     "U2.5": 0.3857
    },
-   "result": null
+   "result": [
+    0,
+    5
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-06:genoa-torino",
@@ -22299,7 +22329,10 @@
     "O2.5": 0.5146,
     "U2.5": 0.4854
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-06:newcastle-sunderland",
@@ -22530,7 +22563,10 @@
     "O2.5": 0.624,
     "U2.5": 0.376
    },
-   "result": null
+   "result": [
+    0,
+    1
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-06:juventus-udinese",
@@ -22735,7 +22771,10 @@
     "O2.5": 0.548,
     "U2.5": 0.452
    },
-   "result": null
+   "result": [
+    1,
+    0
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-07:fiorentina-cagliari",
@@ -22810,7 +22849,10 @@
     "O2.5": 0.789,
     "U2.5": 0.211
    },
-   "result": null
+   "result": [
+    4,
+    2
+   ]
   },
   {
    "match_id": "UCL:2026-12-08:viking_fk-feyenoord_rotterdam",
@@ -22833,7 +22875,10 @@
     "O2.5": 0.7385,
     "U2.5": 0.2615
    },
-   "result": null
+   "result": [
+    3,
+    2
+   ]
   },
   {
    "match_id": "UCL:2026-12-08:barcelona-man_city",
