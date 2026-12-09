@@ -1,44 +1,4 @@
 Club,Country,Elo,Source,Date
-LASK,AUT,1892.0,elofootball,2026-11-24
-RB Salzburg,AUT,1865.0,elofootball,2026-11-24
-Rapid Wien,AUT,1819.0,elofootball,2026-11-24
-Sturm Graz,AUT,1782.0,elofootball,2026-11-24
-TSV Hartberg,AUT,1724.0,elofootball,2026-11-24
-Austria Wien,AUT,1678.0,elofootball,2026-11-24
-SV Ried,AUT,1655.0,elofootball,2026-11-24
-SCR Altach,AUT,1629.0,elofootball,2026-11-24
-FC Blau Weiß Linz,AUT,1612.0,elofootball,2026-11-24
-WSG Tirol,AUT,1576.0,elofootball,2026-11-24
-Wolfsberger AC,AUT,1561.0,elofootball,2026-11-24
-Grazer AK,AUT,1548.0,elofootball,2026-11-24
-Austria Lustenau,AUT,1493.0,elofootball,2026-11-24
-FC Admira Wacker,AUT,1456.0,elofootball,2026-11-24
-First Vienna FC,AUT,1440.0,elofootball,2026-11-24
-FC Wacker Innsbruck,AUT,1401.0,elofootball,2026-11-24
-Wiener Sport-Club,AUT,1394.0,elofootball,2026-11-24
-SKN St. Pölten,AUT,1391.0,elofootball,2026-11-24
-FC Liefering,AUT,1385.0,elofootball,2026-11-24
-Floridsdorfer AC,AUT,1373.0,elofootball,2026-11-24
-DSV Leoben,AUT,1368.0,elofootball,2026-11-24
-SK Austria Klagenfurt,AUT,1360.0,elofootball,2026-11-24
-SKU Amstetten,AUT,1357.0,elofootball,2026-11-24
-Austria Salzburg,AUT,1338.0,elofootball,2026-11-24
-SK Bischofshofen,AUT,1336.0,elofootball,2026-11-24
-ASK Voitsberg,AUT,1331.0,elofootball,2026-11-24
-SV Oberwart,AUT,1307.0,elofootball,2026-11-24
-Austria Wien II,AUT,1306.0,elofootball,2026-11-24
-SV Horn,AUT,1303.0,elofootball,2026-11-24
-SV Stripfing/Weiden,AUT,1291.0,elofootball,2026-11-24
-SC/ESV Parndorf,AUT,1273.0,elofootball,2026-11-24
-FC Dornbirn,AUT,1269.0,elofootball,2026-11-24
-Kremser SC,AUT,1252.0,elofootball,2026-11-24
-Vorwärts Steyr,AUT,1247.0,elofootball,2026-11-24
-Schwarz-Weiß Bregenz,AUT,1243.0,elofootball,2026-11-24
-Sturm Graz (A),AUT,1240.0,elofootball,2026-11-24
-Kapfenberger SV 1919,AUT,1235.0,elofootball,2026-11-24
-FC Hertha Wels,AUT,1232.0,elofootball,2026-11-24
-Rapid Wien (A),AUT,1219.0,elofootball,2026-11-24
-SV Lafnitz,AUT,1152.0,elofootball,2026-11-24
 FC DAC 1904,SVK,1771.0,elofootball,2026-11-24
 Slovan Bratislava,SVK,1760.0,elofootball,2026-11-24
 MŠK Žilina,SVK,1666.0,elofootball,2026-11-24
@@ -179,444 +139,6 @@ AC Sparta Praha B,CZE,1306.0,elofootball,2026-12-08
 Hanácká Slávia Kromeríž,CZE,1300.0,elofootball,2026-12-08
 FK Trinec,CZE,1296.0,elofootball,2026-12-08
 MFK Vítkovice,CZE,1212.0,elofootball,2026-12-08
-Bayern München,DEU,2368.0,elofootball,2026-12-08
-Borussia Dortmund,DEU,2161.0,elofootball,2026-12-08
-Bayer Leverkusen,DEU,2129.0,elofootball,2026-12-08
-RB Leipzig,DEU,2086.0,elofootball,2026-12-08
-SC Freiburg,DEU,2072.0,elofootball,2026-12-08
-VfB Stuttgart,DEU,2042.0,elofootball,2026-12-08
-Eintracht Frankfurt,DEU,2001.0,elofootball,2026-12-08
-FC Augsburg,DEU,1982.0,elofootball,2026-12-08
-TSG Hoffenheim,DEU,1953.0,elofootball,2026-12-08
-1. FSV Mainz 05,DEU,1944.0,elofootball,2026-12-08
-Werder Bremen,DEU,1928.0,elofootball,2026-12-08
-Hamburger SV,DEU,1886.0,elofootball,2026-12-08
-Hertha BSC,DEU,1876.0,elofootball,2026-12-08
-SC Paderborn 07,DEU,1858.0,elofootball,2026-12-08
-1. FC Köln,DEU,1854.0,elofootball,2026-12-08
-Bor. Mönchengladbach,DEU,1849.0,elofootball,2026-12-08
-SV 07 Elversberg,DEU,1846.0,elofootball,2026-12-08
-VfL Wolfsburg,DEU,1841.0,elofootball,2026-12-08
-1. FC Union Berlin,DEU,1835.0,elofootball,2026-12-08
-1. FC Magdeburg,DEU,1800.0,elofootball,2026-12-08
-FC Schalke 04,DEU,1781.0,elofootball,2026-12-08
-VfL Bochum,DEU,1774.0,elofootball,2026-12-08
-1. FC Kaiserslautern,DEU,1762.0,elofootball,2026-12-08
-FC St. Pauli,DEU,1759.0,elofootball,2026-12-08
-Hannover 96,DEU,1757.0,elofootball,2026-12-08
-1. FC Heidenheim 1846,DEU,1756.0,elofootball,2026-12-08
-Holstein Kiel,DEU,1744.0,elofootball,2026-12-08
-1. FC Nürnberg,DEU,1743.0,elofootball,2026-12-08
-SV Darmstadt 98,DEU,1735.0,elofootball,2026-12-08
-Dynamo Dresden,DEU,1711.0,elofootball,2026-12-08
-Arminia Bielefeld,DEU,1707.0,elofootball,2026-12-08
-MSV Duisburg,DEU,1669.0,elofootball,2026-12-08
-Rot-Weiss Essen,DEU,1665.0,elofootball,2026-12-08
-Karlsruher SC,DEU,1652.0,elofootball,2026-12-08
-Viktoria Köln,DEU,1647.0,elofootball,2026-12-08
-Eintracht Braunschweig,DEU,1642.0,elofootball,2026-12-08
-VfL Osnabrück,DEU,1635.0,elofootball,2026-12-08
-Energie Cottbus,DEU,1633.0,elofootball,2026-12-08
-SpVgg Greuther Fürth,DEU,1623.0,elofootball,2026-12-08
-Alemannia Aachen,DEU,1617.0,elofootball,2026-12-08
-Hansa Rostock,DEU,1592.0,elofootball,2026-12-08
-Fortuna Düsseldorf,DEU,1590.0,elofootball,2026-12-08
-FV Engers 07,DEU,1550.0,elofootball,2026-12-08
-SV Wehen Wiesbaden,DEU,1546.0,elofootball,2026-12-08
-1. FC Saarbrücken,DEU,1525.0,elofootball,2026-12-08
-Preußen Münster,DEU,1521.0,elofootball,2026-12-08
-SV Meppen,DEU,1520.0,elofootball,2026-12-08
-FC Ingolstadt 04,DEU,1518.0,elofootball,2026-12-08
-SC Verl,DEU,1511.0,elofootball,2026-12-08
-Jahn Regensburg,DEU,1505.0,elofootball,2026-12-08
-Rot-Weiß Erfurt,DEU,1495.0,elofootball,2026-12-08
-TSG Hoffenheim II,DEU,1492.0,elofootball,2026-12-08
-Hallescher FC,DEU,1483.0,elofootball,2026-12-08
-VfR Mannheim,DEU,1482.0,elofootball,2026-12-08
-TSV 1860 München,DEU,1472.0,elofootball,2026-12-08
-Waldhof Mannheim,DEU,1466.0,elofootball,2026-12-08
-VfB Stuttgart II,DEU,1461.0,elofootball,2026-12-08
-Borussia Dortmund II,DEU,1458.0,elofootball,2026-12-08
-Rot-Weiß Oberhausen,DEU,1458.0,elofootball,2026-12-08
-SV Drochtersen/Assel,DEU,1455.0,elofootball,2026-12-08
-Würzburger Kickers,DEU,1452.0,elofootball,2026-12-08
-VfB Oldenburg,DEU,1448.0,elofootball,2026-12-08
-Chemnitzer FC,DEU,1446.0,elofootball,2026-12-08
-Erzgebirge Aue,DEU,1443.0,elofootball,2026-12-08
-FC Carl Zeiss Jena,DEU,1425.0,elofootball,2026-12-08
-Hannover 96 II,DEU,1423.0,elofootball,2026-12-08
-SGV Heilbronn-Freiberg,DEU,1423.0,elofootball,2026-12-08
-1. FC Lok Leipzig,DEU,1418.0,elofootball,2026-12-08
-Fortuna Köln,DEU,1406.0,elofootball,2026-12-08
-FC 08 Homburg,DEU,1403.0,elofootball,2026-12-08
-1. FC Phönix Lübeck,DEU,1400.0,elofootball,2026-12-08
-Greifswalder FC,DEU,1399.0,elofootball,2026-12-08
-VSG Altglienicke,DEU,1388.0,elofootball,2026-12-08
-Bor. Mönchengladbach II,DEU,1380.0,elofootball,2026-12-08
-SG Sonnenhof Großaspach,DEU,1373.0,elofootball,2026-12-08
-Stuttgarter Kickers,DEU,1368.0,elofootball,2026-12-08
-Sportfreunde Siegen,DEU,1368.0,elofootball,2026-12-08
-BFC Dynamo,DEU,1363.0,elofootball,2026-12-08
-TSV Havelse,DEU,1362.0,elofootball,2026-12-08
-TSV Steinbach Haiger,DEU,1359.0,elofootball,2026-12-08
-1. FC Nürnberg II,DEU,1355.0,elofootball,2026-12-08
-FC Gütersloh,DEU,1350.0,elofootball,2026-12-08
-SpVgg Unterhaching,DEU,1347.0,elofootball,2026-12-08
-SSV Ulm 1846,DEU,1338.0,elofootball,2026-12-08
-Weiche Flensburg 08,DEU,1332.0,elofootball,2026-12-08
-FSV Zwickau,DEU,1319.0,elofootball,2026-12-08
-Kickers Offenbach,DEU,1318.0,elofootball,2026-12-08
-Kickers Emden,DEU,1318.0,elofootball,2026-12-08
-1. FC Magdeburg II,DEU,1310.0,elofootball,2026-12-08
-FV Illertissen,DEU,1308.0,elofootball,2026-12-08
-BFC Preussen,DEU,1303.0,elofootball,2026-12-08
-SC Paderborn 07 II,DEU,1297.0,elofootball,2026-12-08
-FSV Frankfurt,DEU,1297.0,elofootball,2026-12-08
-SSV Jeddeloh II,DEU,1296.0,elofootball,2026-12-08
-Bayern München II,DEU,1293.0,elofootball,2026-12-08
-Eintracht Trier,DEU,1289.0,elofootball,2026-12-08
-SV Sandhausen,DEU,1288.0,elofootball,2026-12-08
-VfB Lübeck,DEU,1281.0,elofootball,2026-12-08
-FC Memmingen,DEU,1274.0,elofootball,2026-12-08
-Bonner SC,DEU,1274.0,elofootball,2026-12-08
-VfR Aalen,DEU,1272.0,elofootball,2026-12-08
-Hamburger SV II,DEU,1264.0,elofootball,2026-12-08
-TSV Buchbach,DEU,1261.0,elofootball,2026-12-08
-1. FC Köln II,DEU,1260.0,elofootball,2026-12-08
-Hessen Kassel,DEU,1256.0,elofootball,2026-12-08
-FC Schalke 04 II,DEU,1252.0,elofootball,2026-12-08
-BSG Chemie Leipzig,DEU,1252.0,elofootball,2026-12-08
-SC Freiburg II,DEU,1251.0,elofootball,2026-12-08
-1. FC Bocholt,DEU,1240.0,elofootball,2026-12-08
-Eintracht Frankfurt II,DEU,1240.0,elofootball,2026-12-08
-Fortuna Düsseldorf II,DEU,1240.0,elofootball,2026-12-08
-SV Babelsberg 03,DEU,1239.0,elofootball,2026-12-08
-Bremer SV,DEU,1237.0,elofootball,2026-12-08
-1. FC Schweinfurt 05,DEU,1232.0,elofootball,2026-12-08
-SG Barockstadt Fulda-Lehnerz,DEU,1228.0,elofootball,2026-12-08
-FC-Astoria Walldorf,DEU,1228.0,elofootball,2026-12-08
-DJK Vilzing,DEU,1220.0,elofootball,2026-12-08
-VfL Bochum II,DEU,1219.0,elofootball,2026-12-08
-SpVgg Bayreuth,DEU,1215.0,elofootball,2026-12-08
-Wacker Burghausen,DEU,1214.0,elofootball,2026-12-08
-Hertha BSC II,DEU,1213.0,elofootball,2026-12-08
-VfB Eichstätt,DEU,1209.0,elofootball,2026-12-08
-Werder Bremen II,DEU,1209.0,elofootball,2026-12-08
-FC Augsburg II,DEU,1207.0,elofootball,2026-12-08
-FSV Schöningen,DEU,1204.0,elofootball,2026-12-08
-ZFC Meuselwitz,DEU,1200.0,elofootball,2026-12-08
-Eimsbütteler TV,DEU,1199.0,elofootball,2026-12-08
-FC St. Pauli II,DEU,1196.0,elofootball,2026-12-08
-TSV Schwaben Augsburg,DEU,1195.0,elofootball,2026-12-08
-1. FC Kaiserslautern II,DEU,1192.0,elofootball,2026-12-08
-1. FSV Mainz 05 II,DEU,1186.0,elofootball,2026-12-08
-SV Rödinghausen,DEU,1184.0,elofootball,2026-12-08
-SpVgg Ansbach,DEU,1177.0,elofootball,2026-12-08
-FSV 63 Luckenwalde,DEU,1170.0,elofootball,2026-12-08
-Atlas Delmenhorst,DEU,1164.0,elofootball,2026-12-08
-TSV Aubstadt,DEU,1152.0,elofootball,2026-12-08
-Wuppertaler SV,DEU,1148.0,elofootball,2026-12-08
-FC Eilenburg,DEU,1145.0,elofootball,2026-12-08
-FK Pirmasens,DEU,1143.0,elofootball,2026-12-08
-VfB 03 Hilden,DEU,1142.0,elofootball,2026-12-08
-SpVgg Greuther Fürth II,DEU,1136.0,elofootball,2026-12-08
-Blau-Weiß Lohne,DEU,1135.0,elofootball,2026-12-08
-Eintracht Norderstedt,DEU,1130.0,elofootball,2026-12-08
-Sportfreunde Lotte,DEU,1128.0,elofootball,2026-12-08
-SV Tasmania Berlin,DEU,1118.0,elofootball,2026-12-08
-SG Wattenscheid 09,DEU,1117.0,elofootball,2026-12-08
-Hertha Zehlendorf,DEU,1113.0,elofootball,2026-12-08
-SV Bergisch Gladbach 09,DEU,1110.0,elofootball,2026-12-08
-Bahlinger SC,DEU,1109.0,elofootball,2026-12-08
-SC Wiedenbrück,DEU,1108.0,elofootball,2026-12-08
-SV Todesfelde,DEU,1107.0,elofootball,2026-12-08
-SSVg Velbert,DEU,1106.0,elofootball,2026-12-08
-HSC Hannover,DEU,1101.0,elofootball,2026-12-08
-Lüneburger SK Hansa,DEU,1099.0,elofootball,2026-12-08
-TSV Schott Mainz,DEU,1099.0,elofootball,2026-12-08
-Westfalia Rhynern,DEU,1085.0,elofootball,2026-12-08
-SC Eltersdorf,DEU,1079.0,elofootball,2026-12-08
-TSV Landsberg,DEU,1078.0,elofootball,2026-12-08
-Viktoria Aschaffenburg,DEU,1078.0,elofootball,2026-12-08
-RSV Eintracht 1949,DEU,1074.0,elofootball,2026-12-08
-TSG Balingen,DEU,1074.0,elofootball,2026-12-08
-Bayern Alzenau,DEU,1063.0,elofootball,2026-12-08
-SpVgg Hankofen-Hailing,DEU,1012.0,elofootball,2026-12-08
-Altona 93,DEU,999.0,elofootball,2026-12-08
-Arsenal FC,ENG,2355.0,elofootball,2026-12-08
-Manchester City,ENG,2262.0,elofootball,2026-12-08
-Liverpool FC,ENG,2205.0,elofootball,2026-12-08
-AFC Bournemouth,ENG,2171.0,elofootball,2026-12-08
-Brighton & Hove Albion,ENG,2158.0,elofootball,2026-12-08
-Aston Villa,ENG,2149.0,elofootball,2026-12-08
-Brentford FC,ENG,2132.0,elofootball,2026-12-08
-Chelsea FC,ENG,2097.0,elofootball,2026-12-08
-Leeds United,ENG,2092.0,elofootball,2026-12-08
-Newcastle United,ENG,2085.0,elofootball,2026-12-08
-Tottenham Hotspur,ENG,2071.0,elofootball,2026-12-08
-Manchester United,ENG,2062.0,elofootball,2026-12-08
-Nottingham Forest,ENG,2055.0,elofootball,2026-12-08
-Everton FC,ENG,2045.0,elofootball,2026-12-08
-Fulham FC,ENG,2026.0,elofootball,2026-12-08
-Crystal Palace,ENG,1992.0,elofootball,2026-12-08
-Sunderland AFC,ENG,1929.0,elofootball,2026-12-08
-West Ham United,ENG,1921.0,elofootball,2026-12-08
-Wolverhampton Wanderers,ENG,1900.0,elofootball,2026-12-08
-Coventry City,ENG,1890.0,elofootball,2026-12-08
-Southampton FC,ENG,1881.0,elofootball,2026-12-08
-Hull City,ENG,1874.0,elofootball,2026-12-08
-Ipswich Town,ENG,1863.0,elofootball,2026-12-08
-Middlesbrough FC,ENG,1808.0,elofootball,2026-12-08
-West Bromwich Albion,ENG,1799.0,elofootball,2026-12-08
-Norwich City,ENG,1775.0,elofootball,2026-12-08
-Birmingham City,ENG,1775.0,elofootball,2026-12-08
-Swansea City,ENG,1768.0,elofootball,2026-12-08
-Wrexham AFC,ENG,1762.0,elofootball,2026-12-08
-Sheffield United,ENG,1741.0,elofootball,2026-12-08
-Burnley FC,ENG,1733.0,elofootball,2026-12-08
-Stoke City,ENG,1725.0,elofootball,2026-12-08
-Queens Park Rangers,ENG,1718.0,elofootball,2026-12-08
-Millwall FC,ENG,1714.0,elofootball,2026-12-08
-Portsmouth FC,ENG,1701.0,elofootball,2026-12-08
-Blackburn Rovers,ENG,1700.0,elofootball,2026-12-08
-Lincoln City,ENG,1675.0,elofootball,2026-12-08
-Luton Town,ENG,1671.0,elofootball,2026-12-08
-Stockport County,ENG,1655.0,elofootball,2026-12-08
-Bolton Wanderers,ENG,1651.0,elofootball,2026-12-08
-Cardiff City,ENG,1649.0,elofootball,2026-12-08
-Oxford United,ENG,1648.0,elofootball,2026-12-08
-Derby County,ENG,1637.0,elofootball,2026-12-08
-Charlton Athletic,ENG,1633.0,elofootball,2026-12-08
-Bristol City,ENG,1628.0,elofootball,2026-12-08
-Leicester City,ENG,1627.0,elofootball,2026-12-08
-Preston North End,ENG,1622.0,elofootball,2026-12-08
-Huddersfield Town,ENG,1620.0,elofootball,2026-12-08
-Reading FC,ENG,1591.0,elofootball,2026-12-08
-Bradford City,ENG,1576.0,elofootball,2026-12-08
-Watford FC,ENG,1574.0,elofootball,2026-12-08
-Mansfield Town,ENG,1558.0,elofootball,2026-12-08
-Plymouth Argyle,ENG,1554.0,elofootball,2026-12-08
-Milton Keynes Dons,ENG,1540.0,elofootball,2026-12-08
-Stevenage FC,ENG,1535.0,elofootball,2026-12-08
-Wycombe Wanderers,ENG,1532.0,elofootball,2026-12-08
-Leyton Orient,ENG,1526.0,elofootball,2026-12-08
-Cambridge United,ENG,1507.0,elofootball,2026-12-08
-Sheffield Wednesday,ENG,1507.0,elofootball,2026-12-08
-Wigan Athletic,ENG,1503.0,elofootball,2026-12-08
-Blackpool FC,ENG,1474.0,elofootball,2026-12-08
-Notts County,ENG,1473.0,elofootball,2026-12-08
-Barnet FC,ENG,1471.0,elofootball,2026-12-08
-Burton Albion,ENG,1467.0,elofootball,2026-12-08
-Exeter City,ENG,1461.0,elofootball,2026-12-08
-Doncaster Rovers,ENG,1461.0,elofootball,2026-12-08
-Chesterfield FC,ENG,1455.0,elofootball,2026-12-08
-Port Vale FC,ENG,1442.0,elofootball,2026-12-08
-Grimsby Town,ENG,1438.0,elofootball,2026-12-08
-Peterborough United,ENG,1437.0,elofootball,2026-12-08
-Salford City,ENG,1437.0,elofootball,2026-12-08
-Barnsley FC,ENG,1424.0,elofootball,2026-12-08
-York City,ENG,1413.0,elofootball,2026-12-08
-AFC Wimbledon,ENG,1410.0,elofootball,2026-12-08
-Crewe Alexandra,ENG,1391.0,elofootball,2026-12-08
-Bromley FC,ENG,1379.0,elofootball,2026-12-08
-Boreham Wood,ENG,1374.0,elofootball,2026-12-08
-Walsall FC,ENG,1371.0,elofootball,2026-12-08
-Rotherham United,ENG,1369.0,elofootball,2026-12-08
-Fleetwood Town,ENG,1354.0,elofootball,2026-12-08
-Newport County,ENG,1325.0,elofootball,2026-12-08
-Swindon Town,ENG,1322.0,elofootball,2026-12-08
-Colchester United,ENG,1322.0,elofootball,2026-12-08
-Oldham Athletic,ENG,1319.0,elofootball,2026-12-08
-Bristol Rovers,ENG,1318.0,elofootball,2026-12-08
-Carlisle United,ENG,1306.0,elofootball,2026-12-08
-Tranmere Rovers,ENG,1302.0,elofootball,2026-12-08
-Gillingham FC,ENG,1301.0,elofootball,2026-12-08
-Northampton Town,ENG,1299.0,elofootball,2026-12-08
-Rochdale AFC,ENG,1298.0,elofootball,2026-12-08
-Accrington Stanley,ENG,1294.0,elofootball,2026-12-08
-Cheltenham Town,ENG,1286.0,elofootball,2026-12-08
-Crawley Town,ENG,1280.0,elofootball,2026-12-08
-Shrewsbury Town,ENG,1272.0,elofootball,2026-12-08
-Southend United,ENG,1271.0,elofootball,2026-12-08
-Barrow AFC,ENG,1244.0,elofootball,2026-12-08
-Harrogate Town,ENG,1240.0,elofootball,2026-12-08
-Halifax Town,ENG,1191.0,elofootball,2026-12-08
-Slough Town,ENG,1179.0,elofootball,2026-12-08
-Forest Green Rovers,ENG,1178.0,elofootball,2026-12-08
-Altrincham FC,ENG,1150.0,elofootball,2026-12-08
-Woking FC,ENG,1148.0,elofootball,2026-12-08
-Kidderminster Harriers,ENG,1141.0,elofootball,2026-12-08
-Yeovil Town,ENG,1133.0,elofootball,2026-12-08
-AFC Fylde,ENG,1129.0,elofootball,2026-12-08
-Hartlepool United,ENG,1123.0,elofootball,2026-12-08
-Worthing FC,ENG,1100.0,elofootball,2026-12-08
-Worcester City,ENG,1096.0,elofootball,2026-12-08
-Tamworth FC,ENG,1086.0,elofootball,2026-12-08
-Sutton United,ENG,1081.0,elofootball,2026-12-08
-Scunthorpe United,ENG,1071.0,elofootball,2026-12-08
-Solihull Moors,ENG,1070.0,elofootball,2026-12-08
-Boston United,ENG,1070.0,elofootball,2026-12-08
-Wealdstone FC,ENG,1067.0,elofootball,2026-12-08
-Aldershot Town,ENG,1064.0,elofootball,2026-12-08
-Eastleigh FC,ENG,1060.0,elofootball,2026-12-08
-Morecambe FC,ENG,1052.0,elofootball,2026-12-08
-AFC Telford United,ENG,1029.0,elofootball,2026-12-08
-Guiseley AFC,ENG,1024.0,elofootball,2026-12-08
-AFC Hornchurch,ENG,1017.0,elofootball,2026-12-08
-Braintree Town,ENG,1007.0,elofootball,2026-12-08
-Truro City,ENG,998.0,elofootball,2026-12-08
-St. Albans City,ENG,996.0,elofootball,2026-12-08
-Gateshead FC,ENG,987.0,elofootball,2026-12-08
-Chester FC,ENG,980.0,elofootball,2026-12-08
-Brackley Town,ENG,973.0,elofootball,2026-12-08
-Ebbsfleet United,ENG,955.0,elofootball,2026-12-08
-Oxford City,ENG,940.0,elofootball,2026-12-08
-Stafford Rangers,ENG,927.0,elofootball,2026-12-08
-Dover Athletic,ENG,887.0,elofootball,2026-12-08
-FC Barcelona,ESP,2362.0,elofootball,2026-12-08
-Real Madrid,ESP,2304.0,elofootball,2026-12-08
-Atlético Madrid,ESP,2172.0,elofootball,2026-12-08
-Real Betis,ESP,2107.0,elofootball,2026-12-08
-Villarreal CF,ESP,2053.0,elofootball,2026-12-08
-Athletic Club,ESP,1988.0,elofootball,2026-12-08
-Valencia CF,ESP,1988.0,elofootball,2026-12-08
-Rayo Vallecano,ESP,1979.0,elofootball,2026-12-08
-Real Sociedad,ESP,1966.0,elofootball,2026-12-08
-CD Alavés,ESP,1965.0,elofootball,2026-12-08
-Sevilla FC,ESP,1962.0,elofootball,2026-12-08
-CA Osasuna,ESP,1941.0,elofootball,2026-12-08
-RC Celta,ESP,1926.0,elofootball,2026-12-08
-Espanyol Barcelona,ESP,1922.0,elofootball,2026-12-08
-RCD Mallorca,ESP,1915.0,elofootball,2026-12-08
-CD Castellón,ESP,1914.0,elofootball,2026-12-08
-Girona FC,ESP,1908.0,elofootball,2026-12-08
-Levante UD,ESP,1892.0,elofootball,2026-12-08
-Racing Santander,ESP,1891.0,elofootball,2026-12-08
-Elche CF,ESP,1887.0,elofootball,2026-12-08
-Deportivo A Coruña,ESP,1876.0,elofootball,2026-12-08
-UD Almería,ESP,1865.0,elofootball,2026-12-08
-Getafe CF,ESP,1850.0,elofootball,2026-12-08
-UD Las Palmas,ESP,1825.0,elofootball,2026-12-08
-Granada CF,ESP,1815.0,elofootball,2026-12-08
-SD Eibar,ESP,1814.0,elofootball,2026-12-08
-Málaga CF,ESP,1807.0,elofootball,2026-12-08
-Burgos CF,ESP,1781.0,elofootball,2026-12-08
-Real Oviedo,ESP,1780.0,elofootball,2026-12-08
-Córdoba CF,ESP,1773.0,elofootball,2026-12-08
-Sporting Gijón,ESP,1768.0,elofootball,2026-12-08
-Albacete,ESP,1749.0,elofootball,2026-12-08
-UE Sant Andreu,ESP,1727.0,elofootball,2026-12-08
-Real Murcia,ESP,1721.0,elofootball,2026-12-08
-Atlético Baleares,ESP,1718.0,elofootball,2026-12-08
-Pontevedra CF,ESP,1716.0,elofootball,2026-12-08
-CD Tenerife,ESP,1711.0,elofootball,2026-12-08
-Caudal Deportivo,ESP,1703.0,elofootball,2026-12-08
-Real Valladolid,ESP,1701.0,elofootball,2026-12-08
-CD Eldense,ESP,1700.0,elofootball,2026-12-08
-FC Andorra,ESP,1693.0,elofootball,2026-12-08
-CD Guadalajara,ESP,1686.0,elofootball,2026-12-08
-CD Alcoyano,ESP,1684.0,elofootball,2026-12-08
-CD Mirandés,ESP,1684.0,elofootball,2026-12-08
-SD Amorebieta,ESP,1682.0,elofootball,2026-12-08
-SD Ponferradina,ESP,1680.0,elofootball,2026-12-08
-CD Leganés,ESP,1680.0,elofootball,2026-12-08
-Cádiz CF,ESP,1678.0,elofootball,2026-12-08
-CD Toledo,ESP,1676.0,elofootball,2026-12-08
-CE Sabadell,ESP,1674.0,elofootball,2026-12-08
-UP Langreo,ESP,1661.0,elofootball,2026-12-08
-CE Europa,ESP,1653.0,elofootball,2026-12-08
-Rayo Majadahonda,ESP,1647.0,elofootball,2026-12-08
-Real Sociedad B,ESP,1645.0,elofootball,2026-12-08
-Real Zaragoza,ESP,1642.0,elofootball,2026-12-08
-Real Jaén,ESP,1639.0,elofootball,2026-12-08
-SD Huesca,ESP,1638.0,elofootball,2026-12-08
-CD Numancia,ESP,1636.0,elofootball,2026-12-08
-RC Celta B,ESP,1634.0,elofootball,2026-12-08
-Recreativo Huelva,ESP,1632.0,elofootball,2026-12-08
-UCAM Murcia CF,ESP,1626.0,elofootball,2026-12-08
-UD Logroñés,ESP,1619.0,elofootball,2026-12-08
-AD Ceuta FC,ESP,1608.0,elofootball,2026-12-08
-Gimnástica Torrelavega,ESP,1605.0,elofootball,2026-12-08
-Cultural Leonesa,ESP,1603.0,elofootball,2026-12-08
-Gimnàstic de Tarragona,ESP,1582.0,elofootball,2026-12-08
-CD Constància,ESP,1572.0,elofootball,2026-12-08
-CD Badajoz,ESP,1570.0,elofootball,2026-12-08
-Lorca Deportiva,ESP,1567.0,elofootball,2026-12-08
-FC Cartagena,ESP,1563.0,elofootball,2026-12-08
-Racing Ferrol,ESP,1561.0,elofootball,2026-12-08
-Xerez CD,ESP,1544.0,elofootball,2026-12-08
-Paris Saint-Germain,FRA,2362.0,elofootball,2026-12-08
-AS Monaco,FRA,2059.0,elofootball,2026-12-08
-Olympique Lyonnais,FRA,2009.0,elofootball,2026-12-08
-Olympique Marseille,FRA,2002.0,elofootball,2026-12-08
-Lille OSC,FRA,2001.0,elofootball,2026-12-08
-RC Lens,FRA,1970.0,elofootball,2026-12-08
-Stade Rennais,FRA,1961.0,elofootball,2026-12-08
-Paris FC,FRA,1945.0,elofootball,2026-12-08
-Stade Brestois 29,FRA,1926.0,elofootball,2026-12-08
-Toulouse FC,FRA,1926.0,elofootball,2026-12-08
-FC Lorient,FRA,1921.0,elofootball,2026-12-08
-Racing Strasbourg,FRA,1915.0,elofootball,2026-12-08
-OGC Nice,FRA,1906.0,elofootball,2026-12-08
-AJ Auxerre,FRA,1843.0,elofootball,2026-12-08
-AS Saint-Étienne,FRA,1785.0,elofootball,2026-12-08
-Stade de Reims,FRA,1777.0,elofootball,2026-12-08
-Le Mans FC,FRA,1771.0,elofootball,2026-12-08
-ES Troyes AC,FRA,1761.0,elofootball,2026-12-08
-Montpellier HSC,FRA,1754.0,elofootball,2026-12-08
-Havre AC,FRA,1749.0,elofootball,2026-12-08
-Angers SCO,FRA,1749.0,elofootball,2026-12-08
-FC Nantes,FRA,1733.0,elofootball,2026-12-08
-FC Metz,FRA,1718.0,elofootball,2026-12-08
-Rodez AF,FRA,1696.0,elofootball,2026-12-08
-AS Nancy Lorraine,FRA,1679.0,elofootball,2026-12-08
-FC Annecy,FRA,1675.0,elofootball,2026-12-08
-Red Star FC,FRA,1664.0,elofootball,2026-12-08
-Girondins Bordeaux,FRA,1651.0,elofootball,2026-12-08
-USL Dunkerque,FRA,1647.0,elofootball,2026-12-08
-Dijon FCO,FRA,1629.0,elofootball,2026-12-08
-Pau FC,FRA,1618.0,elofootball,2026-12-08
-AS Cannes,FRA,1616.0,elofootball,2026-12-08
-EA Guingamp,FRA,1609.0,elofootball,2026-12-08
-Stade Lavallois,FRA,1595.0,elofootball,2026-12-08
-US Boulogne,FRA,1592.0,elofootball,2026-12-08
-Clermont Foot 63,FRA,1578.0,elofootball,2026-12-08
-FC Versailles,FRA,1573.0,elofootball,2026-12-08
-Grenoble Foot 38,FRA,1570.0,elofootball,2026-12-08
-FC Sochaux,FRA,1556.0,elofootball,2026-12-08
-Amiens SC,FRA,1556.0,elofootball,2026-12-08
-FC Rouen 1899,FRA,1552.0,elofootball,2026-12-08
-SC Bastia,FRA,1544.0,elofootball,2026-12-08
-US Orléans,FRA,1524.0,elofootball,2026-12-08
-FC Fleury 91,FRA,1523.0,elofootball,2026-12-08
-US Concarneau,FRA,1522.0,elofootball,2026-12-08
-Le Puy-en-Velay FC,FRA,1520.0,elofootball,2026-12-08
-Vendée Les Herbiers,FRA,1514.0,elofootball,2026-12-08
-VFC La Roche,FRA,1513.0,elofootball,2026-12-08
-US Quevilly-Rouen,FRA,1506.0,elofootball,2026-12-08
-SM Caen,FRA,1503.0,elofootball,2026-12-08
-US Forbach,FRA,1501.0,elofootball,2026-12-08
-SC Abbeville,FRA,1456.0,elofootball,2026-12-08
-AS Beauvais,FRA,1448.0,elofootball,2026-12-08
-Valenciennes FC,FRA,1445.0,elofootball,2026-12-08
-Vannes OC,FRA,1440.0,elofootball,2026-12-08
-Nîmes Olympique,FRA,1427.0,elofootball,2026-12-08
-Stade Plabennec,FRA,1423.0,elofootball,2026-12-08
-US Thionville-Lusitanos,FRA,1422.0,elofootball,2026-12-08
-Stade Briochin,FRA,1421.0,elofootball,2026-12-08
-SAS Épinal,FRA,1416.0,elofootball,2026-12-08
-Montluçon Football,FRA,1410.0,elofootball,2026-12-08
-LB Châteauroux,FRA,1404.0,elofootball,2026-12-08
-Paris 13 Atletico,FRA,1404.0,elofootball,2026-12-08
-FC Chambly,FRA,1397.0,elofootball,2026-12-08
-Aviron Bayonnais,FRA,1391.0,elofootball,2026-12-08
-FC Montceau,FRA,1388.0,elofootball,2026-12-08
-US Avranches,FRA,1379.0,elofootball,2026-12-08
-SC Aubagne Air Bel,FRA,1375.0,elofootball,2026-12-08
-FC Villefranche Beaujolais,FRA,1361.0,elofootball,2026-12-08
-FC Bourg-Péronnas,FRA,1353.0,elofootball,2026-12-08
-JA Drancy,FRA,1336.0,elofootball,2026-12-08
-FC Istres,FRA,1326.0,elofootball,2026-12-08
 Olympiakos Piraeus,GRC,2029.0,elofootball,2026-12-08
 Panathinaikos,GRC,1986.0,elofootball,2026-12-08
 AEK Athen,GRC,1966.0,elofootball,2026-12-08
@@ -655,332 +177,810 @@ Apollon Kalamarias,GRC,1203.0,elofootball,2026-12-08
 Makedonikos FC,GRC,1202.0,elofootball,2026-12-08
 APS Zakynthos,GRC,1182.0,elofootball,2026-12-08
 Panargiakos FC,GRC,1146.0,elofootball,2026-12-08
-Inter,ITA,2239.0,elofootball,2026-12-08
-AS Roma,ITA,2155.0,elofootball,2026-12-08
-Como 1907,ITA,2129.0,elofootball,2026-12-08
-AC Milan,ITA,2100.0,elofootball,2026-12-08
-Juventus,ITA,2093.0,elofootball,2026-12-08
-Lazio Roma,ITA,2085.0,elofootball,2026-12-08
-SSC Napoli,ITA,2040.0,elofootball,2026-12-08
-Bologna FC,ITA,2023.0,elofootball,2026-12-08
-Atalanta,ITA,2018.0,elofootball,2026-12-08
-Frosinone Calcio,ITA,1924.0,elofootball,2026-12-08
-Genoa CFC,ITA,1911.0,elofootball,2026-12-08
-ACF Fiorentina,ITA,1907.0,elofootball,2026-12-08
-Torino FC,ITA,1895.0,elofootball,2026-12-08
-Udinese Calcio,ITA,1872.0,elofootball,2026-12-08
-Cagliari Calcio,ITA,1865.0,elofootball,2026-12-08
-US Sassuolo,ITA,1844.0,elofootball,2026-12-08
-AC Monza,ITA,1838.0,elofootball,2026-12-08
-US Lecce,ITA,1828.0,elofootball,2026-12-08
-Palermo FC,ITA,1825.0,elofootball,2026-12-08
-Venezia FC,ITA,1815.0,elofootball,2026-12-08
-Parma Calcio 1913,ITA,1814.0,elofootball,2026-12-08
-US Cremonese,ITA,1790.0,elofootball,2026-12-08
-Modena FC,ITA,1735.0,elofootball,2026-12-08
-Hellas Verona,ITA,1709.0,elofootball,2026-12-08
-Pisa SC,ITA,1703.0,elofootball,2026-12-08
-Calcio Catania,ITA,1690.0,elofootball,2026-12-08
-Mantova 1911,ITA,1686.0,elofootball,2026-12-08
-US Catanzaro,ITA,1677.0,elofootball,2026-12-08
-Ascoli Calcio,ITA,1676.0,elofootball,2026-12-08
-US Avellino,ITA,1653.0,elofootball,2026-12-08
-Carrarese Calcio,ITA,1631.0,elofootball,2026-12-08
-Juve Stabia,ITA,1628.0,elofootball,2026-12-08
-Benevento Calcio,ITA,1620.0,elofootball,2026-12-08
-Cesena FC,ITA,1615.0,elofootball,2026-12-08
-US Arezzo,ITA,1606.0,elofootball,2026-12-08
-Spezia Calcio,ITA,1605.0,elofootball,2026-12-08
-FC Südtirol,ITA,1605.0,elofootball,2026-12-08
-Sampdoria,ITA,1597.0,elofootball,2026-12-08
-SSC Bari,ITA,1591.0,elofootball,2026-12-08
-Empoli FC,ITA,1587.0,elofootball,2026-12-08
-Ternana Calcio,ITA,1577.0,elofootball,2026-12-08
-Calcio Padova,ITA,1571.0,elofootball,2026-12-08
-L.R. Vicenza,ITA,1558.0,elofootball,2026-12-08
-Virtus Entella,ITA,1552.0,elofootball,2026-12-08
-Ravenna Calcio,ITA,1550.0,elofootball,2026-12-08
-AC Reggiana 1919,ITA,1549.0,elofootball,2026-12-08
-Delfino Pescara,ITA,1545.0,elofootball,2026-12-08
-Potenza,ITA,1508.0,elofootball,2026-12-08
-PSV Eindhoven,NLD,2044.0,elofootball,2026-12-08
-AFC Ajax,NLD,1975.0,elofootball,2026-12-08
-AZ,NLD,1907.0,elofootball,2026-12-08
-FC Twente,NLD,1893.0,elofootball,2026-12-08
-Feyenoord,NLD,1871.0,elofootball,2026-12-08
-NEC,NLD,1831.0,elofootball,2026-12-08
-sc Heerenveen,NLD,1820.0,elofootball,2026-12-08
-FC Utrecht,NLD,1745.0,elofootball,2026-12-08
-Go Ahead Eagles,NLD,1692.0,elofootball,2026-12-08
-Fortuna Sittard,NLD,1691.0,elofootball,2026-12-08
-FC Groningen,NLD,1674.0,elofootball,2026-12-08
-PEC Zwolle,NLD,1650.0,elofootball,2026-12-08
-SBV Excelsior,NLD,1636.0,elofootball,2026-12-08
-Sparta Rotterdam,NLD,1628.0,elofootball,2026-12-08
-SC Cambuur,NLD,1605.0,elofootball,2026-12-08
-Heracles Almelo,NLD,1598.0,elofootball,2026-12-08
-Telstar,NLD,1591.0,elofootball,2026-12-08
-ADO Den Haag,NLD,1575.0,elofootball,2026-12-08
-NAC Breda,NLD,1556.0,elofootball,2026-12-08
-Almere City FC,NLD,1515.0,elofootball,2026-12-08
-Willem II,NLD,1497.0,elofootball,2026-12-08
-FC Volendam,NLD,1496.0,elofootball,2026-12-08
-RKC Waalwijk,NLD,1465.0,elofootball,2026-12-08
-Quick Boys,NLD,1459.0,elofootball,2026-12-08
-De Graafschap,NLD,1431.0,elofootball,2026-12-08
-Roda JC Kerkrade,NLD,1415.0,elofootball,2026-12-08
-VVV-Venlo,NLD,1396.0,elofootball,2026-12-08
-TOP Oss,NLD,1380.0,elofootball,2026-12-08
-Vitesse,NLD,1378.0,elofootball,2026-12-08
-FC Den Bosch,NLD,1373.0,elofootball,2026-12-08
-FC Emmen,NLD,1367.0,elofootball,2026-12-08
-De Treffers,NLD,1365.0,elofootball,2026-12-08
-Jong AZ,NLD,1359.0,elofootball,2026-12-08
-Jong PSV,NLD,1335.0,elofootball,2026-12-08
-FC Eindhoven,NLD,1333.0,elofootball,2026-12-08
-Jong Ajax,NLD,1321.0,elofootball,2026-12-08
-FC Dordrecht,NLD,1305.0,elofootball,2026-12-08
-SV Spakenburg,NLD,1296.0,elofootball,2026-12-08
-MVV,NLD,1289.0,elofootball,2026-12-08
-Helmond Sport,NLD,1287.0,elofootball,2026-12-08
-HHC Hardenberg,NLD,1281.0,elofootball,2026-12-08
-GVVV,NLD,1270.0,elofootball,2026-12-08
-Kozakken Boys,NLD,1268.0,elofootball,2026-12-08
-Jong Almere City FC,NLD,1264.0,elofootball,2026-12-08
-Jong FC Utrecht,NLD,1263.0,elofootball,2026-12-08
-RBC Roosendaal,NLD,1261.0,elofootball,2026-12-08
-Amsterdamsche FC,NLD,1231.0,elofootball,2026-12-08
-RKAV Volendam,NLD,1231.0,elofootball,2026-12-08
-IJsselmeervogels,NLD,1229.0,elofootball,2026-12-08
-Rijnsburgse Boys,NLD,1222.0,elofootball,2026-12-08
-BVV Barendrecht,NLD,1218.0,elofootball,2026-12-08
-HSV Hoek,NLD,1205.0,elofootball,2026-12-08
-VV Katwijk,NLD,1198.0,elofootball,2026-12-08
-Koninklijke HFC,NLD,1183.0,elofootball,2026-12-08
-Jong Sparta Rotterdam,NLD,1175.0,elofootball,2026-12-08
-VV Noordwijk,NLD,1174.0,elofootball,2026-12-08
-Excelsior Maassluis,NLD,1138.0,elofootball,2026-12-08
-ACV Assen,NLD,1136.0,elofootball,2026-12-08
-VV Sint Bavo,NLD,1133.0,elofootball,2026-12-08
-VV Kloetinge,NLD,1084.0,elofootball,2026-12-08
-Rohda Raalte,NLD,1026.0,elofootball,2026-12-08
-FC Lisse,NLD,1003.0,elofootball,2026-12-08
-ADO 20,NLD,962.0,elofootball,2026-12-08
-FK Bodø/Glimt,NOR,2085.0,elofootball,2026-12-08
-Viking FK,NOR,1967.0,elofootball,2026-12-08
-Rosenborg BK,NOR,1799.0,elofootball,2026-12-08
-SK Brann,NOR,1762.0,elofootball,2026-12-08
-Tromsø IL,NOR,1751.0,elofootball,2026-12-08
-Lillestrøm SK,NOR,1745.0,elofootball,2026-12-08
-Molde FK,NOR,1738.0,elofootball,2026-12-08
-Fredrikstad FK,NOR,1676.0,elofootball,2026-12-08
-KFUM Oslo,NOR,1646.0,elofootball,2026-12-08
-Vålerenga IF,NOR,1643.0,elofootball,2026-12-08
-Hamarkameratene,NOR,1634.0,elofootball,2026-12-08
-Sandefjord Fotball,NOR,1632.0,elofootball,2026-12-08
-Sarpsborg 08,NOR,1629.0,elofootball,2026-12-08
-Strømsgodset IF,NOR,1604.0,elofootball,2026-12-08
-Kristiansund BK,NOR,1588.0,elofootball,2026-12-08
-Aalesunds FK,NOR,1582.0,elofootball,2026-12-08
-FK Haugesund,NOR,1540.0,elofootball,2026-12-08
-IK Start,NOR,1518.0,elofootball,2026-12-08
-Stabæk IF,NOR,1485.0,elofootball,2026-12-08
-Kongsvinger IL,NOR,1485.0,elofootball,2026-12-08
-Bryne FK,NOR,1468.0,elofootball,2026-12-08
-Odds BK,NOR,1457.0,elofootball,2026-12-08
-Egersunds IK,NOR,1420.0,elofootball,2026-12-08
-Ranheim IL,NOR,1414.0,elofootball,2026-12-08
-Fyllingen Fotball,NOR,1385.0,elofootball,2026-12-08
-Lyn Oslo,NOR,1366.0,elofootball,2026-12-08
-Strømmen IF,NOR,1328.0,elofootball,2026-12-08
-Sogndal IL,NOR,1322.0,elofootball,2026-12-08
-Steinkjer IFK,NOR,1317.0,elofootball,2026-12-08
-Bærum SK,NOR,1315.0,elofootball,2026-12-08
-SK Vard,NOR,1312.0,elofootball,2026-12-08
-Pors Grenland,NOR,1308.0,elofootball,2026-12-08
-Eik Tønsberg,NOR,1307.0,elofootball,2026-12-08
-Hønefoss BK,NOR,1307.0,elofootball,2026-12-08
-IL Hødd,NOR,1301.0,elofootball,2026-12-08
-Sandnes Ulf,NOR,1299.0,elofootball,2026-12-08
-Mjøndalen IF,NOR,1295.0,elofootball,2026-12-08
-Moss FK,NOR,1289.0,elofootball,2026-12-08
-Levanger FK,NOR,1288.0,elofootball,2026-12-08
-Alta IF,NOR,1285.0,elofootball,2026-12-08
-Åsane Fotball,NOR,1281.0,elofootball,2026-12-08
-Follo FK,NOR,1274.0,elofootball,2026-12-08
-FK Jerv,NOR,1268.0,elofootball,2026-12-08
-Strindheim IL,NOR,1267.0,elofootball,2026-12-08
-Tromsdalen UIL,NOR,1265.0,elofootball,2026-12-08
-Asker SK,NOR,1253.0,elofootball,2026-12-08
-Notodden FK,NOR,1241.0,elofootball,2026-12-08
-Grorud IL,NOR,1235.0,elofootball,2026-12-08
-Ullensaker/Kisa IL,NOR,1226.0,elofootball,2026-12-08
-IL Stjørdals-Blink,NOR,1219.0,elofootball,2026-12-08
-Os TF,NOR,1212.0,elofootball,2026-12-08
-Raufoss IL,NOR,1195.0,elofootball,2026-12-08
-FK Arendal,NOR,1192.0,elofootball,2026-12-08
-Elverum Fotball,NOR,1150.0,elofootball,2026-12-08
-Skeid Fotball,NOR,1143.0,elofootball,2026-12-08
-Lech Poznan,POL,1843.0,elofootball,2026-12-08
-Górnik Zabrze,POL,1814.0,elofootball,2026-12-08
-Jagiellonia Bialystok,POL,1780.0,elofootball,2026-12-08
-Legia Warszawa,POL,1768.0,elofootball,2026-12-08
-Raków Czestochowa,POL,1722.0,elofootball,2026-12-08
-GKS Katowice,POL,1716.0,elofootball,2026-12-08
-Pogon Szczecin,POL,1713.0,elofootball,2026-12-08
-Piast Gliwice,POL,1704.0,elofootball,2026-12-08
-Zaglebie Lubin,POL,1688.0,elofootball,2026-12-08
-Wisla Kraków,POL,1671.0,elofootball,2026-12-08
-Motor Lublin,POL,1652.0,elofootball,2026-12-08
-KS Cracovia,POL,1650.0,elofootball,2026-12-08
-Widzew Lódz,POL,1645.0,elofootball,2026-12-08
-Korona Kielce,POL,1633.0,elofootball,2026-12-08
-Wisla Plock,POL,1610.0,elofootball,2026-12-08
-Radomiak Radom,POL,1593.0,elofootball,2026-12-08
-Slask Wroclaw,POL,1584.0,elofootball,2026-12-08
-Polonia Warszawa,POL,1575.0,elofootball,2026-12-08
-Bruk-Bet Termalica Nieciecza,POL,1552.0,elofootball,2026-12-08
-Arka Gdynia,POL,1547.0,elofootball,2026-12-08
-Lechia Gdansk,POL,1530.0,elofootball,2026-12-08
-LKS Lódz,POL,1523.0,elofootball,2026-12-08
-Miedz Legnica,POL,1513.0,elofootball,2026-12-08
-Hutnik Kraków,POL,1507.0,elofootball,2026-12-08
-Wieczysta Kraków,POL,1498.0,elofootball,2026-12-08
-Ruch Chorzów,POL,1494.0,elofootball,2026-12-08
-Puszcza Niepolomice,POL,1489.0,elofootball,2026-12-08
-Zawisza Bydgoszcz,POL,1481.0,elofootball,2026-12-08
-FKS Stal Mielec,POL,1467.0,elofootball,2026-12-08
-Chrobry Glogów,POL,1436.0,elofootball,2026-12-08
-Stal Rzeszow,POL,1435.0,elofootball,2026-12-08
-Polonia Bytom,POL,1430.0,elofootball,2026-12-08
-Flota Swinoujscie,POL,1412.0,elofootball,2026-12-08
-Podbeskidzie Bielsko-Biala,POL,1407.0,elofootball,2026-12-08
-Warta Poznan,POL,1406.0,elofootball,2026-12-08
-Resovia Rzeszów,POL,1390.0,elofootball,2026-12-08
-Pogon Grodzisk Mazowiecki,POL,1385.0,elofootball,2026-12-08
-Olimpia Grudziadz,POL,1385.0,elofootball,2026-12-08
-Górnik Leczna,POL,1380.0,elofootball,2026-12-08
-Unia Skierniewice,POL,1376.0,elofootball,2026-12-08
-GKS Tychy 71,POL,1375.0,elofootball,2026-12-08
-Odra Opole,POL,1366.0,elofootball,2026-12-08
-Pogon Siedlce,POL,1358.0,elofootball,2026-12-08
-Znicz Pruszków,POL,1352.0,elofootball,2026-12-08
-Siarka Tarnobrzeg,POL,1351.0,elofootball,2026-12-08
-Chojniczanka Chojnice,POL,1332.0,elofootball,2026-12-08
-Stal Stalowa Wola,POL,1332.0,elofootball,2026-12-08
-Wisla Pulawy,POL,1310.0,elofootball,2026-12-08
-Olimpia Elblag,POL,1299.0,elofootball,2026-12-08
-GKS Jastrzebie,POL,1287.0,elofootball,2026-12-08
-Wigry Suwalki,POL,1278.0,elofootball,2026-12-08
-Górnik Polkowice,POL,1274.0,elofootball,2026-12-08
-Skra Czestochowa,POL,1259.0,elofootball,2026-12-08
-Zaglebie Sosnowiec,POL,1258.0,elofootball,2026-12-08
-MKS Kluczbork,POL,1246.0,elofootball,2026-12-08
-SL Benfica,PRT,2141.0,elofootball,2026-12-08
-Sporting CP,PRT,2124.0,elofootball,2026-12-08
-FC Porto,PRT,2121.0,elofootball,2026-12-08
-Sporting Braga,PRT,1952.0,elofootball,2026-12-08
-FC Famalicão,PRT,1841.0,elofootball,2026-12-08
-CD Santa Clara,PRT,1801.0,elofootball,2026-12-08
-Gil Vicente,PRT,1786.0,elofootball,2026-12-08
-FC Arouca,PRT,1776.0,elofootball,2026-12-08
-Vitória Guimarães,PRT,1748.0,elofootball,2026-12-08
-Moreirense FC,PRT,1725.0,elofootball,2026-12-08
-FC Alverca,PRT,1725.0,elofootball,2026-12-08
-Académico de Viseu,PRT,1670.0,elofootball,2026-12-08
-Casa Pia AC,PRT,1670.0,elofootball,2026-12-08
-Rio Ave FC,PRT,1670.0,elofootball,2026-12-08
-CD Tondela,PRT,1669.0,elofootball,2026-12-08
-CD Nacional,PRT,1664.0,elofootball,2026-12-08
-Estrela Amadora,PRT,1661.0,elofootball,2026-12-08
-GD Estoril,PRT,1652.0,elofootball,2026-12-08
-União Torreense,PRT,1605.0,elofootball,2026-12-08
-CS Marítimo,PRT,1602.0,elofootball,2026-12-08
-União Leiria,PRT,1597.0,elofootball,2026-12-08
-FC Tirsense,PRT,1596.0,elofootball,2026-12-08
-SL Benfica B,PRT,1590.0,elofootball,2026-12-08
-AVS,PRT,1589.0,elofootball,2026-12-08
-SC Farense,PRT,1579.0,elofootball,2026-12-08
-O Elvas,PRT,1576.0,elofootball,2026-12-08
-Caldas SC,PRT,1571.0,elofootball,2026-12-08
-FC Penafiel,PRT,1571.0,elofootball,2026-12-08
-Sporting CP B,PRT,1560.0,elofootball,2026-12-08
-LFC Lourosa,PRT,1551.0,elofootball,2026-12-08
-SC Salgueiros,PRT,1549.0,elofootball,2026-12-08
-FC Vizela,PRT,1540.0,elofootball,2026-12-08
-FC Felgueiras 1932,PRT,1536.0,elofootball,2026-12-08
-Lusitano GC,PRT,1535.0,elofootball,2026-12-08
-Leça FC,PRT,1531.0,elofootball,2026-12-08
-SC Espinho,PRT,1531.0,elofootball,2026-12-08
-AD Fafe,PRT,1528.0,elofootball,2026-12-08
-Leixões SC,PRT,1517.0,elofootball,2026-12-08
-Académica Coimbra,PRT,1507.0,elofootball,2026-12-08
-Naval 1° de Maio,PRT,1501.0,elofootball,2026-12-08
-GD Chaves,PRT,1494.0,elofootball,2026-12-08
-Portimonense SC,PRT,1493.0,elofootball,2026-12-08
-FC Porto B,PRT,1481.0,elofootball,2026-12-08
-CD Mafra,PRT,1480.0,elofootball,2026-12-08
-Paços de Ferreira,PRT,1478.0,elofootball,2026-12-08
-Os Belenenses,PRT,1474.0,elofootball,2026-12-08
-CD Feirense,PRT,1472.0,elofootball,2026-12-08
-AD Sanjoanense,PRT,1469.0,elofootball,2026-12-08
-Atlético CP,PRT,1448.0,elofootball,2026-12-08
-SC Beira-Mar,PRT,1447.0,elofootball,2026-12-08
-UD Oliveirense,PRT,1413.0,elofootball,2026-12-08
-Amarante FC,PRT,1411.0,elofootball,2026-12-08
-Sporting Covilhã,PRT,1394.0,elofootball,2026-12-08
-Real SC,PRT,1393.0,elofootball,2026-12-08
-Oriental de Lisboa,PRT,1380.0,elofootball,2026-12-08
-SC Olhanense,PRT,1378.0,elofootball,2026-12-08
-CD Fátima,PRT,1377.0,elofootball,2026-12-08
-Galatasaray,TUR,2071.0,elofootball,2026-12-08
-Fenerbahçe,TUR,2018.0,elofootball,2026-12-08
-Trabzonspor,TUR,1953.0,elofootball,2026-12-08
-Besiktas,TUR,1941.0,elofootball,2026-12-08
-Istanbul Basaksehir,TUR,1840.0,elofootball,2026-12-08
-Göztepe,TUR,1796.0,elofootball,2026-12-08
-Çaykur Rizespor,TUR,1740.0,elofootball,2026-12-08
-Kasimpasa SK,TUR,1739.0,elofootball,2026-12-08
-Konyaspor,TUR,1719.0,elofootball,2026-12-08
-Samsunspor,TUR,1718.0,elofootball,2026-12-08
-Kocaelispor,TUR,1705.0,elofootball,2026-12-08
-Amed SFK,TUR,1689.0,elofootball,2026-12-08
-Alanyaspor,TUR,1677.0,elofootball,2026-12-08
-Gençlerbirligi,TUR,1673.0,elofootball,2026-12-08
-Erzurumspor FK,TUR,1668.0,elofootball,2026-12-08
-Çorum FK,TUR,1664.0,elofootball,2026-12-08
-Kayserispor,TUR,1649.0,elofootball,2026-12-08
-Bodrum FK,TUR,1605.0,elofootball,2026-12-08
-Bursaspor,TUR,1602.0,elofootball,2026-12-08
-Gaziantep FK,TUR,1592.0,elofootball,2026-12-08
-Fatih Karagümrük,TUR,1591.0,elofootball,2026-12-08
-Erokspor,TUR,1587.0,elofootball,2026-12-08
-Eyüpspor,TUR,1570.0,elofootball,2026-12-08
-Keçiörengücü,TUR,1566.0,elofootball,2026-12-08
-Antalyaspor,TUR,1552.0,elofootball,2026-12-08
-Igdir FK,TUR,1508.0,elofootball,2026-12-08
-Ümraniyespor,TUR,1499.0,elofootball,2026-12-08
-MKE Ankaragücü,TUR,1498.0,elofootball,2026-12-08
-Bandirmaspor,TUR,1495.0,elofootball,2026-12-08
-Pendikspor,TUR,1474.0,elofootball,2026-12-08
-Manisa FK,TUR,1469.0,elofootball,2026-12-08
-Sariyer SK,TUR,1463.0,elofootball,2026-12-08
-Sivasspor,TUR,1454.0,elofootball,2026-12-08
-Batman Petrolspor,TUR,1444.0,elofootball,2026-12-08
-Istanbulspor AS,TUR,1411.0,elofootball,2026-12-08
-Vanspor FK,TUR,1391.0,elofootball,2026-12-08
-Karsiyaka SK,TUR,1390.0,elofootball,2026-12-08
-Fethiyespor,TUR,1387.0,elofootball,2026-12-08
-Ankaraspor,TUR,1376.0,elofootball,2026-12-08
-Mardin 1969 SK,TUR,1368.0,elofootball,2026-12-08
-Sanliurfaspor,TUR,1367.0,elofootball,2026-12-08
-Sakaryaspor,TUR,1357.0,elofootball,2026-12-08
-Muglaspor,TUR,1351.0,elofootball,2026-12-08
-Boluspor,TUR,1322.0,elofootball,2026-12-08
-Serik Belediyespor,TUR,1311.0,elofootball,2026-12-08
-Kahramanmarasspor,TUR,1311.0,elofootball,2026-12-08
-Hatayspor,TUR,1301.0,elofootball,2026-12-08
-Eskisehirspor,TUR,1274.0,elofootball,2026-12-08
-Orduspor 1967,TUR,1266.0,elofootball,2026-12-08
-Balikesirspor,TUR,1258.0,elofootball,2026-12-08
-Adana Demirspor,TUR,1172.0,elofootball,2026-12-08
+LASK,AUT,1904.0,elofootball,2026-12-09
+RB Salzburg,AUT,1882.0,elofootball,2026-12-09
+Rapid Wien,AUT,1818.0,elofootball,2026-12-09
+Sturm Graz,AUT,1770.0,elofootball,2026-12-09
+TSV Hartberg,AUT,1711.0,elofootball,2026-12-09
+Austria Wien,AUT,1692.0,elofootball,2026-12-09
+SV Ried,AUT,1666.0,elofootball,2026-12-09
+SCR Altach,AUT,1630.0,elofootball,2026-12-09
+FC Blau Weiß Linz,AUT,1618.0,elofootball,2026-12-09
+WSG Tirol,AUT,1587.0,elofootball,2026-12-09
+Wolfsberger AC,AUT,1560.0,elofootball,2026-12-09
+Grazer AK,AUT,1557.0,elofootball,2026-12-09
+Austria Lustenau,AUT,1481.0,elofootball,2026-12-09
+First Vienna FC,AUT,1465.0,elofootball,2026-12-09
+FC Admira Wacker,AUT,1462.0,elofootball,2026-12-09
+FC Wacker Innsbruck,AUT,1398.0,elofootball,2026-12-09
+Wiener Sport-Club,AUT,1397.0,elofootball,2026-12-09
+Floridsdorfer AC,AUT,1389.0,elofootball,2026-12-09
+SKN St. Pölten,AUT,1374.0,elofootball,2026-12-09
+DSV Leoben,AUT,1371.0,elofootball,2026-12-09
+FC Liefering,AUT,1369.0,elofootball,2026-12-09
+SK Austria Klagenfurt,AUT,1363.0,elofootball,2026-12-09
+SKU Amstetten,AUT,1362.0,elofootball,2026-12-09
+ASK Voitsberg,AUT,1341.0,elofootball,2026-12-09
+SK Bischofshofen,AUT,1337.0,elofootball,2026-12-09
+SV Oberwart,AUT,1308.0,elofootball,2026-12-09
+Austria Salzburg,AUT,1308.0,elofootball,2026-12-09
+SV Horn,AUT,1305.0,elofootball,2026-12-09
+Austria Wien II,AUT,1304.0,elofootball,2026-12-09
+SV Stripfing/Weiden,AUT,1294.0,elofootball,2026-12-09
+SC/ESV Parndorf,AUT,1276.0,elofootball,2026-12-09
+Sturm Graz (A),AUT,1273.0,elofootball,2026-12-09
+FC Dornbirn,AUT,1271.0,elofootball,2026-12-09
+Schwarz-Weiß Bregenz,AUT,1254.0,elofootball,2026-12-09
+Kremser SC,AUT,1253.0,elofootball,2026-12-09
+Vorwärts Steyr,AUT,1249.0,elofootball,2026-12-09
+Kapfenberger SV 1919,AUT,1239.0,elofootball,2026-12-09
+Rapid Wien (A),AUT,1233.0,elofootball,2026-12-09
+FC Hertha Wels,AUT,1215.0,elofootball,2026-12-09
+SV Lafnitz,AUT,1155.0,elofootball,2026-12-09
+Bayern München,DEU,2326.0,elofootball,2026-12-09
+Borussia Dortmund,DEU,2161.0,elofootball,2026-12-09
+Bayer Leverkusen,DEU,2129.0,elofootball,2026-12-09
+RB Leipzig,DEU,2089.0,elofootball,2026-12-09
+SC Freiburg,DEU,2072.0,elofootball,2026-12-09
+VfB Stuttgart,DEU,2042.0,elofootball,2026-12-09
+Eintracht Frankfurt,DEU,2002.0,elofootball,2026-12-09
+FC Augsburg,DEU,1982.0,elofootball,2026-12-09
+TSG Hoffenheim,DEU,1954.0,elofootball,2026-12-09
+1. FSV Mainz 05,DEU,1945.0,elofootball,2026-12-09
+Werder Bremen,DEU,1929.0,elofootball,2026-12-09
+Hamburger SV,DEU,1887.0,elofootball,2026-12-09
+Hertha BSC,DEU,1876.0,elofootball,2026-12-09
+SC Paderborn 07,DEU,1858.0,elofootball,2026-12-09
+1. FC Köln,DEU,1854.0,elofootball,2026-12-09
+Bor. Mönchengladbach,DEU,1850.0,elofootball,2026-12-09
+SV 07 Elversberg,DEU,1846.0,elofootball,2026-12-09
+VfL Wolfsburg,DEU,1840.0,elofootball,2026-12-09
+1. FC Union Berlin,DEU,1835.0,elofootball,2026-12-09
+1. FC Magdeburg,DEU,1800.0,elofootball,2026-12-09
+FC Schalke 04,DEU,1781.0,elofootball,2026-12-09
+VfL Bochum,DEU,1774.0,elofootball,2026-12-09
+1. FC Kaiserslautern,DEU,1762.0,elofootball,2026-12-09
+FC St. Pauli,DEU,1759.0,elofootball,2026-12-09
+Hannover 96,DEU,1757.0,elofootball,2026-12-09
+1. FC Heidenheim 1846,DEU,1756.0,elofootball,2026-12-09
+Holstein Kiel,DEU,1744.0,elofootball,2026-12-09
+1. FC Nürnberg,DEU,1742.0,elofootball,2026-12-09
+SV Darmstadt 98,DEU,1735.0,elofootball,2026-12-09
+Dynamo Dresden,DEU,1711.0,elofootball,2026-12-09
+Arminia Bielefeld,DEU,1707.0,elofootball,2026-12-09
+MSV Duisburg,DEU,1669.0,elofootball,2026-12-09
+Rot-Weiss Essen,DEU,1665.0,elofootball,2026-12-09
+Karlsruher SC,DEU,1652.0,elofootball,2026-12-09
+Viktoria Köln,DEU,1647.0,elofootball,2026-12-09
+Eintracht Braunschweig,DEU,1641.0,elofootball,2026-12-09
+VfL Osnabrück,DEU,1634.0,elofootball,2026-12-09
+Energie Cottbus,DEU,1633.0,elofootball,2026-12-09
+SpVgg Greuther Fürth,DEU,1622.0,elofootball,2026-12-09
+Alemannia Aachen,DEU,1617.0,elofootball,2026-12-09
+Hansa Rostock,DEU,1592.0,elofootball,2026-12-09
+Fortuna Düsseldorf,DEU,1590.0,elofootball,2026-12-09
+FV Engers 07,DEU,1550.0,elofootball,2026-12-09
+SV Wehen Wiesbaden,DEU,1546.0,elofootball,2026-12-09
+1. FC Saarbrücken,DEU,1525.0,elofootball,2026-12-09
+Preußen Münster,DEU,1521.0,elofootball,2026-12-09
+SV Meppen,DEU,1521.0,elofootball,2026-12-09
+FC Ingolstadt 04,DEU,1518.0,elofootball,2026-12-09
+SC Verl,DEU,1511.0,elofootball,2026-12-09
+Jahn Regensburg,DEU,1505.0,elofootball,2026-12-09
+Rot-Weiß Erfurt,DEU,1495.0,elofootball,2026-12-09
+TSG Hoffenheim II,DEU,1492.0,elofootball,2026-12-09
+VfR Mannheim,DEU,1482.0,elofootball,2026-12-09
+Hallescher FC,DEU,1482.0,elofootball,2026-12-09
+TSV 1860 München,DEU,1472.0,elofootball,2026-12-09
+Waldhof Mannheim,DEU,1466.0,elofootball,2026-12-09
+VfB Stuttgart II,DEU,1461.0,elofootball,2026-12-09
+Borussia Dortmund II,DEU,1458.0,elofootball,2026-12-09
+Rot-Weiß Oberhausen,DEU,1457.0,elofootball,2026-12-09
+SV Drochtersen/Assel,DEU,1455.0,elofootball,2026-12-09
+Würzburger Kickers,DEU,1452.0,elofootball,2026-12-09
+VfB Oldenburg,DEU,1447.0,elofootball,2026-12-09
+Chemnitzer FC,DEU,1446.0,elofootball,2026-12-09
+Erzgebirge Aue,DEU,1443.0,elofootball,2026-12-09
+FC Carl Zeiss Jena,DEU,1425.0,elofootball,2026-12-09
+Hannover 96 II,DEU,1423.0,elofootball,2026-12-09
+SGV Heilbronn-Freiberg,DEU,1422.0,elofootball,2026-12-09
+1. FC Lok Leipzig,DEU,1418.0,elofootball,2026-12-09
+Fortuna Köln,DEU,1406.0,elofootball,2026-12-09
+FC 08 Homburg,DEU,1403.0,elofootball,2026-12-09
+1. FC Phönix Lübeck,DEU,1400.0,elofootball,2026-12-09
+Greifswalder FC,DEU,1399.0,elofootball,2026-12-09
+VSG Altglienicke,DEU,1388.0,elofootball,2026-12-09
+Bor. Mönchengladbach II,DEU,1380.0,elofootball,2026-12-09
+SG Sonnenhof Großaspach,DEU,1373.0,elofootball,2026-12-09
+Sportfreunde Siegen,DEU,1368.0,elofootball,2026-12-09
+Stuttgarter Kickers,DEU,1368.0,elofootball,2026-12-09
+BFC Dynamo,DEU,1363.0,elofootball,2026-12-09
+TSV Havelse,DEU,1362.0,elofootball,2026-12-09
+TSV Steinbach Haiger,DEU,1359.0,elofootball,2026-12-09
+1. FC Nürnberg II,DEU,1355.0,elofootball,2026-12-09
+FC Gütersloh,DEU,1350.0,elofootball,2026-12-09
+SpVgg Unterhaching,DEU,1347.0,elofootball,2026-12-09
+SSV Ulm 1846,DEU,1338.0,elofootball,2026-12-09
+Weiche Flensburg 08,DEU,1332.0,elofootball,2026-12-09
+FSV Zwickau,DEU,1319.0,elofootball,2026-12-09
+Kickers Emden,DEU,1318.0,elofootball,2026-12-09
+Kickers Offenbach,DEU,1318.0,elofootball,2026-12-09
+1. FC Magdeburg II,DEU,1310.0,elofootball,2026-12-09
+FV Illertissen,DEU,1308.0,elofootball,2026-12-09
+BFC Preussen,DEU,1303.0,elofootball,2026-12-09
+FSV Frankfurt,DEU,1297.0,elofootball,2026-12-09
+SC Paderborn 07 II,DEU,1297.0,elofootball,2026-12-09
+SSV Jeddeloh II,DEU,1296.0,elofootball,2026-12-09
+Bayern München II,DEU,1293.0,elofootball,2026-12-09
+Eintracht Trier,DEU,1289.0,elofootball,2026-12-09
+SV Sandhausen,DEU,1288.0,elofootball,2026-12-09
+VfB Lübeck,DEU,1281.0,elofootball,2026-12-09
+FC Memmingen,DEU,1274.0,elofootball,2026-12-09
+Bonner SC,DEU,1274.0,elofootball,2026-12-09
+VfR Aalen,DEU,1272.0,elofootball,2026-12-09
+Hamburger SV II,DEU,1264.0,elofootball,2026-12-09
+TSV Buchbach,DEU,1261.0,elofootball,2026-12-09
+1. FC Köln II,DEU,1259.0,elofootball,2026-12-09
+Hessen Kassel,DEU,1256.0,elofootball,2026-12-09
+FC Schalke 04 II,DEU,1252.0,elofootball,2026-12-09
+SC Freiburg II,DEU,1251.0,elofootball,2026-12-09
+BSG Chemie Leipzig,DEU,1251.0,elofootball,2026-12-09
+Fortuna Düsseldorf II,DEU,1240.0,elofootball,2026-12-09
+1. FC Bocholt,DEU,1240.0,elofootball,2026-12-09
+Eintracht Frankfurt II,DEU,1240.0,elofootball,2026-12-09
+SV Babelsberg 03,DEU,1239.0,elofootball,2026-12-09
+Bremer SV,DEU,1237.0,elofootball,2026-12-09
+1. FC Schweinfurt 05,DEU,1232.0,elofootball,2026-12-09
+FC-Astoria Walldorf,DEU,1228.0,elofootball,2026-12-09
+SG Barockstadt Fulda-Lehnerz,DEU,1228.0,elofootball,2026-12-09
+DJK Vilzing,DEU,1220.0,elofootball,2026-12-09
+VfL Bochum II,DEU,1219.0,elofootball,2026-12-09
+SpVgg Bayreuth,DEU,1215.0,elofootball,2026-12-09
+Wacker Burghausen,DEU,1215.0,elofootball,2026-12-09
+Hertha BSC II,DEU,1213.0,elofootball,2026-12-09
+VfB Eichstätt,DEU,1209.0,elofootball,2026-12-09
+Werder Bremen II,DEU,1209.0,elofootball,2026-12-09
+FC Augsburg II,DEU,1207.0,elofootball,2026-12-09
+FSV Schöningen,DEU,1204.0,elofootball,2026-12-09
+ZFC Meuselwitz,DEU,1200.0,elofootball,2026-12-09
+Eimsbütteler TV,DEU,1199.0,elofootball,2026-12-09
+FC St. Pauli II,DEU,1196.0,elofootball,2026-12-09
+TSV Schwaben Augsburg,DEU,1195.0,elofootball,2026-12-09
+1. FC Kaiserslautern II,DEU,1192.0,elofootball,2026-12-09
+1. FSV Mainz 05 II,DEU,1186.0,elofootball,2026-12-09
+SV Rödinghausen,DEU,1184.0,elofootball,2026-12-09
+SpVgg Ansbach,DEU,1177.0,elofootball,2026-12-09
+FSV 63 Luckenwalde,DEU,1170.0,elofootball,2026-12-09
+Atlas Delmenhorst,DEU,1164.0,elofootball,2026-12-09
+TSV Aubstadt,DEU,1152.0,elofootball,2026-12-09
+Wuppertaler SV,DEU,1148.0,elofootball,2026-12-09
+FC Eilenburg,DEU,1145.0,elofootball,2026-12-09
+FK Pirmasens,DEU,1143.0,elofootball,2026-12-09
+VfB 03 Hilden,DEU,1142.0,elofootball,2026-12-09
+SpVgg Greuther Fürth II,DEU,1137.0,elofootball,2026-12-09
+Blau-Weiß Lohne,DEU,1135.0,elofootball,2026-12-09
+Eintracht Norderstedt,DEU,1130.0,elofootball,2026-12-09
+Sportfreunde Lotte,DEU,1127.0,elofootball,2026-12-09
+SV Tasmania Berlin,DEU,1118.0,elofootball,2026-12-09
+SG Wattenscheid 09,DEU,1116.0,elofootball,2026-12-09
+Hertha Zehlendorf,DEU,1113.0,elofootball,2026-12-09
+SV Bergisch Gladbach 09,DEU,1110.0,elofootball,2026-12-09
+Bahlinger SC,DEU,1109.0,elofootball,2026-12-09
+SC Wiedenbrück,DEU,1108.0,elofootball,2026-12-09
+SV Todesfelde,DEU,1107.0,elofootball,2026-12-09
+SSVg Velbert,DEU,1106.0,elofootball,2026-12-09
+HSC Hannover,DEU,1101.0,elofootball,2026-12-09
+Lüneburger SK Hansa,DEU,1099.0,elofootball,2026-12-09
+TSV Schott Mainz,DEU,1098.0,elofootball,2026-12-09
+Westfalia Rhynern,DEU,1085.0,elofootball,2026-12-09
+SC Eltersdorf,DEU,1079.0,elofootball,2026-12-09
+Viktoria Aschaffenburg,DEU,1078.0,elofootball,2026-12-09
+TSV Landsberg,DEU,1078.0,elofootball,2026-12-09
+RSV Eintracht 1949,DEU,1074.0,elofootball,2026-12-09
+TSG Balingen,DEU,1074.0,elofootball,2026-12-09
+Bayern Alzenau,DEU,1063.0,elofootball,2026-12-09
+SpVgg Hankofen-Hailing,DEU,1012.0,elofootball,2026-12-09
+Altona 93,DEU,999.0,elofootball,2026-12-09
+Arsenal FC,ENG,2355.0,elofootball,2026-12-09
+Manchester City,ENG,2255.0,elofootball,2026-12-09
+Liverpool FC,ENG,2206.0,elofootball,2026-12-09
+AFC Bournemouth,ENG,2171.0,elofootball,2026-12-09
+Brighton & Hove Albion,ENG,2159.0,elofootball,2026-12-09
+Aston Villa,ENG,2154.0,elofootball,2026-12-09
+Brentford FC,ENG,2132.0,elofootball,2026-12-09
+Chelsea FC,ENG,2097.0,elofootball,2026-12-09
+Leeds United,ENG,2092.0,elofootball,2026-12-09
+Newcastle United,ENG,2086.0,elofootball,2026-12-09
+Tottenham Hotspur,ENG,2071.0,elofootball,2026-12-09
+Manchester United,ENG,2059.0,elofootball,2026-12-09
+Nottingham Forest,ENG,2055.0,elofootball,2026-12-09
+Everton FC,ENG,2046.0,elofootball,2026-12-09
+Fulham FC,ENG,2026.0,elofootball,2026-12-09
+Crystal Palace,ENG,1992.0,elofootball,2026-12-09
+Sunderland AFC,ENG,1930.0,elofootball,2026-12-09
+Wolverhampton Wanderers,ENG,1909.0,elofootball,2026-12-09
+West Ham United,ENG,1898.0,elofootball,2026-12-09
+Coventry City,ENG,1890.0,elofootball,2026-12-09
+Southampton FC,ENG,1881.0,elofootball,2026-12-09
+Hull City,ENG,1874.0,elofootball,2026-12-09
+Ipswich Town,ENG,1863.0,elofootball,2026-12-09
+Middlesbrough FC,ENG,1831.0,elofootball,2026-12-09
+West Bromwich Albion,ENG,1793.0,elofootball,2026-12-09
+Norwich City,ENG,1776.0,elofootball,2026-12-09
+Birmingham City,ENG,1768.0,elofootball,2026-12-09
+Wrexham AFC,ENG,1768.0,elofootball,2026-12-09
+Swansea City,ENG,1753.0,elofootball,2026-12-09
+Sheffield United,ENG,1743.0,elofootball,2026-12-09
+Burnley FC,ENG,1733.0,elofootball,2026-12-09
+Stoke City,ENG,1725.0,elofootball,2026-12-09
+Millwall FC,ENG,1712.0,elofootball,2026-12-09
+Queens Park Rangers,ENG,1711.0,elofootball,2026-12-09
+Portsmouth FC,ENG,1701.0,elofootball,2026-12-09
+Blackburn Rovers,ENG,1699.0,elofootball,2026-12-09
+Lincoln City,ENG,1675.0,elofootball,2026-12-09
+Luton Town,ENG,1671.0,elofootball,2026-12-09
+Bolton Wanderers,ENG,1668.0,elofootball,2026-12-09
+Stockport County,ENG,1656.0,elofootball,2026-12-09
+Cardiff City,ENG,1655.0,elofootball,2026-12-09
+Oxford United,ENG,1648.0,elofootball,2026-12-09
+Derby County,ENG,1637.0,elofootball,2026-12-09
+Bristol City,ENG,1628.0,elofootball,2026-12-09
+Leicester City,ENG,1628.0,elofootball,2026-12-09
+Charlton Athletic,ENG,1627.0,elofootball,2026-12-09
+Preston North End,ENG,1622.0,elofootball,2026-12-09
+Huddersfield Town,ENG,1620.0,elofootball,2026-12-09
+Reading FC,ENG,1591.0,elofootball,2026-12-09
+Watford FC,ENG,1581.0,elofootball,2026-12-09
+Bradford City,ENG,1576.0,elofootball,2026-12-09
+Mansfield Town,ENG,1559.0,elofootball,2026-12-09
+Plymouth Argyle,ENG,1555.0,elofootball,2026-12-09
+Milton Keynes Dons,ENG,1540.0,elofootball,2026-12-09
+Stevenage FC,ENG,1535.0,elofootball,2026-12-09
+Wycombe Wanderers,ENG,1532.0,elofootball,2026-12-09
+Leyton Orient,ENG,1526.0,elofootball,2026-12-09
+Cambridge United,ENG,1507.0,elofootball,2026-12-09
+Sheffield Wednesday,ENG,1507.0,elofootball,2026-12-09
+Wigan Athletic,ENG,1503.0,elofootball,2026-12-09
+Notts County,ENG,1477.0,elofootball,2026-12-09
+Blackpool FC,ENG,1475.0,elofootball,2026-12-09
+Barnet FC,ENG,1471.0,elofootball,2026-12-09
+Burton Albion,ENG,1467.0,elofootball,2026-12-09
+Doncaster Rovers,ENG,1462.0,elofootball,2026-12-09
+Exeter City,ENG,1461.0,elofootball,2026-12-09
+Chesterfield FC,ENG,1455.0,elofootball,2026-12-09
+Port Vale FC,ENG,1442.0,elofootball,2026-12-09
+Peterborough United,ENG,1438.0,elofootball,2026-12-09
+Salford City,ENG,1438.0,elofootball,2026-12-09
+Grimsby Town,ENG,1438.0,elofootball,2026-12-09
+Barnsley FC,ENG,1424.0,elofootball,2026-12-09
+York City,ENG,1414.0,elofootball,2026-12-09
+AFC Wimbledon,ENG,1410.0,elofootball,2026-12-09
+Crewe Alexandra,ENG,1391.0,elofootball,2026-12-09
+Bromley FC,ENG,1379.0,elofootball,2026-12-09
+Walsall FC,ENG,1372.0,elofootball,2026-12-09
+Rotherham United,ENG,1369.0,elofootball,2026-12-09
+Boreham Wood,ENG,1366.0,elofootball,2026-12-09
+Fleetwood Town,ENG,1355.0,elofootball,2026-12-09
+Newport County,ENG,1325.0,elofootball,2026-12-09
+Swindon Town,ENG,1322.0,elofootball,2026-12-09
+Colchester United,ENG,1322.0,elofootball,2026-12-09
+Bristol Rovers,ENG,1319.0,elofootball,2026-12-09
+Oldham Athletic,ENG,1319.0,elofootball,2026-12-09
+Carlisle United,ENG,1318.0,elofootball,2026-12-09
+Tranmere Rovers,ENG,1302.0,elofootball,2026-12-09
+Gillingham FC,ENG,1301.0,elofootball,2026-12-09
+Northampton Town,ENG,1299.0,elofootball,2026-12-09
+Rochdale AFC,ENG,1298.0,elofootball,2026-12-09
+Accrington Stanley,ENG,1294.0,elofootball,2026-12-09
+Cheltenham Town,ENG,1286.0,elofootball,2026-12-09
+Crawley Town,ENG,1280.0,elofootball,2026-12-09
+Southend United,ENG,1274.0,elofootball,2026-12-09
+Shrewsbury Town,ENG,1272.0,elofootball,2026-12-09
+Barrow AFC,ENG,1244.0,elofootball,2026-12-09
+Harrogate Town,ENG,1225.0,elofootball,2026-12-09
+Halifax Town,ENG,1191.0,elofootball,2026-12-09
+Slough Town,ENG,1179.0,elofootball,2026-12-09
+Forest Green Rovers,ENG,1179.0,elofootball,2026-12-09
+Woking FC,ENG,1163.0,elofootball,2026-12-09
+Altrincham FC,ENG,1140.0,elofootball,2026-12-09
+Yeovil Town,ENG,1133.0,elofootball,2026-12-09
+AFC Fylde,ENG,1129.0,elofootball,2026-12-09
+Kidderminster Harriers,ENG,1129.0,elofootball,2026-12-09
+Hartlepool United,ENG,1123.0,elofootball,2026-12-09
+Worcester City,ENG,1096.0,elofootball,2026-12-09
+Sutton United,ENG,1089.0,elofootball,2026-12-09
+Worthing FC,ENG,1088.0,elofootball,2026-12-09
+Tamworth FC,ENG,1086.0,elofootball,2026-12-09
+Solihull Moors,ENG,1082.0,elofootball,2026-12-09
+Aldershot Town,ENG,1074.0,elofootball,2026-12-09
+Scunthorpe United,ENG,1071.0,elofootball,2026-12-09
+Boston United,ENG,1067.0,elofootball,2026-12-09
+Wealdstone FC,ENG,1067.0,elofootball,2026-12-09
+Eastleigh FC,ENG,1067.0,elofootball,2026-12-09
+Morecambe FC,ENG,1053.0,elofootball,2026-12-09
+AFC Telford United,ENG,1029.0,elofootball,2026-12-09
+Guiseley AFC,ENG,1020.0,elofootball,2026-12-09
+AFC Hornchurch,ENG,1011.0,elofootball,2026-12-09
+Braintree Town,ENG,1007.0,elofootball,2026-12-09
+Truro City,ENG,998.0,elofootball,2026-12-09
+St. Albans City,ENG,996.0,elofootball,2026-12-09
+Gateshead FC,ENG,987.0,elofootball,2026-12-09
+Chester FC,ENG,980.0,elofootball,2026-12-09
+Brackley Town,ENG,973.0,elofootball,2026-12-09
+Ebbsfleet United,ENG,955.0,elofootball,2026-12-09
+Oxford City,ENG,940.0,elofootball,2026-12-09
+Stafford Rangers,ENG,927.0,elofootball,2026-12-09
+Dover Athletic,ENG,887.0,elofootball,2026-12-09
+FC Barcelona,ESP,2369.0,elofootball,2026-12-09
+Real Madrid,ESP,2304.0,elofootball,2026-12-09
+Atlético Madrid,ESP,2172.0,elofootball,2026-12-09
+Real Betis,ESP,2107.0,elofootball,2026-12-09
+Villarreal CF,ESP,2058.0,elofootball,2026-12-09
+Athletic Club,ESP,1989.0,elofootball,2026-12-09
+Valencia CF,ESP,1988.0,elofootball,2026-12-09
+Rayo Vallecano,ESP,1979.0,elofootball,2026-12-09
+Sevilla FC,ESP,1970.0,elofootball,2026-12-09
+Real Sociedad,ESP,1966.0,elofootball,2026-12-09
+CD Alavés,ESP,1965.0,elofootball,2026-12-09
+CA Osasuna,ESP,1941.0,elofootball,2026-12-09
+RC Celta,ESP,1926.0,elofootball,2026-12-09
+Espanyol Barcelona,ESP,1922.0,elofootball,2026-12-09
+RCD Mallorca,ESP,1916.0,elofootball,2026-12-09
+CD Castellón,ESP,1915.0,elofootball,2026-12-09
+Girona FC,ESP,1908.0,elofootball,2026-12-09
+Levante UD,ESP,1892.0,elofootball,2026-12-09
+Racing Santander,ESP,1891.0,elofootball,2026-12-09
+Elche CF,ESP,1887.0,elofootball,2026-12-09
+Deportivo A Coruña,ESP,1876.0,elofootball,2026-12-09
+UD Almería,ESP,1865.0,elofootball,2026-12-09
+Getafe CF,ESP,1851.0,elofootball,2026-12-09
+Granada CF,ESP,1815.0,elofootball,2026-12-09
+SD Eibar,ESP,1814.0,elofootball,2026-12-09
+UD Las Palmas,ESP,1810.0,elofootball,2026-12-09
+Málaga CF,ESP,1800.0,elofootball,2026-12-09
+Córdoba CF,ESP,1789.0,elofootball,2026-12-09
+Burgos CF,ESP,1787.0,elofootball,2026-12-09
+Real Oviedo,ESP,1781.0,elofootball,2026-12-09
+Sporting Gijón,ESP,1769.0,elofootball,2026-12-09
+Albacete,ESP,1749.0,elofootball,2026-12-09
+UE Sant Andreu,ESP,1727.0,elofootball,2026-12-09
+Real Murcia,ESP,1721.0,elofootball,2026-12-09
+Atlético Baleares,ESP,1718.0,elofootball,2026-12-09
+Pontevedra CF,ESP,1716.0,elofootball,2026-12-09
+CD Tenerife,ESP,1711.0,elofootball,2026-12-09
+Caudal Deportivo,ESP,1703.0,elofootball,2026-12-09
+Real Valladolid,ESP,1701.0,elofootball,2026-12-09
+CD Eldense,ESP,1700.0,elofootball,2026-12-09
+FC Andorra,ESP,1693.0,elofootball,2026-12-09
+CD Guadalajara,ESP,1686.0,elofootball,2026-12-09
+CD Alcoyano,ESP,1684.0,elofootball,2026-12-09
+CD Mirandés,ESP,1684.0,elofootball,2026-12-09
+SD Amorebieta,ESP,1682.0,elofootball,2026-12-09
+CD Leganés,ESP,1680.0,elofootball,2026-12-09
+SD Ponferradina,ESP,1680.0,elofootball,2026-12-09
+CD Toledo,ESP,1676.0,elofootball,2026-12-09
+Cádiz CF,ESP,1674.0,elofootball,2026-12-09
+CE Sabadell,ESP,1674.0,elofootball,2026-12-09
+UP Langreo,ESP,1661.0,elofootball,2026-12-09
+CE Europa,ESP,1653.0,elofootball,2026-12-09
+Rayo Majadahonda,ESP,1648.0,elofootball,2026-12-09
+Real Sociedad B,ESP,1646.0,elofootball,2026-12-09
+Real Zaragoza,ESP,1642.0,elofootball,2026-12-09
+Real Jaén,ESP,1639.0,elofootball,2026-12-09
+SD Huesca,ESP,1638.0,elofootball,2026-12-09
+CD Numancia,ESP,1636.0,elofootball,2026-12-09
+RC Celta B,ESP,1634.0,elofootball,2026-12-09
+Recreativo Huelva,ESP,1633.0,elofootball,2026-12-09
+UCAM Murcia CF,ESP,1626.0,elofootball,2026-12-09
+UD Logroñés,ESP,1619.0,elofootball,2026-12-09
+AD Ceuta FC,ESP,1608.0,elofootball,2026-12-09
+Gimnástica Torrelavega,ESP,1605.0,elofootball,2026-12-09
+Cultural Leonesa,ESP,1604.0,elofootball,2026-12-09
+Gimnàstic de Tarragona,ESP,1583.0,elofootball,2026-12-09
+CD Constància,ESP,1572.0,elofootball,2026-12-09
+CD Badajoz,ESP,1570.0,elofootball,2026-12-09
+Lorca Deportiva,ESP,1567.0,elofootball,2026-12-09
+FC Cartagena,ESP,1563.0,elofootball,2026-12-09
+Racing Ferrol,ESP,1562.0,elofootball,2026-12-09
+Xerez CD,ESP,1545.0,elofootball,2026-12-09
+Paris Saint-Germain,FRA,2357.0,elofootball,2026-12-09
+AS Monaco,FRA,2059.0,elofootball,2026-12-09
+Olympique Lyonnais,FRA,2010.0,elofootball,2026-12-09
+Olympique Marseille,FRA,2002.0,elofootball,2026-12-09
+Lille OSC,FRA,2001.0,elofootball,2026-12-09
+RC Lens,FRA,1971.0,elofootball,2026-12-09
+Stade Rennais,FRA,1961.0,elofootball,2026-12-09
+Paris FC,FRA,1945.0,elofootball,2026-12-09
+Stade Brestois 29,FRA,1926.0,elofootball,2026-12-09
+Toulouse FC,FRA,1926.0,elofootball,2026-12-09
+FC Lorient,FRA,1921.0,elofootball,2026-12-09
+Racing Strasbourg,FRA,1915.0,elofootball,2026-12-09
+OGC Nice,FRA,1906.0,elofootball,2026-12-09
+AJ Auxerre,FRA,1843.0,elofootball,2026-12-09
+Stade de Reims,FRA,1788.0,elofootball,2026-12-09
+AS Saint-Étienne,FRA,1785.0,elofootball,2026-12-09
+Le Mans FC,FRA,1771.0,elofootball,2026-12-09
+ES Troyes AC,FRA,1761.0,elofootball,2026-12-09
+Montpellier HSC,FRA,1754.0,elofootball,2026-12-09
+Angers SCO,FRA,1749.0,elofootball,2026-12-09
+Havre AC,FRA,1749.0,elofootball,2026-12-09
+FC Nantes,FRA,1733.0,elofootball,2026-12-09
+FC Metz,FRA,1718.0,elofootball,2026-12-09
+Rodez AF,FRA,1686.0,elofootball,2026-12-09
+AS Nancy Lorraine,FRA,1679.0,elofootball,2026-12-09
+FC Annecy,FRA,1675.0,elofootball,2026-12-09
+Red Star FC,FRA,1664.0,elofootball,2026-12-09
+Girondins Bordeaux,FRA,1651.0,elofootball,2026-12-09
+USL Dunkerque,FRA,1647.0,elofootball,2026-12-09
+Dijon FCO,FRA,1629.0,elofootball,2026-12-09
+Pau FC,FRA,1618.0,elofootball,2026-12-09
+AS Cannes,FRA,1616.0,elofootball,2026-12-09
+EA Guingamp,FRA,1609.0,elofootball,2026-12-09
+Stade Lavallois,FRA,1595.0,elofootball,2026-12-09
+US Boulogne,FRA,1592.0,elofootball,2026-12-09
+Clermont Foot 63,FRA,1578.0,elofootball,2026-12-09
+FC Versailles,FRA,1573.0,elofootball,2026-12-09
+Grenoble Foot 38,FRA,1570.0,elofootball,2026-12-09
+Amiens SC,FRA,1556.0,elofootball,2026-12-09
+FC Sochaux,FRA,1556.0,elofootball,2026-12-09
+FC Rouen 1899,FRA,1552.0,elofootball,2026-12-09
+SC Bastia,FRA,1544.0,elofootball,2026-12-09
+US Orléans,FRA,1524.0,elofootball,2026-12-09
+FC Fleury 91,FRA,1523.0,elofootball,2026-12-09
+US Concarneau,FRA,1522.0,elofootball,2026-12-09
+Le Puy-en-Velay FC,FRA,1520.0,elofootball,2026-12-09
+Vendée Les Herbiers,FRA,1514.0,elofootball,2026-12-09
+VFC La Roche,FRA,1513.0,elofootball,2026-12-09
+US Quevilly-Rouen,FRA,1506.0,elofootball,2026-12-09
+SM Caen,FRA,1503.0,elofootball,2026-12-09
+US Forbach,FRA,1501.0,elofootball,2026-12-09
+SC Abbeville,FRA,1456.0,elofootball,2026-12-09
+AS Beauvais,FRA,1448.0,elofootball,2026-12-09
+Valenciennes FC,FRA,1445.0,elofootball,2026-12-09
+Vannes OC,FRA,1440.0,elofootball,2026-12-09
+Nîmes Olympique,FRA,1427.0,elofootball,2026-12-09
+Stade Plabennec,FRA,1423.0,elofootball,2026-12-09
+US Thionville-Lusitanos,FRA,1422.0,elofootball,2026-12-09
+Stade Briochin,FRA,1421.0,elofootball,2026-12-09
+SAS Épinal,FRA,1416.0,elofootball,2026-12-09
+Montluçon Football,FRA,1410.0,elofootball,2026-12-09
+LB Châteauroux,FRA,1404.0,elofootball,2026-12-09
+Paris 13 Atletico,FRA,1404.0,elofootball,2026-12-09
+FC Chambly,FRA,1396.0,elofootball,2026-12-09
+Aviron Bayonnais,FRA,1391.0,elofootball,2026-12-09
+FC Montceau,FRA,1388.0,elofootball,2026-12-09
+US Avranches,FRA,1379.0,elofootball,2026-12-09
+SC Aubagne Air Bel,FRA,1375.0,elofootball,2026-12-09
+FC Villefranche Beaujolais,FRA,1361.0,elofootball,2026-12-09
+FC Bourg-Péronnas,FRA,1353.0,elofootball,2026-12-09
+JA Drancy,FRA,1337.0,elofootball,2026-12-09
+FC Istres,FRA,1326.0,elofootball,2026-12-09
+Inter,ITA,2240.0,elofootball,2026-12-09
+AS Roma,ITA,2150.0,elofootball,2026-12-09
+Como 1907,ITA,2129.0,elofootball,2026-12-09
+AC Milan,ITA,2101.0,elofootball,2026-12-09
+Juventus,ITA,2094.0,elofootball,2026-12-09
+Lazio Roma,ITA,2085.0,elofootball,2026-12-09
+SSC Napoli,ITA,2053.0,elofootball,2026-12-09
+Bologna FC,ITA,2023.0,elofootball,2026-12-09
+Atalanta,ITA,2018.0,elofootball,2026-12-09
+Frosinone Calcio,ITA,1925.0,elofootball,2026-12-09
+ACF Fiorentina,ITA,1917.0,elofootball,2026-12-09
+Genoa CFC,ITA,1911.0,elofootball,2026-12-09
+Torino FC,ITA,1894.0,elofootball,2026-12-09
+Udinese Calcio,ITA,1872.0,elofootball,2026-12-09
+Cagliari Calcio,ITA,1856.0,elofootball,2026-12-09
+AC Monza,ITA,1838.0,elofootball,2026-12-09
+US Sassuolo,ITA,1836.0,elofootball,2026-12-09
+US Lecce,ITA,1828.0,elofootball,2026-12-09
+Palermo FC,ITA,1825.0,elofootball,2026-12-09
+Venezia FC,ITA,1823.0,elofootball,2026-12-09
+Parma Calcio 1913,ITA,1814.0,elofootball,2026-12-09
+US Cremonese,ITA,1790.0,elofootball,2026-12-09
+Modena FC,ITA,1724.0,elofootball,2026-12-09
+Hellas Verona,ITA,1709.0,elofootball,2026-12-09
+Mantova 1911,ITA,1702.0,elofootball,2026-12-09
+Calcio Catania,ITA,1690.0,elofootball,2026-12-09
+Pisa SC,ITA,1689.0,elofootball,2026-12-09
+US Catanzaro,ITA,1677.0,elofootball,2026-12-09
+Ascoli Calcio,ITA,1672.0,elofootball,2026-12-09
+US Avellino,ITA,1653.0,elofootball,2026-12-09
+Carrarese Calcio,ITA,1645.0,elofootball,2026-12-09
+Juve Stabia,ITA,1632.0,elofootball,2026-12-09
+Benevento Calcio,ITA,1629.0,elofootball,2026-12-09
+Cesena FC,ITA,1616.0,elofootball,2026-12-09
+Sampdoria,ITA,1608.0,elofootball,2026-12-09
+US Arezzo,ITA,1606.0,elofootball,2026-12-09
+FC Südtirol,ITA,1605.0,elofootball,2026-12-09
+Spezia Calcio,ITA,1605.0,elofootball,2026-12-09
+SSC Bari,ITA,1591.0,elofootball,2026-12-09
+Empoli FC,ITA,1588.0,elofootball,2026-12-09
+Ternana Calcio,ITA,1577.0,elofootball,2026-12-09
+Calcio Padova,ITA,1562.0,elofootball,2026-12-09
+Virtus Entella,ITA,1552.0,elofootball,2026-12-09
+Ravenna Calcio,ITA,1551.0,elofootball,2026-12-09
+AC Reggiana 1919,ITA,1549.0,elofootball,2026-12-09
+Delfino Pescara,ITA,1545.0,elofootball,2026-12-09
+L.R. Vicenza,ITA,1542.0,elofootball,2026-12-09
+Potenza,ITA,1508.0,elofootball,2026-12-09
+PSV Eindhoven,NLD,2044.0,elofootball,2026-12-09
+AFC Ajax,NLD,1974.0,elofootball,2026-12-09
+AZ,NLD,1907.0,elofootball,2026-12-09
+FC Twente,NLD,1892.0,elofootball,2026-12-09
+Feyenoord,NLD,1864.0,elofootball,2026-12-09
+NEC,NLD,1831.0,elofootball,2026-12-09
+sc Heerenveen,NLD,1819.0,elofootball,2026-12-09
+FC Utrecht,NLD,1744.0,elofootball,2026-12-09
+Go Ahead Eagles,NLD,1691.0,elofootball,2026-12-09
+Fortuna Sittard,NLD,1690.0,elofootball,2026-12-09
+FC Groningen,NLD,1673.0,elofootball,2026-12-09
+PEC Zwolle,NLD,1649.0,elofootball,2026-12-09
+SBV Excelsior,NLD,1635.0,elofootball,2026-12-09
+Sparta Rotterdam,NLD,1627.0,elofootball,2026-12-09
+SC Cambuur,NLD,1604.0,elofootball,2026-12-09
+Heracles Almelo,NLD,1597.0,elofootball,2026-12-09
+Telstar,NLD,1590.0,elofootball,2026-12-09
+ADO Den Haag,NLD,1574.0,elofootball,2026-12-09
+NAC Breda,NLD,1555.0,elofootball,2026-12-09
+Willem II,NLD,1496.0,elofootball,2026-12-09
+FC Volendam,NLD,1495.0,elofootball,2026-12-09
+Almere City FC,NLD,1493.0,elofootball,2026-12-09
+RKC Waalwijk,NLD,1483.0,elofootball,2026-12-09
+Quick Boys,NLD,1459.0,elofootball,2026-12-09
+Roda JC Kerkrade,NLD,1414.0,elofootball,2026-12-09
+De Graafschap,NLD,1414.0,elofootball,2026-12-09
+VVV-Venlo,NLD,1376.0,elofootball,2026-12-09
+FC Den Bosch,NLD,1372.0,elofootball,2026-12-09
+TOP Oss,NLD,1371.0,elofootball,2026-12-09
+Vitesse,NLD,1367.0,elofootball,2026-12-09
+FC Emmen,NLD,1367.0,elofootball,2026-12-09
+Jong AZ,NLD,1365.0,elofootball,2026-12-09
+De Treffers,NLD,1364.0,elofootball,2026-12-09
+Jong PSV,NLD,1349.0,elofootball,2026-12-09
+FC Eindhoven,NLD,1331.0,elofootball,2026-12-09
+Jong Ajax,NLD,1320.0,elofootball,2026-12-09
+FC Dordrecht,NLD,1312.0,elofootball,2026-12-09
+SV Spakenburg,NLD,1296.0,elofootball,2026-12-09
+MVV,NLD,1288.0,elofootball,2026-12-09
+Helmond Sport,NLD,1286.0,elofootball,2026-12-09
+Jong FC Utrecht,NLD,1283.0,elofootball,2026-12-09
+HHC Hardenberg,NLD,1281.0,elofootball,2026-12-09
+GVVV,NLD,1269.0,elofootball,2026-12-09
+Kozakken Boys,NLD,1268.0,elofootball,2026-12-09
+Jong Almere City FC,NLD,1263.0,elofootball,2026-12-09
+RBC Roosendaal,NLD,1260.0,elofootball,2026-12-09
+Amsterdamsche FC,NLD,1231.0,elofootball,2026-12-09
+RKAV Volendam,NLD,1231.0,elofootball,2026-12-09
+IJsselmeervogels,NLD,1229.0,elofootball,2026-12-09
+Rijnsburgse Boys,NLD,1222.0,elofootball,2026-12-09
+BVV Barendrecht,NLD,1218.0,elofootball,2026-12-09
+HSV Hoek,NLD,1205.0,elofootball,2026-12-09
+VV Katwijk,NLD,1198.0,elofootball,2026-12-09
+Koninklijke HFC,NLD,1183.0,elofootball,2026-12-09
+Jong Sparta Rotterdam,NLD,1174.0,elofootball,2026-12-09
+VV Noordwijk,NLD,1173.0,elofootball,2026-12-09
+Excelsior Maassluis,NLD,1138.0,elofootball,2026-12-09
+ACV Assen,NLD,1136.0,elofootball,2026-12-09
+VV Sint Bavo,NLD,1133.0,elofootball,2026-12-09
+VV Kloetinge,NLD,1084.0,elofootball,2026-12-09
+Rohda Raalte,NLD,1026.0,elofootball,2026-12-09
+FC Lisse,NLD,1003.0,elofootball,2026-12-09
+ADO 20,NLD,962.0,elofootball,2026-12-09
+FK Bodø/Glimt,NOR,2085.0,elofootball,2026-12-09
+Viking FK,NOR,1974.0,elofootball,2026-12-09
+Rosenborg BK,NOR,1799.0,elofootball,2026-12-09
+SK Brann,NOR,1763.0,elofootball,2026-12-09
+Tromsø IL,NOR,1751.0,elofootball,2026-12-09
+Lillestrøm SK,NOR,1745.0,elofootball,2026-12-09
+Molde FK,NOR,1739.0,elofootball,2026-12-09
+Fredrikstad FK,NOR,1677.0,elofootball,2026-12-09
+KFUM Oslo,NOR,1646.0,elofootball,2026-12-09
+Vålerenga IF,NOR,1643.0,elofootball,2026-12-09
+Hamarkameratene,NOR,1634.0,elofootball,2026-12-09
+Sandefjord Fotball,NOR,1632.0,elofootball,2026-12-09
+Sarpsborg 08,NOR,1629.0,elofootball,2026-12-09
+Strømsgodset IF,NOR,1604.0,elofootball,2026-12-09
+Kristiansund BK,NOR,1588.0,elofootball,2026-12-09
+Aalesunds FK,NOR,1582.0,elofootball,2026-12-09
+FK Haugesund,NOR,1540.0,elofootball,2026-12-09
+IK Start,NOR,1518.0,elofootball,2026-12-09
+Kongsvinger IL,NOR,1485.0,elofootball,2026-12-09
+Stabæk IF,NOR,1485.0,elofootball,2026-12-09
+Bryne FK,NOR,1468.0,elofootball,2026-12-09
+Odds BK,NOR,1458.0,elofootball,2026-12-09
+Egersunds IK,NOR,1420.0,elofootball,2026-12-09
+Ranheim IL,NOR,1414.0,elofootball,2026-12-09
+Fyllingen Fotball,NOR,1385.0,elofootball,2026-12-09
+Lyn Oslo,NOR,1366.0,elofootball,2026-12-09
+Strømmen IF,NOR,1328.0,elofootball,2026-12-09
+Sogndal IL,NOR,1322.0,elofootball,2026-12-09
+Steinkjer IFK,NOR,1317.0,elofootball,2026-12-09
+Bærum SK,NOR,1315.0,elofootball,2026-12-09
+SK Vard,NOR,1312.0,elofootball,2026-12-09
+Pors Grenland,NOR,1308.0,elofootball,2026-12-09
+Hønefoss BK,NOR,1307.0,elofootball,2026-12-09
+Eik Tønsberg,NOR,1307.0,elofootball,2026-12-09
+IL Hødd,NOR,1301.0,elofootball,2026-12-09
+Sandnes Ulf,NOR,1299.0,elofootball,2026-12-09
+Mjøndalen IF,NOR,1295.0,elofootball,2026-12-09
+Moss FK,NOR,1289.0,elofootball,2026-12-09
+Levanger FK,NOR,1288.0,elofootball,2026-12-09
+Alta IF,NOR,1285.0,elofootball,2026-12-09
+Åsane Fotball,NOR,1281.0,elofootball,2026-12-09
+Follo FK,NOR,1274.0,elofootball,2026-12-09
+FK Jerv,NOR,1268.0,elofootball,2026-12-09
+Strindheim IL,NOR,1267.0,elofootball,2026-12-09
+Tromsdalen UIL,NOR,1265.0,elofootball,2026-12-09
+Asker SK,NOR,1253.0,elofootball,2026-12-09
+Notodden FK,NOR,1241.0,elofootball,2026-12-09
+Grorud IL,NOR,1235.0,elofootball,2026-12-09
+Ullensaker/Kisa IL,NOR,1226.0,elofootball,2026-12-09
+IL Stjørdals-Blink,NOR,1219.0,elofootball,2026-12-09
+Os TF,NOR,1212.0,elofootball,2026-12-09
+Raufoss IL,NOR,1195.0,elofootball,2026-12-09
+FK Arendal,NOR,1192.0,elofootball,2026-12-09
+Elverum Fotball,NOR,1150.0,elofootball,2026-12-09
+Skeid Fotball,NOR,1143.0,elofootball,2026-12-09
+Lech Poznan,POL,1843.0,elofootball,2026-12-09
+Górnik Zabrze,POL,1814.0,elofootball,2026-12-09
+Jagiellonia Bialystok,POL,1780.0,elofootball,2026-12-09
+Legia Warszawa,POL,1768.0,elofootball,2026-12-09
+Raków Czestochowa,POL,1723.0,elofootball,2026-12-09
+GKS Katowice,POL,1716.0,elofootball,2026-12-09
+Pogon Szczecin,POL,1714.0,elofootball,2026-12-09
+Piast Gliwice,POL,1704.0,elofootball,2026-12-09
+Zaglebie Lubin,POL,1688.0,elofootball,2026-12-09
+Wisla Kraków,POL,1671.0,elofootball,2026-12-09
+Motor Lublin,POL,1652.0,elofootball,2026-12-09
+KS Cracovia,POL,1650.0,elofootball,2026-12-09
+Widzew Lódz,POL,1645.0,elofootball,2026-12-09
+Korona Kielce,POL,1633.0,elofootball,2026-12-09
+Wisla Plock,POL,1618.0,elofootball,2026-12-09
+Radomiak Radom,POL,1593.0,elofootball,2026-12-09
+Slask Wroclaw,POL,1578.0,elofootball,2026-12-09
+Polonia Warszawa,POL,1575.0,elofootball,2026-12-09
+Bruk-Bet Termalica Nieciecza,POL,1551.0,elofootball,2026-12-09
+Arka Gdynia,POL,1547.0,elofootball,2026-12-09
+Lechia Gdansk,POL,1530.0,elofootball,2026-12-09
+LKS Lódz,POL,1523.0,elofootball,2026-12-09
+Miedz Legnica,POL,1513.0,elofootball,2026-12-09
+Hutnik Kraków,POL,1507.0,elofootball,2026-12-09
+Wieczysta Kraków,POL,1498.0,elofootball,2026-12-09
+Ruch Chorzów,POL,1494.0,elofootball,2026-12-09
+Puszcza Niepolomice,POL,1490.0,elofootball,2026-12-09
+Zawisza Bydgoszcz,POL,1482.0,elofootball,2026-12-09
+FKS Stal Mielec,POL,1467.0,elofootball,2026-12-09
+Chrobry Glogów,POL,1436.0,elofootball,2026-12-09
+Stal Rzeszow,POL,1435.0,elofootball,2026-12-09
+Polonia Bytom,POL,1432.0,elofootball,2026-12-09
+Flota Swinoujscie,POL,1412.0,elofootball,2026-12-09
+Podbeskidzie Bielsko-Biala,POL,1407.0,elofootball,2026-12-09
+Warta Poznan,POL,1406.0,elofootball,2026-12-09
+Resovia Rzeszów,POL,1390.0,elofootball,2026-12-09
+Olimpia Grudziadz,POL,1385.0,elofootball,2026-12-09
+Pogon Grodzisk Mazowiecki,POL,1385.0,elofootball,2026-12-09
+Górnik Leczna,POL,1380.0,elofootball,2026-12-09
+Unia Skierniewice,POL,1376.0,elofootball,2026-12-09
+GKS Tychy 71,POL,1375.0,elofootball,2026-12-09
+Odra Opole,POL,1366.0,elofootball,2026-12-09
+Pogon Siedlce,POL,1358.0,elofootball,2026-12-09
+Znicz Pruszków,POL,1353.0,elofootball,2026-12-09
+Siarka Tarnobrzeg,POL,1351.0,elofootball,2026-12-09
+Chojniczanka Chojnice,POL,1332.0,elofootball,2026-12-09
+Stal Stalowa Wola,POL,1332.0,elofootball,2026-12-09
+Wisla Pulawy,POL,1310.0,elofootball,2026-12-09
+Olimpia Elblag,POL,1299.0,elofootball,2026-12-09
+GKS Jastrzebie,POL,1287.0,elofootball,2026-12-09
+Wigry Suwalki,POL,1278.0,elofootball,2026-12-09
+Górnik Polkowice,POL,1274.0,elofootball,2026-12-09
+Skra Czestochowa,POL,1259.0,elofootball,2026-12-09
+Zaglebie Sosnowiec,POL,1258.0,elofootball,2026-12-09
+MKS Kluczbork,POL,1246.0,elofootball,2026-12-09
+SL Benfica,PRT,2141.0,elofootball,2026-12-09
+Sporting CP,PRT,2129.0,elofootball,2026-12-09
+FC Porto,PRT,2121.0,elofootball,2026-12-09
+Sporting Braga,PRT,1952.0,elofootball,2026-12-09
+FC Famalicão,PRT,1841.0,elofootball,2026-12-09
+CD Santa Clara,PRT,1801.0,elofootball,2026-12-09
+Gil Vicente,PRT,1786.0,elofootball,2026-12-09
+FC Arouca,PRT,1776.0,elofootball,2026-12-09
+Vitória Guimarães,PRT,1747.0,elofootball,2026-12-09
+FC Alverca,PRT,1736.0,elofootball,2026-12-09
+Moreirense FC,PRT,1715.0,elofootball,2026-12-09
+CD Tondela,PRT,1670.0,elofootball,2026-12-09
+Académico de Viseu,PRT,1670.0,elofootball,2026-12-09
+Rio Ave FC,PRT,1670.0,elofootball,2026-12-09
+Casa Pia AC,PRT,1670.0,elofootball,2026-12-09
+CD Nacional,PRT,1664.0,elofootball,2026-12-09
+Estrela Amadora,PRT,1661.0,elofootball,2026-12-09
+GD Estoril,PRT,1652.0,elofootball,2026-12-09
+União Torreense,PRT,1615.0,elofootball,2026-12-09
+CS Marítimo,PRT,1602.0,elofootball,2026-12-09
+FC Tirsense,PRT,1597.0,elofootball,2026-12-09
+SL Benfica B,PRT,1590.0,elofootball,2026-12-09
+AVS,PRT,1587.0,elofootball,2026-12-09
+SC Farense,PRT,1579.0,elofootball,2026-12-09
+O Elvas,PRT,1576.0,elofootball,2026-12-09
+União Leiria,PRT,1574.0,elofootball,2026-12-09
+FC Penafiel,PRT,1571.0,elofootball,2026-12-09
+Caldas SC,PRT,1571.0,elofootball,2026-12-09
+LFC Lourosa,PRT,1551.0,elofootball,2026-12-09
+Sporting CP B,PRT,1550.0,elofootball,2026-12-09
+SC Salgueiros,PRT,1549.0,elofootball,2026-12-09
+FC Vizela,PRT,1540.0,elofootball,2026-12-09
+FC Felgueiras 1932,PRT,1536.0,elofootball,2026-12-09
+Lusitano GC,PRT,1535.0,elofootball,2026-12-09
+SC Espinho,PRT,1531.0,elofootball,2026-12-09
+Leça FC,PRT,1531.0,elofootball,2026-12-09
+AD Fafe,PRT,1528.0,elofootball,2026-12-09
+Leixões SC,PRT,1517.0,elofootball,2026-12-09
+GD Chaves,PRT,1517.0,elofootball,2026-12-09
+Académica Coimbra,PRT,1507.0,elofootball,2026-12-09
+Naval 1° de Maio,PRT,1502.0,elofootball,2026-12-09
+Portimonense SC,PRT,1493.0,elofootball,2026-12-09
+FC Porto B,PRT,1481.0,elofootball,2026-12-09
+CD Mafra,PRT,1480.0,elofootball,2026-12-09
+Paços de Ferreira,PRT,1478.0,elofootball,2026-12-09
+Os Belenenses,PRT,1474.0,elofootball,2026-12-09
+CD Feirense,PRT,1472.0,elofootball,2026-12-09
+AD Sanjoanense,PRT,1469.0,elofootball,2026-12-09
+SC Beira-Mar,PRT,1448.0,elofootball,2026-12-09
+Atlético CP,PRT,1448.0,elofootball,2026-12-09
+UD Oliveirense,PRT,1413.0,elofootball,2026-12-09
+Amarante FC,PRT,1413.0,elofootball,2026-12-09
+Sporting Covilhã,PRT,1395.0,elofootball,2026-12-09
+Real SC,PRT,1393.0,elofootball,2026-12-09
+Oriental de Lisboa,PRT,1380.0,elofootball,2026-12-09
+SC Olhanense,PRT,1378.0,elofootball,2026-12-09
+CD Fátima,PRT,1378.0,elofootball,2026-12-09
+Galatasaray,TUR,2071.0,elofootball,2026-12-09
+Fenerbahçe,TUR,2018.0,elofootball,2026-12-09
+Trabzonspor,TUR,1953.0,elofootball,2026-12-09
+Besiktas,TUR,1941.0,elofootball,2026-12-09
+Istanbul Basaksehir,TUR,1840.0,elofootball,2026-12-09
+Göztepe,TUR,1797.0,elofootball,2026-12-09
+Çaykur Rizespor,TUR,1740.0,elofootball,2026-12-09
+Kasimpasa SK,TUR,1738.0,elofootball,2026-12-09
+Konyaspor,TUR,1719.0,elofootball,2026-12-09
+Samsunspor,TUR,1718.0,elofootball,2026-12-09
+Kocaelispor,TUR,1705.0,elofootball,2026-12-09
+Amed SFK,TUR,1689.0,elofootball,2026-12-09
+Alanyaspor,TUR,1677.0,elofootball,2026-12-09
+Gençlerbirligi,TUR,1673.0,elofootball,2026-12-09
+Erzurumspor FK,TUR,1668.0,elofootball,2026-12-09
+Çorum FK,TUR,1664.0,elofootball,2026-12-09
+Kayserispor,TUR,1649.0,elofootball,2026-12-09
+Bodrum FK,TUR,1605.0,elofootball,2026-12-09
+Bursaspor,TUR,1602.0,elofootball,2026-12-09
+Fatih Karagümrük,TUR,1597.0,elofootball,2026-12-09
+Gaziantep FK,TUR,1592.0,elofootball,2026-12-09
+Erokspor,TUR,1592.0,elofootball,2026-12-09
+Eyüpspor,TUR,1570.0,elofootball,2026-12-09
+Keçiörengücü,TUR,1566.0,elofootball,2026-12-09
+Antalyaspor,TUR,1552.0,elofootball,2026-12-09
+Igdir FK,TUR,1514.0,elofootball,2026-12-09
+Ümraniyespor,TUR,1499.0,elofootball,2026-12-09
+MKE Ankaragücü,TUR,1498.0,elofootball,2026-12-09
+Bandirmaspor,TUR,1495.0,elofootball,2026-12-09
+Manisa FK,TUR,1469.0,elofootball,2026-12-09
+Pendikspor,TUR,1469.0,elofootball,2026-12-09
+Sariyer SK,TUR,1462.0,elofootball,2026-12-09
+Sivasspor,TUR,1448.0,elofootball,2026-12-09
+Batman Petrolspor,TUR,1444.0,elofootball,2026-12-09
+Istanbulspor AS,TUR,1411.0,elofootball,2026-12-09
+Karsiyaka SK,TUR,1390.0,elofootball,2026-12-09
+Fethiyespor,TUR,1387.0,elofootball,2026-12-09
+Vanspor FK,TUR,1387.0,elofootball,2026-12-09
+Ankaraspor,TUR,1376.0,elofootball,2026-12-09
+Mardin 1969 SK,TUR,1368.0,elofootball,2026-12-09
+Sanliurfaspor,TUR,1367.0,elofootball,2026-12-09
+Sakaryaspor,TUR,1357.0,elofootball,2026-12-09
+Muglaspor,TUR,1351.0,elofootball,2026-12-09
+Boluspor,TUR,1322.0,elofootball,2026-12-09
+Kahramanmarasspor,TUR,1312.0,elofootball,2026-12-09
+Serik Belediyespor,TUR,1311.0,elofootball,2026-12-09
+Hatayspor,TUR,1301.0,elofootball,2026-12-09
+Eskisehirspor,TUR,1274.0,elofootball,2026-12-09
+Orduspor 1967,TUR,1266.0,elofootball,2026-12-09
+Balikesirspor,TUR,1258.0,elofootball,2026-12-09
+Adana Demirspor,TUR,1172.0,elofootball,2026-12-09
