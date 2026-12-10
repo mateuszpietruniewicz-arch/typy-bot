@@ -1,0 +1,572 @@
+{
+ "singles": [],
+ "combos": [],
+ "long": [],
+ "long_skipped": {},
+ "matches": [],
+ "generated": "2026-12-10T08:30:51.738842+00:00",
+ "models": {
+  "EPL": {
+   "n": 900,
+   "home_adv": 0.197,
+   "rho": -0.095,
+   "avg_goals": 2.78,
+   "last": "2026-12-06",
+   "table": [
+    [
+     "Arsenal",
+     0.791
+    ],
+    [
+     "Man City",
+     0.626
+    ],
+    [
+     "Brighton",
+     0.415
+    ],
+    [
+     "Liverpool",
+     0.389
+    ],
+    [
+     "Brentford",
+     0.358
+    ],
+    [
+     "Hull",
+     0.304
+    ],
+    [
+     "Bournemouth",
+     0.225
+    ],
+    [
+     "Chelsea",
+     0.2
+    ],
+    [
+     "Leeds",
+     0.174
+    ],
+    [
+     "Aston Villa",
+     0.136
+    ],
+    [
+     "Newcastle",
+     0.104
+    ],
+    [
+     "Nott'm Forest",
+     0.076
+    ],
+    [
+     "Man United",
+     0.031
+    ],
+    [
+     "Fulham",
+     -0.01
+    ],
+    [
+     "Everton",
+     -0.013
+    ],
+    [
+     "Tottenham",
+     -0.016
+    ],
+    [
+     "West Ham",
+     -0.179
+    ],
+    [
+     "Sunderland",
+     -0.192
+    ],
+    [
+     "Crystal Palace",
+     -0.241
+    ],
+    [
+     "Coventry",
+     -0.342
+    ],
+    [
+     "Ipswich",
+     -0.459
+    ],
+    [
+     "Wolves",
+     -0.469
+    ],
+    [
+     "Burnley",
+     -0.492
+    ]
+   ]
+  },
+  "LALIGA": {
+   "n": 912,
+   "home_adv": 0.236,
+   "rho": -0.036,
+   "avg_goals": 2.81,
+   "last": "2026-12-07",
+   "table": [
+    [
+     "Barcelona",
+     1.105
+    ],
+    [
+     "Real Madrid",
+     0.899
+    ],
+    [
+     "Ath Madrid",
+     0.592
+    ],
+    [
+     "Villarreal",
+     0.44
+    ],
+    [
+     "Betis",
+     0.308
+    ],
+    [
+     "Ath Bilbao",
+     0.217
+    ],
+    [
+     "Celta",
+     0.097
+    ],
+    [
+     "Sevilla",
+     0.04
+    ],
+    [
+     "Alaves",
+     0.012
+    ],
+    [
+     "Sociedad",
+     -0.032
+    ],
+    [
+     "Mallorca",
+     -0.04
+    ],
+    [
+     "Espanol",
+     -0.056
+    ],
+    [
+     "Vallecano",
+     -0.059
+    ],
+    [
+     "Valencia",
+     -0.061
+    ],
+    [
+     "Elche",
+     -0.086
+    ],
+    [
+     "La Coruna",
+     -0.097
+    ],
+    [
+     "Osasuna",
+     -0.106
+    ],
+    [
+     "Levante",
+     -0.141
+    ],
+    [
+     "Girona",
+     -0.142
+    ],
+    [
+     "Santander",
+     -0.262
+    ],
+    [
+     "Getafe",
+     -0.29
+    ],
+    [
+     "Oviedo",
+     -0.502
+    ],
+    [
+     "Malaga",
+     -0.691
+    ]
+   ]
+  },
+  "SERIEA": {
+   "n": 900,
+   "home_adv": 0.137,
+   "rho": 0.03,
+   "avg_goals": 2.67,
+   "last": "2026-12-07",
+   "table": [
+    [
+     "Roma",
+     0.805
+    ],
+    [
+     "Inter",
+     0.801
+    ],
+    [
+     "Como",
+     0.587
+    ],
+    [
+     "Juventus",
+     0.506
+    ],
+    [
+     "Milan",
+     0.505
+    ],
+    [
+     "Napoli",
+     0.481
+    ],
+    [
+     "Lazio",
+     0.387
+    ],
+    [
+     "Frosinone",
+     0.32
+    ],
+    [
+     "Atalanta",
+     0.317
+    ],
+    [
+     "Bologna",
+     0.174
+    ],
+    [
+     "Fiorentina",
+     -0.039
+    ],
+    [
+     "Genoa",
+     -0.131
+    ],
+    [
+     "Torino",
+     -0.159
+    ],
+    [
+     "Sassuolo",
+     -0.222
+    ],
+    [
+     "Udinese",
+     -0.235
+    ],
+    [
+     "Cagliari",
+     -0.242
+    ],
+    [
+     "Monza",
+     -0.311
+    ],
+    [
+     "Parma",
+     -0.39
+    ],
+    [
+     "Cremonese",
+     -0.441
+    ],
+    [
+     "Lecce",
+     -0.453
+    ],
+    [
+     "Venezia",
+     -0.51
+    ],
+    [
+     "Verona",
+     -0.61
+    ],
+    [
+     "Pisa",
+     -0.78
+    ]
+   ]
+  },
+  "BUNDES": {
+   "n": 720,
+   "home_adv": 0.25,
+   "rho": -0.047,
+   "avg_goals": 3.27,
+   "last": "2026-12-06",
+   "table": [
+    [
+     "Bayern Munich",
+     1.09
+    ],
+    [
+     "Dortmund",
+     0.636
+    ],
+    [
+     "Leverkusen",
+     0.46
+    ],
+    [
+     "RB Leipzig",
+     0.416
+    ],
+    [
+     "Stuttgart",
+     0.272
+    ],
+    [
+     "Freiburg",
+     0.169
+    ],
+    [
+     "Paderborn",
+     0.122
+    ],
+    [
+     "Ein Frankfurt",
+     0.078
+    ],
+    [
+     "Mainz",
+     0.068
+    ],
+    [
+     "Augsburg",
+     0.029
+    ],
+    [
+     "Hoffenheim",
+     -0.003
+    ],
+    [
+     "Elversberg",
+     -0.014
+    ],
+    [
+     "Werder Bremen",
+     -0.031
+    ],
+    [
+     "FC Koln",
+     -0.096
+    ],
+    [
+     "M'gladbach",
+     -0.193
+    ],
+    [
+     "Hamburg",
+     -0.26
+    ],
+    [
+     "Union Berlin",
+     -0.386
+    ],
+    [
+     "Schalke 04",
+     -0.657
+    ]
+   ]
+  },
+  "LIGUE1": {
+   "n": 729,
+   "home_adv": 0.189,
+   "rho": -0.027,
+   "avg_goals": 2.9,
+   "last": "2026-12-06",
+   "table": [
+    [
+     "Paris SG",
+     0.93
+    ],
+    [
+     "Marseille",
+     0.414
+    ],
+    [
+     "Lens",
+     0.398
+    ],
+    [
+     "Lille",
+     0.379
+    ],
+    [
+     "Lyon",
+     0.363
+    ],
+    [
+     "Monaco",
+     0.315
+    ],
+    [
+     "Paris FC",
+     0.299
+    ],
+    [
+     "Rennes",
+     0.18
+    ],
+    [
+     "Strasbourg",
+     0.163
+    ],
+    [
+     "Lorient",
+     0.128
+    ],
+    [
+     "Toulouse",
+     0.125
+    ],
+    [
+     "Brest",
+     0.076
+    ],
+    [
+     "Nice",
+     0.067
+    ],
+    [
+     "Le Mans",
+     -0.008
+    ],
+    [
+     "Auxerre",
+     -0.171
+    ],
+    [
+     "Le Havre",
+     -0.379
+    ],
+    [
+     "Troyes",
+     -0.394
+    ],
+    [
+     "Angers",
+     -0.52
+    ]
+   ]
+  },
+  "EKSTRA": {
+   "n": 763,
+   "home_adv": 0.244,
+   "rho": -0.083,
+   "avg_goals": 2.8,
+   "last": "2026-12-07",
+   "table": [
+    [
+     "Lech Poznan",
+     0.559
+    ],
+    [
+     "Gornik Zabrze",
+     0.365
+    ],
+    [
+     "Legia",
+     0.359
+    ],
+    [
+     "GKS Katowice",
+     0.245
+    ],
+    [
+     "Rakow",
+     0.24
+    ],
+    [
+     "Jagiellonia",
+     0.234
+    ],
+    [
+     "Pogon Szczecin",
+     0.188
+    ],
+    [
+     "Piast Gliwice",
+     0.122
+    ],
+    [
+     "Wisla",
+     0.122
+    ],
+    [
+     "Zaglebie",
+     0.069
+    ],
+    [
+     "Widzew Lodz",
+     -0.005
+    ],
+    [
+     "Cracovia",
+     -0.009
+    ],
+    [
+     "Lechia Gdansk",
+     -0.041
+    ],
+    [
+     "Motor Lublin",
+     -0.059
+    ],
+    [
+     "Korona Kielce",
+     -0.127
+    ],
+    [
+     "Wisla Plock",
+     -0.205
+    ],
+    [
+     "Radomiak Radom",
+     -0.216
+    ],
+    [
+     "Wieczysta Krakow",
+     -0.273
+    ],
+    [
+     "Slask Wroclaw",
+     -0.284
+    ],
+    [
+     "Termalica B-B.",
+     -0.306
+    ],
+    [
+     "Arka Gdynia",
+     -0.408
+    ]
+   ]
+  }
+ },
+ "bridge_k": 0.0,
+ "day": "2026-12-10",
+ "kind": "daily",
+ "message": "🎯 <b>Typy · czw 10.12</b>\nMecze w analizie: 0\nBrak meczów w tym okresie."
+}
