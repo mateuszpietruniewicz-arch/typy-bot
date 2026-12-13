@@ -4,7 +4,7 @@
   "LALIGA:2026-11-22:santander-sociedad",
   "LIGUE1:2026-11-07:paris_sg-troyes"
  ],
- "daily_done": "2026-12-12",
+ "daily_done": "2026-12-13",
  "preview_done": "2026-12-11",
  "prematch_sent": [
   "BUNDES:2026-11-06:hamburg-mgladbach",
@@ -20,6 +20,7 @@
   "BUNDES:2026-11-28:mainz-union_berlin",
   "BUNDES:2026-11-28:paderborn-schalke",
   "BUNDES:2026-12-11:hamburg-schalke",
+  "BUNDES:2026-12-13:hoffenheim-bayern_munich",
   "EKSTRA:2026-11-06:wisla_krakow-cracovia",
   "EKSTRA:2026-11-07:gornik_z-wieczysta_krakow",
   "EKSTRA:2026-11-21:cracovia-jagiellonia",
@@ -27,12 +28,14 @@
   "EKSTRA:2026-11-28:widzew_lodz-zaglebie",
   "EKSTRA:2026-11-29:jagiellonia-radomiak",
   "EKSTRA:2026-12-11:legia-pogon_szczecin",
+  "EKSTRA:2026-12-13:katowice-wisla_krakow",
   "EPL:2026-11-07:nottm_forest-man_city",
   "EPL:2026-11-22:liverpool-man_united",
   "EPL:2026-12-05:aston_villa-crystal_palace",
   "EPL:2026-12-05:bournemouth-hull",
   "EPL:2026-12-05:leeds-ipswich",
   "EPL:2026-12-05:man_united-coventry",
+  "EPL:2026-12-13:coventry-aston_villa",
   "LALIGA:2026-11-07:osasuna-ath_bilbao",
   "LALIGA:2026-11-08:celta-levante",
   "LALIGA:2026-11-08:villarreal-getafe",
@@ -43,6 +46,7 @@
   "LIGUE1:2026-11-22:lorient-rennes",
   "LIGUE1:2026-11-29:lyon-monaco",
   "LIGUE1:2026-12-11:auxerre-toulouse",
+  "LIGUE1:2026-12-13:rennes-monaco",
   "SERIEA:2026-11-06:venezia-udinese",
   "SERIEA:2026-11-07:parma-bologna",
   "SERIEA:2026-11-08:napoli-lazio",
@@ -51,6 +55,7 @@
   "SERIEA:2026-11-28:frosinone-parma",
   "SERIEA:2026-11-29:udinese-fiorentina",
   "SERIEA:2026-12-11:udinese-frosinone",
+  "SERIEA:2026-12-13:parma-fiorentina",
   "UCL:2026-11-24:fk_bod_glimt-lask_linz",
   "UCL:2026-11-24:galatasaray-aston_villa"
  ]
