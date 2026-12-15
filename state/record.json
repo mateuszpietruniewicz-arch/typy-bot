@@ -27568,7 +27568,10 @@
     "O2.5": 0.5778,
     "U2.5": 0.4222
    },
-   "result": null
+   "result": [
+    1,
+    2
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-11:hamburg-schalke",
@@ -27617,7 +27620,10 @@
     "O2.5": 0.5232,
     "U2.5": 0.4768
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-11:udinese-frosinone",
@@ -27744,7 +27750,10 @@
     "O2.5": 0.6602,
     "U2.5": 0.3398
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-12:cagliari-venezia",
@@ -28027,7 +28036,10 @@
     "O2.5": 0.5962,
     "U2.5": 0.4038
    },
-   "result": null
+   "result": [
+    1,
+    3
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-12:lecce-sassuolo",
@@ -28154,7 +28166,10 @@
     "O2.5": 0.5472,
     "U2.5": 0.4528
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-12:como-bologna",
@@ -28333,7 +28348,10 @@
     "O2.5": 0.568,
     "U2.5": 0.432
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-13:lazio-roma",
@@ -28408,7 +28426,10 @@
     "O2.5": 0.5859,
     "U2.5": 0.4141
    },
-   "result": null
+   "result": [
+    1,
+    4
+   ]
   },
   {
    "match_id": "EPL:2026-12-13:sunderland-nottm_forest",
@@ -28691,7 +28712,10 @@
     "O2.5": 0.6078,
     "U2.5": 0.3922
    },
-   "result": null
+   "result": [
+    5,
+    3
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-13:parma-fiorentina",
