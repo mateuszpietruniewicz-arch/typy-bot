@@ -1,10 +1,404 @@
 {
- "singles": [],
+ "singles": [
+  {
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "value": false,
+   "legs": [
+    {
+     "match_id": "EKSTRA:2026-12-16:jagiellonia-pogon_szczecin",
+     "league": "EKSTRA",
+     "home": "Jagiellonia",
+     "away": "Pogon Szczecin",
+     "kickoff": "2026-12-16T19:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4937,
+     "odds": 1.84,
+     "fair": 2.03,
+     "min_sts": 2.3,
+     "edge": -0.0918
+    }
+   ],
+   "p": 0.4937,
+   "odds": 1.84,
+   "payout": 16.19,
+   "stake": 10,
+   "ev": -2.01,
+   "ev_pct": -0.2006,
+   "one_in": 2.0
+  }
+ ],
  "combos": [],
  "long": [],
- "long_skipped": {},
- "matches": [],
- "generated": "2026-12-15T16:51:35.538306+00:00",
+ "long_skipped": {
+  "D3": "tylko 1 meczów z prawdziwymi kursami (potrzeba co najmniej 15)"
+ },
+ "matches": [
+  {
+   "id": "EKSTRA:2026-12-16:jagiellonia-pogon_szczecin",
+   "league": "EKSTRA",
+   "league_name": "Ekstraklasa",
+   "flag": "🇵🇱",
+   "kickoff": "2026-12-16T19:00:00+00:00",
+   "time_unknown": false,
+   "home": "Jagiellonia",
+   "away": "Pogon Szczecin",
+   "lambdas": [
+    1.591,
+    1.232
+   ],
+   "lambdas_raw": [
+    1.591,
+    1.232
+   ],
+   "lineup": null,
+   "why": [],
+   "probs": {
+    "1": 0.4466,
+    "X": 0.2682,
+    "2": 0.2852,
+    "1X": 0.7148,
+    "X2": 0.5534,
+    "12": 0.7318,
+    "O0.5": 0.93,
+    "U0.5": 0.07,
+    "O1.5": 0.7834,
+    "U1.5": 0.2166,
+    "O2.5": 0.536,
+    "U2.5": 0.464,
+    "O3.5": 0.3132,
+    "U3.5": 0.6868,
+    "O4.5": 0.1559,
+    "U4.5": 0.8441,
+    "BTTS": 0.5746,
+    "BTTS_NO": 0.4254
+   },
+   "top_scores": [
+    [
+     0.127,
+     "1:1"
+    ],
+    [
+     0.093,
+     "2:1"
+    ],
+    [
+     0.084,
+     "1:0"
+    ],
+    [
+     0.075,
+     "2:0"
+    ],
+    [
+     0.072,
+     "1:2"
+    ]
+   ],
+   "market_probs": {
+    "1": 0.4989,
+    "X": 0.2508,
+    "2": 0.2502,
+    "1X": 0.7498,
+    "X2": 0.5011,
+    "12": 0.7492,
+    "O2.5": 0.5583,
+    "U2.5": 0.4417
+   },
+   "odds_h": 1.8964999999999996,
+   "odds_d": 3.5715000000000003,
+   "odds_a": 3.5795000000000003,
+   "odds_o25": 1.6766666666666667,
+   "odds_u25": 2.0641666666666665,
+   "max_h": 1.99,
+   "max_d": 3.8,
+   "max_a": 4.2,
+   "pin_h": 1.94,
+   "pin_d": 3.76,
+   "pin_a": 3.9,
+   "n_books": 20,
+   "absences": {
+    "home": [],
+    "away": []
+   },
+   "news": {
+    "home": [
+     {
+      "title": "Terry Yegbe odejdzie z Lecha Poznań? Chce go wielokrotny mistrz kraju",
+      "link": "https://weszlo.com/lech-kupil-go-za-trzy-miliony-euro-moze-odejsc-juz-po-jednej-rundzie",
+      "summary": "  Czy po zaledwie kilku miesiącach zakończy się przygoda Terry&#8217;ego Yegbe w Poznaniu? Ghańczyk póki co ewidentnie nie stał się takim obrońcą, jakiego się spodziewano przy Bułgarskiej, sprowadzając go za trzy miliony euro z Francji. Według doniesień zagranicznych mediów zainteresowany jest nim wielokrotny mistrz kraju, który niedawno mierzył się z Jagiellonią w europejskich pucharach.   \n Terr",
+      "published": "2026-12-16T16:25:40+00:00",
+      "source": "weszlo.com",
+      "injury": false
+     }
+    ],
+    "away": []
+   },
+   "rest": {
+    "home": 3,
+    "away": 5
+   },
+   "source": "Dixon-Coles (gole)",
+   "unknown": [],
+   "market_margin": 0.0867,
+   "options": [
+    {
+     "key": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4937,
+     "p_model": 0.4466,
+     "p_market": 0.4989,
+     "odds_market": 1.9,
+     "odds_estimated": false,
+     "odds_sts_est": 1.84,
+     "fair": 2.03,
+     "min_sts": 2.3,
+     "edge": -0.0918,
+     "ev_after_tax": -0.2008,
+     "disagreement": -0.0523,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X",
+     "label": "X (remis)",
+     "p": 0.2526,
+     "p_model": 0.2682,
+     "p_market": 0.2508,
+     "odds_market": 3.57,
+     "odds_estimated": false,
+     "odds_sts_est": 3.46,
+     "fair": 3.96,
+     "min_sts": 4.5,
+     "edge": -0.125,
+     "ev_after_tax": -0.23,
+     "disagreement": 0.0174,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "2",
+     "label": "2 (gość)",
+     "p": 0.2537,
+     "p_model": 0.2852,
+     "p_market": 0.2502,
+     "odds_market": 3.58,
+     "odds_estimated": false,
+     "odds_sts_est": 3.47,
+     "fair": 3.94,
+     "min_sts": 4.48,
+     "edge": -0.119,
+     "ev_after_tax": -0.2247,
+     "disagreement": 0.035,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.7463,
+     "p_model": 0.7148,
+     "p_market": 0.7498,
+     "odds_market": 1.27,
+     "odds_estimated": true,
+     "odds_sts_est": 1.23,
+     "fair": 1.34,
+     "min_sts": 1.52,
+     "edge": -0.0805,
+     "ev_after_tax": -0.1908,
+     "disagreement": -0.035,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.5063,
+     "p_model": 0.5534,
+     "p_market": 0.5011,
+     "odds_market": 1.9,
+     "odds_estimated": true,
+     "odds_sts_est": 1.84,
+     "fair": 1.98,
+     "min_sts": 2.24,
+     "edge": -0.0665,
+     "ev_after_tax": -0.1786,
+     "disagreement": 0.0523,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "12",
+     "label": "12",
+     "p": 0.7474,
+     "p_model": 0.7318,
+     "p_market": 0.7492,
+     "odds_market": 1.27,
+     "odds_estimated": true,
+     "odds_sts_est": 1.23,
+     "fair": 1.34,
+     "min_sts": 1.52,
+     "edge": -0.0783,
+     "ev_after_tax": -0.1889,
+     "disagreement": -0.0174,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "O1.5",
+     "label": "Powyżej 1.5 gola",
+     "p": 0.7834,
+     "p_model": 0.7834,
+     "p_market": null,
+     "odds_market": 1.19,
+     "odds_estimated": true,
+     "odds_sts_est": 1.16,
+     "fair": 1.28,
+     "min_sts": 1.45,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U1.5",
+     "label": "Poniżej 1.5 gola",
+     "p": 0.2166,
+     "p_model": 0.2166,
+     "p_market": null,
+     "odds_market": 4.31,
+     "odds_estimated": true,
+     "odds_sts_est": 4.19,
+     "fair": 4.62,
+     "min_sts": 5.25,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O2.5",
+     "label": "Powyżej 2.5 gola",
+     "p": 0.5561,
+     "p_model": 0.536,
+     "p_market": 0.5583,
+     "odds_market": 1.68,
+     "odds_estimated": false,
+     "odds_sts_est": 1.63,
+     "fair": 1.8,
+     "min_sts": 2.04,
+     "edge": -0.0956,
+     "ev_after_tax": -0.2041,
+     "disagreement": -0.0223,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U2.5",
+     "label": "Poniżej 2.5 gola",
+     "p": 0.4439,
+     "p_model": 0.464,
+     "p_market": 0.4417,
+     "odds_market": 2.06,
+     "odds_estimated": false,
+     "odds_sts_est": 2.0,
+     "fair": 2.25,
+     "min_sts": 2.56,
+     "edge": -0.1112,
+     "ev_after_tax": -0.2179,
+     "disagreement": 0.0223,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O3.5",
+     "label": "Powyżej 3.5 gola",
+     "p": 0.3132,
+     "p_model": 0.3132,
+     "p_market": null,
+     "odds_market": 2.98,
+     "odds_estimated": true,
+     "odds_sts_est": 2.89,
+     "fair": 3.19,
+     "min_sts": 3.63,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U3.5",
+     "label": "Poniżej 3.5 gola",
+     "p": 0.6868,
+     "p_model": 0.6868,
+     "p_market": null,
+     "odds_market": 1.36,
+     "odds_estimated": true,
+     "odds_sts_est": 1.32,
+     "fair": 1.46,
+     "min_sts": 1.65,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS",
+     "label": "Obie strzelą: TAK",
+     "p": 0.5746,
+     "p_model": 0.5746,
+     "p_market": null,
+     "odds_market": 1.64,
+     "odds_estimated": true,
+     "odds_sts_est": 1.59,
+     "fair": 1.74,
+     "min_sts": 1.98,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS_NO",
+     "label": "Obie strzelą: NIE",
+     "p": 0.4254,
+     "p_model": 0.4254,
+     "p_market": null,
+     "odds_market": 2.22,
+     "odds_estimated": true,
+     "odds_sts_est": 2.15,
+     "fair": 2.35,
+     "min_sts": 2.67,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    }
+   ]
+  }
+ ],
+ "generated": "2026-12-16T18:43:56.038515+00:00",
  "models": {
   "EPL": {
    "n": 910,
@@ -518,7 +912,7 @@
   }
  },
  "bridge_k": 0.0,
- "day": "2026-12-15",
+ "day": "2026-12-16",
  "kind": "daily",
- "message": "🎯 <b>Typy · wt 15.12</b>\nMecze w analizie: 0\nBrak meczów w tym okresie."
+ "message": "🎯 <b>Typy · śr 16.12</b>\nMecze w analizie: 1\n\n<b>SINGLE</b> (graj tylko, gdy kurs STS ≥ „opłaca się od”)\n<code>S1</code> śr 20:00 🇵🇱 Jagiellonia – Pogon Szczecin: <b>1 (gospodarz)</b> (49%, ~1.84)\n     przewaga -9.2% · fair 2.03 · opłaca się od <b>2.3</b>\n<i>Dziś brak wyraźnej przewagi – to typy najbliżej wartości. Graj tylko, gdy STS da „opłaca się od”.</i>\n<code>D3</code> szalona: dziś nie ma – tylko 1 meczów z prawdziwymi kursami (potrzeba co najmniej 15).\n\nZapisz zagrany: /zagrane ID stawka kurs\n📊 <a href=\"https://mateuszpietruniewicz-arch.github.io/typy-bot/\">Pełna analiza meczów</a>"
 }

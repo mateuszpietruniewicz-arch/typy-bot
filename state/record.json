@@ -20412,6 +20412,32 @@
    "stake": 2.0,
    "status": "lost",
    "settled_at": "2026-12-14T05:29:51.925192+00:00"
+  },
+  {
+   "uid": "2026-12-16:S1",
+   "day": "2026-12-16",
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "EKSTRA:2026-12-16:jagiellonia-pogon_szczecin",
+     "league": "EKSTRA",
+     "home": "Jagiellonia",
+     "away": "Pogon Szczecin",
+     "kickoff": "2026-12-16T19:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4937,
+     "odds": 1.84,
+     "fair": 2.03,
+     "min_sts": 2.3,
+     "edge": -0.0918
+    }
+   ],
+   "odds": 1.84,
+   "p": 0.4937,
+   "stake": 10,
+   "status": "pending"
   }
  ],
  "predictions": [
@@ -28898,6 +28924,29 @@
     5,
     0
    ]
+  },
+  {
+   "match_id": "EKSTRA:2026-12-16:jagiellonia-pogon_szczecin",
+   "league": "EKSTRA",
+   "home": "Jagiellonia",
+   "away": "Pogon Szczecin",
+   "kickoff": "2026-12-16T19:00:00+00:00",
+   "p1": 0.4466,
+   "px": 0.2682,
+   "p2": 0.2852,
+   "po25": 0.536,
+   "pbtts": 0.5746,
+   "market": {
+    "1": 0.4989,
+    "X": 0.2508,
+    "2": 0.2502,
+    "1X": 0.7498,
+    "X2": 0.5011,
+    "12": 0.7492,
+    "O2.5": 0.5583,
+    "U2.5": 0.4417
+   },
+   "result": null
   }
  ]
 }
