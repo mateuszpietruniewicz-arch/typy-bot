@@ -20544,13 +20544,16 @@
      "odds": 1.75,
      "fair": 1.84,
      "min_sts": 2.09,
-     "edge": -0.0465
+     "edge": -0.0465,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 1.75,
    "p": 0.5449,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362586+00:00"
   },
   {
    "uid": "2026-12-17:WK1",
@@ -20628,7 +20631,9 @@
      "odds": 1.75,
      "fair": 1.84,
      "min_sts": 2.09,
-     "edge": -0.0465
+     "edge": -0.0465,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-12-20:vallecano-malaga",
@@ -20648,7 +20653,8 @@
    "odds": 3.48,
    "p": 0.251715094668,
    "stake": 5,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362607+00:00"
   },
   {
    "uid": "2026-12-17:WD1",
@@ -20728,7 +20734,9 @@
      "odds": 1.34,
      "fair": 1.41,
      "min_sts": 1.61,
-     "edge": -0.0537
+     "edge": -0.0537,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-20:arsenal-man_united",
@@ -20756,7 +20764,9 @@
      "odds": 1.41,
      "fair": 1.5,
      "min_sts": 1.7,
-     "edge": -0.0592
+     "edge": -0.0592,
+     "result": "4:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-19:sevilla-santander",
@@ -20770,7 +20780,9 @@
      "odds": 1.46,
      "fair": 1.56,
      "min_sts": 1.78,
-     "edge": -0.0663
+     "edge": -0.0663,
+     "result": "4:0",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-20:la_coruna-real_madrid",
@@ -20798,7 +20810,9 @@
      "odds": 1.19,
      "fair": 1.3,
      "min_sts": 1.48,
-     "edge": -0.0856
+     "edge": -0.0856,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-19:osasuna-villarreal",
@@ -20826,13 +20840,16 @@
      "odds": 1.21,
      "fair": 1.3,
      "min_sts": 1.47,
-     "edge": -0.0688
+     "edge": -0.0688,
+     "result": "1:1",
+     "won": true
     }
    ],
    "odds": 26.41,
    "p": 0.018145902582598662,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362616+00:00"
   },
   {
    "uid": "2026-12-17:WD2",
@@ -21461,13 +21478,16 @@
      "odds": 1.69,
      "fair": 1.78,
      "min_sts": 2.02,
-     "edge": -0.0472
+     "edge": -0.0472,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 1.69,
    "p": 0.5627,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362620+00:00"
   },
   {
    "uid": "2026-12-18:WK1",
@@ -21545,7 +21565,9 @@
      "odds": 1.69,
      "fair": 1.78,
      "min_sts": 2.02,
-     "edge": -0.0472
+     "edge": -0.0472,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "SERIEA:2026-12-18:lecce-inter",
@@ -21567,7 +21589,8 @@
    "odds": 2.7,
    "p": 0.32347126862799996,
    "stake": 5,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362626+00:00"
   },
   {
    "uid": "2026-12-18:WD1",
@@ -21647,7 +21670,9 @@
      "odds": 1.34,
      "fair": 1.42,
      "min_sts": 1.61,
-     "edge": -0.0533
+     "edge": -0.0533,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-20:arsenal-man_united",
@@ -21675,7 +21700,9 @@
      "odds": 1.41,
      "fair": 1.5,
      "min_sts": 1.7,
-     "edge": -0.059
+     "edge": -0.059,
+     "result": "4:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-19:sevilla-santander",
@@ -21689,7 +21716,9 @@
      "odds": 1.48,
      "fair": 1.59,
      "min_sts": 1.8,
-     "edge": -0.0659
+     "edge": -0.0659,
+     "result": "4:0",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-20:la_coruna-real_madrid",
@@ -21717,7 +21746,9 @@
      "odds": 1.2,
      "fair": 1.31,
      "min_sts": 1.49,
-     "edge": -0.085
+     "edge": -0.085,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-20:genoa-udinese",
@@ -21751,7 +21782,8 @@
    "odds": 28.76,
    "p": 0.016739888971582042,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362631+00:00"
   },
   {
    "uid": "2026-12-18:WD2",
@@ -21799,7 +21831,9 @@
      "odds": 1.87,
      "fair": 2.0,
      "min_sts": 2.27,
-     "edge": -0.0616
+     "edge": -0.0616,
+     "result": "1:4",
+     "won": false
     },
     {
      "match_id": "SERIEA:2026-12-19:roma-juventus",
@@ -21827,7 +21861,9 @@
      "odds": 1.93,
      "fair": 2.07,
      "min_sts": 2.36,
-     "edge": -0.0693
+     "edge": -0.0693,
+     "result": "2:2",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-20:sunderland-crystal_palace",
@@ -21875,7 +21911,8 @@
    "odds": 260.13,
    "p": 0.002232550345891359,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362635+00:00"
   },
   {
    "uid": "2026-12-18:WD3",
@@ -22220,13 +22257,16 @@
      "odds": 1.63,
      "fair": 1.72,
      "min_sts": 1.95,
-     "edge": -0.0483
+     "edge": -0.0483,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 1.63,
    "p": 0.5826,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362639+00:00"
   },
   {
    "uid": "2026-12-19:S3",
@@ -22326,7 +22366,9 @@
      "odds": 1.63,
      "fair": 1.72,
      "min_sts": 1.95,
-     "edge": -0.0483
+     "edge": -0.0483,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-19:bournemouth-coventry",
@@ -22340,13 +22382,16 @@
      "odds": 1.36,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0507
+     "edge": -0.0507,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 2.44,
    "p": 0.353495952384,
    "stake": 5,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362644+00:00"
   },
   {
    "uid": "2026-12-19:D1",
@@ -22366,7 +22411,9 @@
      "odds": 1.36,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0507
+     "edge": -0.0507,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-19:leverkusen-ein_frankfurt",
@@ -22380,7 +22427,9 @@
      "odds": 1.37,
      "fair": 1.45,
      "min_sts": 1.65,
-     "edge": -0.0599
+     "edge": -0.0599,
+     "result": "4:1",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-19:augsburg-paderborn",
@@ -22394,7 +22443,9 @@
      "odds": 1.47,
      "fair": 1.6,
      "min_sts": 1.81,
-     "edge": -0.0801
+     "edge": -0.0801,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-19:liverpool-tottenham",
@@ -22436,7 +22487,9 @@
      "odds": 1.18,
      "fair": 1.27,
      "min_sts": 1.45,
-     "edge": -0.072
+     "edge": -0.072,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-12-19:osasuna-villarreal",
@@ -22478,7 +22531,9 @@
      "odds": 1.33,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0741
+     "edge": -0.0741,
+     "result": "2:2",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-19:valencia-espanol",
@@ -22492,7 +22547,9 @@
      "odds": 1.27,
      "fair": 1.38,
      "min_sts": 1.57,
-     "edge": -0.0769
+     "edge": -0.0769,
+     "result": "0:2",
+     "won": false
     },
     {
      "match_id": "SERIEA:2026-12-19:sassuolo-parma",
@@ -22506,7 +22563,9 @@
      "odds": 1.23,
      "fair": 1.34,
      "min_sts": 1.52,
-     "edge": -0.0772
+     "edge": -0.0772,
+     "result": "4:1",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-19:leeds-fulham",
@@ -22520,13 +22579,16 @@
      "odds": 1.27,
      "fair": 1.38,
      "min_sts": 1.57,
-     "edge": -0.0801
+     "edge": -0.0801,
+     "result": "3:0",
+     "won": true
     }
    ],
    "odds": 24.87,
    "p": 0.016435071968865227,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362650+00:00"
   },
   {
    "uid": "2026-12-19:D2",
@@ -22588,7 +22650,9 @@
      "odds": 2.59,
      "fair": 2.68,
      "min_sts": 3.04,
-     "edge": -0.0329
+     "edge": -0.0329,
+     "result": "3:2",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-19:mainz-koln",
@@ -22602,7 +22666,9 @@
      "odds": 2.07,
      "fair": 2.21,
      "min_sts": 2.52,
-     "edge": -0.0648
+     "edge": -0.0648,
+     "result": "2:2",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-19:leeds-fulham",
@@ -22616,7 +22682,9 @@
      "odds": 1.8,
      "fair": 1.94,
      "min_sts": 2.2,
-     "edge": -0.0704
+     "edge": -0.0704,
+     "result": "3:0",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-19:valencia-espanol",
@@ -22630,7 +22698,9 @@
      "odds": 2.12,
      "fair": 2.28,
      "min_sts": 2.59,
-     "edge": -0.0705
+     "edge": -0.0705,
+     "result": "0:2",
+     "won": false
     },
     {
      "match_id": "SERIEA:2026-12-19:milan-como",
@@ -22650,7 +22720,8 @@
    "odds": 394.02,
    "p": 0.0015471076862087945,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362654+00:00"
   },
   {
    "uid": "2026-12-19:D3",
@@ -22670,7 +22741,9 @@
      "odds": 1.01,
      "fair": 1.09,
      "min_sts": 1.24,
-     "edge": -0.076
+     "edge": -0.076,
+     "result": "4:0",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-19:sassuolo-parma",
@@ -22684,7 +22757,9 @@
      "odds": 1.7,
      "fair": 1.84,
      "min_sts": 2.1,
-     "edge": -0.0771
+     "edge": -0.0771,
+     "result": "4:1",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-19:elversberg-hamburg",
@@ -22698,7 +22773,9 @@
      "odds": 1.63,
      "fair": 1.72,
      "min_sts": 1.95,
-     "edge": -0.0483
+     "edge": -0.0483,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-19:leverkusen-ein_frankfurt",
@@ -22712,7 +22789,9 @@
      "odds": 1.37,
      "fair": 1.45,
      "min_sts": 1.65,
-     "edge": -0.0599
+     "edge": -0.0599,
+     "result": "4:1",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-19:mainz-koln",
@@ -22726,7 +22805,9 @@
      "odds": 2.07,
      "fair": 2.21,
      "min_sts": 2.52,
-     "edge": -0.0648
+     "edge": -0.0648,
+     "result": "2:2",
+     "won": false
     },
     {
      "match_id": "BUNDES:2026-12-19:augsburg-paderborn",
@@ -22740,7 +22821,9 @@
      "odds": 1.47,
      "fair": 1.6,
      "min_sts": 1.81,
-     "edge": -0.0801
+     "edge": -0.0801,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-19:bournemouth-coventry",
@@ -22754,7 +22837,9 @@
      "odds": 1.36,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0507
+     "edge": -0.0507,
+     "result": "1:1",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-19:leeds-fulham",
@@ -22768,7 +22853,9 @@
      "odds": 1.8,
      "fair": 1.94,
      "min_sts": 2.2,
-     "edge": -0.0704
+     "edge": -0.0704,
+     "result": "3:0",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-19:man_city-hull",
@@ -22782,7 +22869,9 @@
      "odds": 1.17,
      "fair": 1.27,
      "min_sts": 1.45,
-     "edge": -0.084
+     "edge": -0.084,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-19:valencia-espanol",
@@ -22796,7 +22885,9 @@
      "odds": 2.12,
      "fair": 2.28,
      "min_sts": 2.59,
-     "edge": -0.0705
+     "edge": -0.0705,
+     "result": "0:2",
+     "won": false
     },
     {
      "match_id": "SERIEA:2026-12-19:milan-como",
@@ -22886,7 +22977,8 @@
    "odds": 5207.93,
    "p": 6.73325233105792e-05,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-19T18:12:22.362661+00:00"
   }
  ],
  "predictions": [
@@ -31525,7 +31617,10 @@
     "O2.5": 0.5991,
     "U2.5": 0.4009
    },
-   "result": null
+   "result": [
+    1,
+    4
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-19:sevilla-santander",
@@ -31548,7 +31643,10 @@
     "O2.5": 0.67,
     "U2.5": 0.33
    },
-   "result": null
+   "result": [
+    4,
+    0
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-19:sassuolo-parma",
@@ -31571,7 +31669,10 @@
     "O2.5": 0.5265,
     "U2.5": 0.4735
    },
-   "result": null
+   "result": [
+    4,
+    1
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-19:elversberg-hamburg",
@@ -31594,7 +31695,10 @@
     "O2.5": 0.6381,
     "U2.5": 0.3619
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-19:leverkusen-ein_frankfurt",
@@ -31617,7 +31721,10 @@
     "O2.5": 0.7917,
     "U2.5": 0.2083
    },
-   "result": null
+   "result": [
+    4,
+    1
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-19:mainz-koln",
@@ -31640,7 +31747,10 @@
     "O2.5": 0.6228,
     "U2.5": 0.3772
    },
-   "result": null
+   "result": [
+    2,
+    2
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-19:augsburg-paderborn",
@@ -31663,7 +31773,10 @@
     "O2.5": 0.7119,
     "U2.5": 0.2881
    },
-   "result": null
+   "result": [
+    3,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-19:leeds-fulham",
@@ -31686,7 +31799,10 @@
     "O2.5": 0.4783,
     "U2.5": 0.5217
    },
-   "result": null
+   "result": [
+    3,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-12-19:man_city-hull",
@@ -31709,7 +31825,10 @@
     "O2.5": 0.6989,
     "U2.5": 0.3011
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-19:bournemouth-coventry",
@@ -31732,7 +31851,10 @@
     "O2.5": 0.6269,
     "U2.5": 0.3731
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-19:valencia-espanol",
@@ -31755,7 +31877,10 @@
     "O2.5": 0.4525,
     "U2.5": 0.5475
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-19:milan-como",
