@@ -20518,13 +20518,16 @@
      "odds": 1.08,
      "fair": 1.13,
      "min_sts": 1.28,
-     "edge": -0.0435
+     "edge": -0.0435,
+     "result": "3:0",
+     "won": true
     }
    ],
    "odds": 1.08,
    "p": 0.885,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-19T23:57:49.694388+00:00"
   },
   {
    "uid": "2026-12-17:WS3",
@@ -20589,13 +20592,16 @@
      "odds": 1.08,
      "fair": 1.13,
      "min_sts": 1.28,
-     "edge": -0.0435
+     "edge": -0.0435,
+     "result": "3:0",
+     "won": true
     }
    ],
    "odds": 1.4,
    "p": 0.657378,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-19T23:57:49.694411+00:00"
   },
   {
    "uid": "2026-12-17:WK2",
@@ -21452,13 +21458,16 @@
      "odds": 1.08,
      "fair": 1.13,
      "min_sts": 1.28,
-     "edge": -0.0431
+     "edge": -0.0431,
+     "result": "3:0",
+     "won": true
     }
    ],
    "odds": 1.08,
    "p": 0.8846,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-19T23:57:49.694417+00:00"
   },
   {
    "uid": "2026-12-18:WS3",
@@ -21523,13 +21532,16 @@
      "odds": 1.08,
      "fair": 1.13,
      "min_sts": 1.28,
-     "edge": -0.0431
+     "edge": -0.0431,
+     "result": "3:0",
+     "won": true
     }
    ],
    "odds": 1.39,
    "p": 0.66247694,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-19T23:57:49.694422+00:00"
   },
   {
    "uid": "2026-12-18:WK2",
@@ -22231,13 +22243,16 @@
      "odds": 1.1,
      "fair": 1.15,
      "min_sts": 1.31,
-     "edge": -0.0411
+     "edge": -0.0411,
+     "result": "3:0",
+     "won": true
     }
    ],
    "odds": 1.1,
    "p": 0.8704,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-19T23:57:49.694426+00:00"
   },
   {
    "uid": "2026-12-19:S2",
@@ -22315,7 +22330,9 @@
      "odds": 1.1,
      "fair": 1.15,
      "min_sts": 1.31,
-     "edge": -0.0411
+     "edge": -0.0411,
+     "result": "3:0",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-19:liverpool-tottenham",
@@ -22337,7 +22354,8 @@
    "odds": 2.02,
    "p": 0.44938752,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-19T23:57:49.694431+00:00"
   },
   {
    "uid": "2026-12-19:K2",
@@ -32012,7 +32030,10 @@
     "O2.5": 0.5623,
     "U2.5": 0.4377
    },
-   "result": null
+   "result": [
+    0,
+    3
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-19:barcelona-sociedad",
@@ -32035,7 +32056,10 @@
     "O2.5": 0.8729,
     "U2.5": 0.1271
    },
-   "result": null
+   "result": [
+    3,
+    0
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-20:fiorentina-bologna",
