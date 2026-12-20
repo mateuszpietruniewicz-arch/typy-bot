@@ -23050,13 +23050,16 @@
      "odds": 1.25,
      "fair": 1.32,
      "min_sts": 1.5,
-     "edge": -0.0493
+     "edge": -0.0493,
+     "result": "4:0",
+     "won": true
     }
    ],
    "odds": 1.25,
    "p": 0.7581,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-20T19:38:24.321600+00:00"
   },
   {
    "uid": "2026-12-20:S3",
@@ -23105,7 +23108,9 @@
      "odds": 1.25,
      "fair": 1.32,
      "min_sts": 1.5,
-     "edge": -0.0493
+     "edge": -0.0493,
+     "result": "4:0",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-20:vallecano-malaga",
@@ -23127,7 +23132,8 @@
    "odds": 1.82,
    "p": 0.49443282,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-20T19:38:24.321624+00:00"
   },
   {
    "uid": "2026-12-20:K2",
@@ -23163,7 +23169,9 @@
      "odds": 1.33,
      "fair": 1.41,
      "min_sts": 1.6,
-     "edge": -0.0535
+     "edge": -0.0535,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-20:fiorentina-bologna",
@@ -23185,7 +23193,8 @@
    "odds": 3.24,
    "p": 0.2613029517,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-20T19:38:24.321632+00:00"
   },
   {
    "uid": "2026-12-20:D1",
@@ -23205,7 +23214,9 @@
      "odds": 1.25,
      "fair": 1.32,
      "min_sts": 1.5,
-     "edge": -0.0493
+     "edge": -0.0493,
+     "result": "4:0",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-20:vallecano-malaga",
@@ -23235,7 +23246,9 @@
      "odds": 1.33,
      "fair": 1.41,
      "min_sts": 1.6,
-     "edge": -0.0535
+     "edge": -0.0535,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-20:venezia-monza",
@@ -23249,7 +23262,9 @@
      "odds": 1.54,
      "fair": 1.65,
      "min_sts": 1.88,
-     "edge": -0.0659
+     "edge": -0.0659,
+     "result": "1:2",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-20:genoa-udinese",
@@ -23263,7 +23278,9 @@
      "odds": 1.32,
      "fair": 1.42,
      "min_sts": 1.62,
-     "edge": -0.0699
+     "edge": -0.0699,
+     "result": "0:2",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-20:getafe-levante",
@@ -23291,7 +23308,9 @@
      "odds": 1.31,
      "fair": 1.41,
      "min_sts": 1.6,
-     "edge": -0.0713
+     "edge": -0.0713,
+     "result": "1:0",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-20:fiorentina-bologna",
@@ -23321,7 +23340,9 @@
      "odds": 1.35,
      "fair": 1.45,
      "min_sts": 1.65,
-     "edge": -0.0725
+     "edge": -0.0725,
+     "result": "2:2",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-20:celta-ath_madrid",
@@ -23335,7 +23356,9 @@
      "odds": 1.29,
      "fair": 1.39,
      "min_sts": 1.58,
-     "edge": -0.0736
+     "edge": -0.0736,
+     "result": "0:2",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-20:freiburg-stuttgart",
@@ -23389,7 +23412,9 @@
      "odds": 2.35,
      "fair": 2.51,
      "min_sts": 2.85,
-     "edge": -0.0631
+     "edge": -0.0631,
+     "result": "2:2",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-20:nottm_forest-everton",
@@ -23403,7 +23428,9 @@
      "odds": 2.19,
      "fair": 2.34,
      "min_sts": 2.66,
-     "edge": -0.0666
+     "edge": -0.0666,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-20:celta-ath_madrid",
@@ -23417,7 +23444,9 @@
      "odds": 2.0,
      "fair": 2.14,
      "min_sts": 2.43,
-     "edge": -0.0682
+     "edge": -0.0682,
+     "result": "0:2",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-20:torino-cagliari",
@@ -23431,7 +23460,9 @@
      "odds": 2.0,
      "fair": 2.15,
      "min_sts": 2.45,
-     "edge": -0.0695
+     "edge": -0.0695,
+     "result": "1:0",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-20:genoa-udinese",
@@ -23445,7 +23476,9 @@
      "odds": 2.15,
      "fair": 2.31,
      "min_sts": 2.62,
-     "edge": -0.0698
+     "edge": -0.0698,
+     "result": "0:2",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-12-20:alaves-elche",
@@ -23493,7 +23526,8 @@
    "odds": 377.16,
    "p": 0.0014952608097378768,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-20T19:38:24.321653+00:00"
   },
   {
    "uid": "2026-12-20:D3",
@@ -23545,7 +23579,9 @@
      "odds": 1.25,
      "fair": 1.32,
      "min_sts": 1.5,
-     "edge": -0.0493
+     "edge": -0.0493,
+     "result": "4:0",
+     "won": true
     },
     {
      "match_id": "SERIEA:2026-12-20:venezia-monza",
@@ -23559,7 +23595,9 @@
      "odds": 2.89,
      "fair": 3.05,
      "min_sts": 3.47,
-     "edge": -0.0538
+     "edge": -0.0538,
+     "result": "1:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-20:sunderland-crystal_palace",
@@ -23573,7 +23611,9 @@
      "odds": 2.35,
      "fair": 2.51,
      "min_sts": 2.85,
-     "edge": -0.0631
+     "edge": -0.0631,
+     "result": "2:2",
+     "won": false
     },
     {
      "match_id": "SERIEA:2026-12-20:torino-cagliari",
@@ -23587,7 +23627,9 @@
      "odds": 2.0,
      "fair": 2.15,
      "min_sts": 2.45,
-     "edge": -0.0695
+     "edge": -0.0695,
+     "result": "1:0",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-20:nottm_forest-everton",
@@ -23601,7 +23643,9 @@
      "odds": 2.19,
      "fair": 2.34,
      "min_sts": 2.66,
-     "edge": -0.0666
+     "edge": -0.0666,
+     "result": "2:1",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-20:freiburg-stuttgart",
@@ -23629,7 +23673,9 @@
      "odds": 2.0,
      "fair": 2.14,
      "min_sts": 2.43,
-     "edge": -0.0682
+     "edge": -0.0682,
+     "result": "0:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-20:arsenal-man_united",
@@ -23643,7 +23689,9 @@
      "odds": 1.33,
      "fair": 1.41,
      "min_sts": 1.6,
-     "edge": -0.0535
+     "edge": -0.0535,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "BUNDES:2026-12-20:union_berlin-hoffenheim",
@@ -23671,7 +23719,9 @@
      "odds": 2.15,
      "fair": 2.31,
      "min_sts": 2.62,
-     "edge": -0.0698
+     "edge": -0.0698,
+     "result": "0:2",
+     "won": false
     },
     {
      "match_id": "LALIGA:2026-12-20:alaves-elche",
@@ -23747,7 +23797,8 @@
    "odds": 150742.36,
    "p": 2.1220432785885886e-06,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-20T19:38:24.321663+00:00"
   }
  ],
  "predictions": [
@@ -32880,7 +32931,10 @@
     "O2.5": 0.6309,
     "U2.5": 0.3691
    },
-   "result": null
+   "result": [
+    4,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-12-20:nottm_forest-everton",
@@ -32903,7 +32957,10 @@
     "O2.5": 0.4576,
     "U2.5": 0.5424
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   },
   {
    "match_id": "EPL:2026-12-20:sunderland-crystal_palace",
@@ -32926,7 +32983,10 @@
     "O2.5": 0.4787,
     "U2.5": 0.5213
    },
-   "result": null
+   "result": [
+    2,
+    2
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-20:torino-cagliari",
@@ -32949,7 +33009,10 @@
     "O2.5": 0.4521,
     "U2.5": 0.5479
    },
-   "result": null
+   "result": [
+    1,
+    0
+   ]
   },
   {
    "match_id": "SERIEA:2026-12-20:venezia-monza",
@@ -32972,7 +33035,10 @@
     "O2.5": 0.5254,
     "U2.5": 0.4746
    },
-   "result": null
+   "result": [
+    1,
+    2
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-20:freiburg-stuttgart",
@@ -33018,7 +33084,10 @@
     "O2.5": 0.4827,
     "U2.5": 0.5173
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-20:arsenal-man_united",
@@ -33041,7 +33110,10 @@
     "O2.5": 0.6711,
     "U2.5": 0.3289
    },
-   "result": null
+   "result": [
+    3,
+    2
+   ]
   },
   {
    "match_id": "BUNDES:2026-12-20:union_berlin-hoffenheim",
@@ -33087,7 +33159,10 @@
     "O2.5": 0.4042,
     "U2.5": 0.5958
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-20:getafe-levante",
