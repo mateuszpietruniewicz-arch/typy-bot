@@ -23021,13 +23021,16 @@
      "odds": 3.34,
      "fair": 3.5,
      "min_sts": 3.98,
-     "edge": -0.0475
+     "edge": -0.0475,
+     "result": "1:3",
+     "won": true
     }
    ],
    "odds": 3.34,
    "p": 0.2854,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-20T15:46:34.727768+00:00"
   },
   {
    "uid": "2026-12-20:S2",
@@ -23073,13 +23076,16 @@
      "odds": 1.46,
      "fair": 1.53,
      "min_sts": 1.74,
-     "edge": -0.0511
+     "edge": -0.0511,
+     "result": "3:2",
+     "won": true
     }
    ],
    "odds": 1.46,
    "p": 0.6522,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-20T15:46:34.727787+00:00"
   },
   {
    "uid": "2026-12-20:K1",
@@ -23113,7 +23119,9 @@
      "odds": 1.46,
      "fair": 1.53,
      "min_sts": 1.74,
-     "edge": -0.0511
+     "edge": -0.0511,
+     "result": "3:2",
+     "won": true
     }
    ],
    "odds": 1.82,
@@ -23139,7 +23147,9 @@
      "odds": 1.46,
      "fair": 1.53,
      "min_sts": 1.74,
-     "edge": -0.0511
+     "edge": -0.0511,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-20:arsenal-man_united",
@@ -23167,7 +23177,9 @@
      "odds": 1.67,
      "fair": 1.77,
      "min_sts": 2.02,
-     "edge": -0.0596
+     "edge": -0.0596,
+     "result": "1:3",
+     "won": true
     }
    ],
    "odds": 3.24,
@@ -23207,7 +23219,9 @@
      "odds": 1.46,
      "fair": 1.53,
      "min_sts": 1.74,
-     "edge": -0.0511
+     "edge": -0.0511,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-20:arsenal-man_united",
@@ -23291,7 +23305,9 @@
      "odds": 1.29,
      "fair": 1.39,
      "min_sts": 1.57,
-     "edge": -0.0719
+     "edge": -0.0719,
+     "result": "1:3",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-20:sunderland-crystal_palace",
@@ -23497,7 +23513,9 @@
      "odds": 3.34,
      "fair": 3.5,
      "min_sts": 3.98,
-     "edge": -0.0475
+     "edge": -0.0475,
+     "result": "1:3",
+     "won": true
     },
     {
      "match_id": "LALIGA:2026-12-20:vallecano-malaga",
@@ -23511,7 +23529,9 @@
      "odds": 1.46,
      "fair": 1.53,
      "min_sts": 1.74,
-     "edge": -0.0511
+     "edge": -0.0511,
+     "result": "3:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-20:brighton-ipswich",
@@ -32808,7 +32828,10 @@
     "O2.5": 0.4914,
     "U2.5": 0.5086
    },
-   "result": null
+   "result": [
+    1,
+    3
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-20:vallecano-malaga",
@@ -32831,7 +32854,10 @@
     "O2.5": 0.5708,
     "U2.5": 0.4292
    },
-   "result": null
+   "result": [
+    3,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-20:brighton-ipswich",
