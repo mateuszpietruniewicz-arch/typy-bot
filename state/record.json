@@ -23806,6 +23806,58 @@
    "stake": 2.0,
    "status": "lost",
    "settled_at": "2026-12-20T19:38:24.321663+00:00"
+  },
+  {
+   "uid": "2026-12-21:S1",
+   "day": "2026-12-21",
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "EPL:2026-12-21:chelsea-aston_villa",
+     "league": "EPL",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "kickoff": "2026-12-21T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.4872,
+     "odds": 1.91,
+     "fair": 2.05,
+     "min_sts": 2.33,
+     "edge": -0.0704
+    }
+   ],
+   "odds": 1.91,
+   "p": 0.4872,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-21:S2",
+   "day": "2026-12-21",
+   "id": "S2",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "LALIGA:2026-12-21:ath_bilbao-betis",
+     "league": "LALIGA",
+     "home": "Ath Bilbao",
+     "away": "Betis",
+     "kickoff": "2026-12-21T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.5006,
+     "odds": 1.84,
+     "fair": 2.0,
+     "min_sts": 2.27,
+     "edge": -0.0793
+    }
+   ],
+   "odds": 1.84,
+   "p": 0.5006,
+   "stake": 10,
+   "status": "pending"
   }
  ],
  "predictions": [
@@ -33306,6 +33358,52 @@
     0,
     3
    ]
+  },
+  {
+   "match_id": "EPL:2026-12-21:chelsea-aston_villa",
+   "league": "EPL",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "p1": 0.4455,
+   "px": 0.2409,
+   "p2": 0.3136,
+   "po25": 0.6691,
+   "pbtts": 0.6798,
+   "market": {
+    "1": 0.4918,
+    "X": 0.247,
+    "2": 0.2612,
+    "1X": 0.7388,
+    "X2": 0.5082,
+    "12": 0.753,
+    "O2.5": 0.6074,
+    "U2.5": 0.3926
+   },
+   "result": null
+  },
+  {
+   "match_id": "LALIGA:2026-12-21:ath_bilbao-betis",
+   "league": "LALIGA",
+   "home": "Ath Bilbao",
+   "away": "Betis",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "p1": 0.4211,
+   "px": 0.262,
+   "p2": 0.3169,
+   "po25": 0.5417,
+   "pbtts": 0.5798,
+   "market": {
+    "1": 0.5094,
+    "X": 0.2432,
+    "2": 0.2474,
+    "1X": 0.7526,
+    "X2": 0.4906,
+    "12": 0.7568,
+    "O2.5": 0.586,
+    "U2.5": 0.414
+   },
+   "result": null
   }
  ]
 }
