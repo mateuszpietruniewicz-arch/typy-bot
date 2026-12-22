@@ -23825,13 +23825,16 @@
      "odds": 1.91,
      "fair": 2.05,
      "min_sts": 2.33,
-     "edge": -0.0704
+     "edge": -0.0704,
+     "result": "0:2",
+     "won": false
     }
    ],
    "odds": 1.91,
    "p": 0.4872,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-22T00:44:20.569479+00:00"
   },
   {
    "uid": "2026-12-21:S2",
@@ -23851,13 +23854,16 @@
      "odds": 1.84,
      "fair": 2.0,
      "min_sts": 2.27,
-     "edge": -0.0793
+     "edge": -0.0793,
+     "result": "2:1",
+     "won": true
     }
    ],
    "odds": 1.84,
    "p": 0.5006,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-22T00:44:20.569504+00:00"
   }
  ],
  "predictions": [
@@ -33380,7 +33386,10 @@
     "O2.5": 0.6074,
     "U2.5": 0.3926
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "LALIGA:2026-12-21:ath_bilbao-betis",
@@ -33403,7 +33412,10 @@
     "O2.5": 0.586,
     "U2.5": 0.414
    },
-   "result": null
+   "result": [
+    2,
+    1
+   ]
   }
  ]
 }
