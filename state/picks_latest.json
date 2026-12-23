@@ -4,7 +4,7 @@
  "long": [],
  "long_skipped": {},
  "matches": [],
- "generated": "2026-12-22T15:00:43.445808+00:00",
+ "generated": "2026-12-23T14:43:06.304925+00:00",
  "models": {
   "EPL": {
    "n": 920,
@@ -518,7 +518,7 @@
   }
  },
  "bridge_k": 0.0,
- "day": "2026-12-22",
+ "day": "2026-12-23",
  "kind": "daily",
- "message": "🎯 <b>Typy · wt 22.12</b>\nMecze w analizie: 0\nBrak meczów w tym okresie."
+ "message": "🎯 <b>Typy · śr 23.12</b>\nMecze w analizie: 0\nBrak meczów w tym okresie."
 }
