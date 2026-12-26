@@ -24775,13 +24775,16 @@
      "odds": 1.93,
      "fair": 2.07,
      "min_sts": 2.36,
-     "edge": -0.0687
+     "edge": -0.0687,
+     "result": "1:2",
+     "won": true
     }
    ],
    "odds": 1.93,
    "p": 0.482,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-26T23:56:51.998392+00:00"
   },
   {
    "uid": "2026-12-26:K1",
@@ -34803,7 +34806,10 @@
     "O2.5": 0.6253,
     "U2.5": 0.3747
    },
-   "result": null
+   "result": [
+    1,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-27:coventry-chelsea",
