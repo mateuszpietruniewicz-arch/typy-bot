@@ -23912,13 +23912,16 @@
      "odds": 1.37,
      "fair": 1.46,
      "min_sts": 1.66,
-     "edge": -0.062
+     "edge": -0.062,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 1.37,
    "p": 0.6842,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-27T21:34:21.837158+00:00"
   },
   {
    "uid": "2026-12-24:WS3",
@@ -24354,13 +24357,16 @@
      "odds": 1.37,
      "fair": 1.46,
      "min_sts": 1.65,
-     "edge": -0.0615
+     "edge": -0.0615,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 1.37,
    "p": 0.687,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-27T21:34:21.837178+00:00"
   },
   {
    "uid": "2026-12-25:WK1",
@@ -25130,13 +25136,16 @@
      "odds": 1.35,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0594
+     "edge": -0.0594,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 1.35,
    "p": 0.6986,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-27T21:34:21.837183+00:00"
   },
   {
    "uid": "2026-12-27:S3",
@@ -25156,13 +25165,16 @@
      "odds": 3.31,
      "fair": 3.55,
      "min_sts": 4.04,
-     "edge": -0.0691
+     "edge": -0.0691,
+     "result": "2:0",
+     "won": false
     }
    ],
    "odds": 3.31,
    "p": 0.2813,
    "stake": 10,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-27T21:34:21.837187+00:00"
   },
   {
    "uid": "2026-12-27:K1",
@@ -25198,13 +25210,16 @@
      "odds": 1.35,
      "fair": 1.43,
      "min_sts": 1.63,
-     "edge": -0.0594
+     "edge": -0.0594,
+     "result": "1:1",
+     "won": false
     }
    ],
    "odds": 2.16,
    "p": 0.412174,
    "stake": 5,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-27T21:34:21.837192+00:00"
   }
  ],
  "predictions": [
@@ -34987,7 +35002,10 @@
     "O2.5": 0.5852,
     "U2.5": 0.4148
    },
-   "result": null
+   "result": [
+    2,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-12-27:crystal_palace-arsenal",
@@ -35010,7 +35028,10 @@
     "O2.5": 0.614,
     "U2.5": 0.386
    },
-   "result": null
+   "result": [
+    1,
+    1
+   ]
   }
  ]
 }
