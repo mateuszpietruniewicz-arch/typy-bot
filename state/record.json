@@ -25220,6 +25220,124 @@
    "stake": 5,
    "status": "lost",
    "settled_at": "2026-12-27T21:34:21.837192+00:00"
+  },
+  {
+   "uid": "2026-12-29:S1",
+   "day": "2026-12-29",
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "EPL:2026-12-29:tottenham-brighton",
+     "league": "EPL",
+     "home": "Tottenham",
+     "away": "Brighton",
+     "kickoff": "2026-12-29T19:30:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.4303,
+     "odds": 2.19,
+     "fair": 2.32,
+     "min_sts": 2.64,
+     "edge": -0.0573
+    }
+   ],
+   "odds": 2.19,
+   "p": 0.4303,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-29:S2",
+   "day": "2026-12-29",
+   "id": "S2",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "EPL:2026-12-29:everton-man_city",
+     "league": "EPL",
+     "home": "Everton",
+     "away": "Man City",
+     "kickoff": "2026-12-29T20:15:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6003,
+     "odds": 1.55,
+     "fair": 1.67,
+     "min_sts": 1.89,
+     "edge": -0.0674
+    }
+   ],
+   "odds": 1.55,
+   "p": 0.6003,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-29:S3",
+   "day": "2026-12-29",
+   "id": "S3",
+   "type": "single (bez przewagi)",
+   "legs": [
+    {
+     "match_id": "EPL:2026-12-29:hull-leeds",
+     "league": "EPL",
+     "home": "Hull",
+     "away": "Leeds",
+     "kickoff": "2026-12-29T19:30:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.5111,
+     "odds": 1.74,
+     "fair": 1.96,
+     "min_sts": 2.22,
+     "edge": -0.1082
+    }
+   ],
+   "odds": 1.74,
+   "p": 0.5111,
+   "stake": 10,
+   "status": "pending"
+  },
+  {
+   "uid": "2026-12-29:K1",
+   "day": "2026-12-29",
+   "id": "K1",
+   "type": "kupon 2",
+   "legs": [
+    {
+     "match_id": "EPL:2026-12-29:everton-man_city",
+     "league": "EPL",
+     "home": "Everton",
+     "away": "Man City",
+     "kickoff": "2026-12-29T20:15:00+00:00",
+     "market": "2",
+     "label": "2 (gość)",
+     "p": 0.6003,
+     "odds": 1.55,
+     "fair": 1.67,
+     "min_sts": 1.89,
+     "edge": -0.0674
+    },
+    {
+     "match_id": "EPL:2026-12-29:tottenham-brighton",
+     "league": "EPL",
+     "home": "Tottenham",
+     "away": "Brighton",
+     "kickoff": "2026-12-29T19:30:00+00:00",
+     "market": "X2",
+     "label": "X2",
+     "p": 0.7081,
+     "odds": 1.31,
+     "fair": 1.41,
+     "min_sts": 1.6,
+     "edge": -0.0703
+    }
+   ],
+   "odds": 2.03,
+   "p": 0.42507242999999995,
+   "stake": 5,
+   "status": "pending"
   }
  ],
  "predictions": [
@@ -35032,6 +35150,75 @@
     1,
     1
    ]
+  },
+  {
+   "match_id": "EPL:2026-12-29:hull-leeds",
+   "league": "EPL",
+   "home": "Hull",
+   "away": "Leeds",
+   "kickoff": "2026-12-29T19:30:00+00:00",
+   "p1": 0.4204,
+   "px": 0.324,
+   "p2": 0.2555,
+   "po25": 0.3503,
+   "pbtts": 0.4283,
+   "market": {
+    "1": 0.1983,
+    "X": 0.2622,
+    "2": 0.5395,
+    "1X": 0.4605,
+    "X2": 0.8017,
+    "12": 0.7378,
+    "O2.5": 0.4556,
+    "U2.5": 0.5444
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-29:tottenham-brighton",
+   "league": "EPL",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "kickoff": "2026-12-29T19:30:00+00:00",
+   "p1": 0.2517,
+   "px": 0.2854,
+   "p2": 0.4629,
+   "po25": 0.4733,
+   "pbtts": 0.5222,
+   "market": {
+    "1": 0.2963,
+    "X": 0.277,
+    "2": 0.4267,
+    "1X": 0.5733,
+    "X2": 0.7037,
+    "12": 0.723,
+    "O2.5": 0.5334,
+    "U2.5": 0.4666
+   },
+   "result": null
+  },
+  {
+   "match_id": "EPL:2026-12-29:everton-man_city",
+   "league": "EPL",
+   "home": "Everton",
+   "away": "Man City",
+   "kickoff": "2026-12-29T20:15:00+00:00",
+   "p1": 0.2161,
+   "px": 0.2659,
+   "p2": 0.518,
+   "po25": 0.5141,
+   "pbtts": 0.5387,
+   "market": {
+    "1": 0.1754,
+    "X": 0.2151,
+    "2": 0.6095,
+    "1X": 0.3905,
+    "X2": 0.8246,
+    "12": 0.7849,
+    "O2.5": 0.6093,
+    "U2.5": 0.3907
+   },
+   "result": null
   }
  ]
 }
