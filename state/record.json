@@ -25371,13 +25371,16 @@
      "odds": 1.68,
      "fair": 1.76,
      "min_sts": 2.01,
-     "edge": -0.0501
+     "edge": -0.0501,
+     "result": "1:3",
+     "won": true
     }
    ],
    "odds": 1.68,
    "p": 0.5667,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-30T23:21:55.320569+00:00"
   },
   {
    "uid": "2026-12-30:S2",
@@ -25397,13 +25400,16 @@
      "odds": 1.62,
      "fair": 1.71,
      "min_sts": 1.95,
-     "edge": -0.0545
+     "edge": -0.0545,
+     "result": "0:4",
+     "won": true
     }
    ],
    "odds": 1.62,
    "p": 0.5832,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-30T23:21:55.320585+00:00"
   },
   {
    "uid": "2026-12-30:S3",
@@ -25423,13 +25429,16 @@
      "odds": 1.48,
      "fair": 1.57,
      "min_sts": 1.79,
-     "edge": -0.0627
+     "edge": -0.0627,
+     "result": "1:2",
+     "won": true
     }
    ],
    "odds": 1.48,
    "p": 0.635,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-30T23:21:55.320591+00:00"
   },
   {
    "uid": "2026-12-30:K1",
@@ -25449,7 +25458,9 @@
      "odds": 1.68,
      "fair": 1.76,
      "min_sts": 2.01,
-     "edge": -0.0501
+     "edge": -0.0501,
+     "result": "1:3",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-30:ipswich-chelsea",
@@ -25463,13 +25474,16 @@
      "odds": 1.62,
      "fair": 1.71,
      "min_sts": 1.95,
-     "edge": -0.0545
+     "edge": -0.0545,
+     "result": "0:4",
+     "won": true
     }
    ],
    "odds": 2.72,
    "p": 0.33049944000000003,
    "stake": 5,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2026-12-30T23:21:55.320595+00:00"
   },
   {
    "uid": "2026-12-30:D1",
@@ -25489,7 +25503,9 @@
      "odds": 1.48,
      "fair": 1.57,
      "min_sts": 1.79,
-     "edge": -0.0627
+     "edge": -0.0627,
+     "result": "1:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-30:man_united-sunderland",
@@ -25503,7 +25519,9 @@
      "odds": 1.51,
      "fair": 1.64,
      "min_sts": 1.86,
-     "edge": -0.0767
+     "edge": -0.0767,
+     "result": "2:0",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-30:aston_villa-liverpool",
@@ -25517,7 +25535,9 @@
      "odds": 1.47,
      "fair": 1.58,
      "min_sts": 1.8,
-     "edge": -0.0726
+     "edge": -0.0726,
+     "result": "2:5",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-30:ipswich-chelsea",
@@ -25531,7 +25551,9 @@
      "odds": 1.2,
      "fair": 1.3,
      "min_sts": 1.48,
-     "edge": -0.0745
+     "edge": -0.0745,
+     "result": "0:4",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-30:coventry-brentford",
@@ -25545,7 +25567,9 @@
      "odds": 1.2,
      "fair": 1.29,
      "min_sts": 1.47,
-     "edge": -0.0752
+     "edge": -0.0752,
+     "result": "1:3",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-30:newcastle-nottm_forest",
@@ -25559,7 +25583,9 @@
      "odds": 1.24,
      "fair": 1.35,
      "min_sts": 1.53,
-     "edge": -0.0774
+     "edge": -0.0774,
+     "result": "2:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-30:crystal_palace-bournemouth",
@@ -25573,13 +25599,16 @@
      "odds": 1.25,
      "fair": 1.35,
      "min_sts": 1.54,
-     "edge": -0.0777
+     "edge": -0.0777,
+     "result": "0:2",
+     "won": true
     }
    ],
    "odds": 7.33,
    "p": 0.07997286698500339,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-30T23:21:55.320605+00:00"
   },
   {
    "uid": "2026-12-30:D2",
@@ -25599,7 +25628,9 @@
      "odds": 1.95,
      "fair": 2.09,
      "min_sts": 2.37,
-     "edge": -0.0671
+     "edge": -0.0671,
+     "result": "2:2",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-30:man_united-sunderland",
@@ -25613,7 +25644,9 @@
      "odds": 2.48,
      "fair": 2.57,
      "min_sts": 2.92,
-     "edge": -0.0378
+     "edge": -0.0378,
+     "result": "2:0",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-30:aston_villa-liverpool",
@@ -25627,7 +25660,9 @@
      "odds": 2.41,
      "fair": 2.59,
      "min_sts": 2.94,
-     "edge": -0.0682
+     "edge": -0.0682,
+     "result": "2:5",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-30:crystal_palace-bournemouth",
@@ -25641,7 +25676,9 @@
      "odds": 1.97,
      "fair": 2.12,
      "min_sts": 2.41,
-     "edge": -0.0738
+     "edge": -0.0738,
+     "result": "0:2",
+     "won": true
     },
     {
      "match_id": "EPL:2026-12-30:fulham-arsenal",
@@ -25655,7 +25692,9 @@
      "odds": 2.59,
      "fair": 2.74,
      "min_sts": 3.11,
-     "edge": -0.0563
+     "edge": -0.0563,
+     "result": "1:2",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-30:ipswich-chelsea",
@@ -25669,7 +25708,9 @@
      "odds": 2.21,
      "fair": 2.4,
      "min_sts": 2.73,
-     "edge": -0.0778
+     "edge": -0.0778,
+     "result": "0:4",
+     "won": false
     },
     {
      "match_id": "EPL:2026-12-30:coventry-brentford",
@@ -25683,13 +25724,16 @@
      "odds": 2.11,
      "fair": 2.31,
      "min_sts": 2.62,
-     "edge": -0.0853
+     "edge": -0.0853,
+     "result": "1:3",
+     "won": false
     }
    ],
    "odds": 277.3,
    "p": 0.0022320505753447933,
    "stake": 2.0,
-   "status": "pending"
+   "status": "lost",
+   "settled_at": "2026-12-30T23:21:55.320612+00:00"
   }
  ],
  "predictions": [
@@ -35602,7 +35646,10 @@
     "O2.5": 0.6027,
     "U2.5": 0.3973
    },
-   "result": null
+   "result": [
+    1,
+    3
+   ]
   },
   {
    "match_id": "EPL:2026-12-30:crystal_palace-bournemouth",
@@ -35625,7 +35672,10 @@
     "O2.5": 0.5426,
     "U2.5": 0.4574
    },
-   "result": null
+   "result": [
+    0,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-30:fulham-arsenal",
@@ -35648,7 +35698,10 @@
     "O2.5": 0.5064,
     "U2.5": 0.4936
    },
-   "result": null
+   "result": [
+    1,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-30:man_united-sunderland",
@@ -35671,7 +35724,10 @@
     "O2.5": 0.5544,
     "U2.5": 0.4456
    },
-   "result": null
+   "result": [
+    2,
+    0
+   ]
   },
   {
    "match_id": "EPL:2026-12-30:newcastle-nottm_forest",
@@ -35694,7 +35750,10 @@
     "O2.5": 0.5252,
     "U2.5": 0.4748
    },
-   "result": null
+   "result": [
+    2,
+    2
+   ]
   },
   {
    "match_id": "EPL:2026-12-30:aston_villa-liverpool",
@@ -35717,7 +35776,10 @@
     "O2.5": 0.6862,
     "U2.5": 0.3138
    },
-   "result": null
+   "result": [
+    2,
+    5
+   ]
   },
   {
    "match_id": "EPL:2026-12-30:ipswich-chelsea",
@@ -35740,7 +35802,10 @@
     "O2.5": 0.5288,
     "U2.5": 0.4712
    },
-   "result": null
+   "result": [
+    0,
+    4
+   ]
   }
  ]
 }
