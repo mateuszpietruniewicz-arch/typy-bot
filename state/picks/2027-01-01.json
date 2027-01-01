@@ -1,0 +1,967 @@
+{
+ "singles": [
+  {
+   "id": "S1",
+   "type": "single (bez przewagi)",
+   "value": false,
+   "legs": [
+    {
+     "match_id": "EPL:2027-01-01:leeds-everton",
+     "league": "EPL",
+     "home": "Leeds",
+     "away": "Everton",
+     "kickoff": "2027-01-01T20:00:00+00:00",
+     "market": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.528,
+     "odds": 1.77,
+     "fair": 1.89,
+     "min_sts": 2.15,
+     "edge": -0.0633
+    }
+   ],
+   "p": 0.528,
+   "odds": 1.77,
+   "payout": 15.58,
+   "stake": 10,
+   "ev": -1.78,
+   "ev_pct": -0.1776,
+   "one_in": 1.9
+  }
+ ],
+ "combos": [],
+ "long": [],
+ "long_skipped": {
+  "D3": "tylko 1 meczów z prawdziwymi kursami (potrzeba co najmniej 15)"
+ },
+ "matches": [
+  {
+   "id": "EPL:2027-01-01:leeds-everton",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "flag": "🏴",
+   "kickoff": "2027-01-01T20:00:00+00:00",
+   "time_unknown": false,
+   "home": "Leeds",
+   "away": "Everton",
+   "lambdas": [
+    1.44,
+    0.847
+   ],
+   "lambdas_raw": [
+    1.44,
+    0.847
+   ],
+   "lineup": null,
+   "why": [],
+   "probs": {
+    "1": 0.4949,
+    "X": 0.2995,
+    "2": 0.2056,
+    "1X": 0.7944,
+    "X2": 0.5051,
+    "12": 0.7005,
+    "O0.5": 0.8831,
+    "U0.5": 0.1169,
+    "O1.5": 0.6815,
+    "U1.5": 0.3185,
+    "O2.5": 0.4005,
+    "U2.5": 0.5995,
+    "O3.5": 0.198,
+    "U3.5": 0.802,
+    "O4.5": 0.0822,
+    "U4.5": 0.9178,
+    "BTTS": 0.4513,
+    "BTTS_NO": 0.5487
+   },
+   "top_scores": [
+    [
+     0.139,
+     "1:1"
+    ],
+    [
+     0.131,
+     "1:0"
+    ],
+    [
+     0.117,
+     "0:0"
+    ],
+    [
+     0.105,
+     "2:0"
+    ],
+    [
+     0.089,
+     "2:1"
+    ]
+   ],
+   "market_probs": {
+    "1": 0.5316,
+    "X": 0.2673,
+    "2": 0.2011,
+    "1X": 0.7989,
+    "X2": 0.4684,
+    "12": 0.7327,
+    "O2.5": 0.4407,
+    "U2.5": 0.5593
+   },
+   "odds_h": 1.8291666666666668,
+   "odds_d": 3.52875,
+   "odds_a": 4.632916666666667,
+   "odds_o25": 2.119285714285714,
+   "odds_u25": 1.7035714285714285,
+   "max_h": 1.9,
+   "max_d": 3.7,
+   "max_a": 5.0,
+   "pin_h": 1.85,
+   "pin_d": 3.6,
+   "pin_a": 4.76,
+   "n_books": 25,
+   "absences": {
+    "home": [],
+    "away": []
+   },
+   "news": {
+    "home": [
+     {
+      "title": "Farke signs new Leeds contract",
+      "link": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+      "summary": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
+      "published": "2026-12-31T14:00:00+00:00",
+      "source": "SkySports | News",
+      "injury": false
+     },
+     {
+      "title": "Farke signs new Leeds deal until 2029",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "published": "2026-12-31T13:59:50+00:00",
+      "source": "BBC Sport",
+      "injury": false
+     },
+     {
+      "title": "Five-star Leeds thrash Hull to move into top four",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "published": "2026-12-29T22:29:08+00:00",
+      "source": "BBC Sport",
+      "injury": false
+     }
+    ],
+    "away": [
+     {
+      "title": "Klub z Premier League gotów wpłacić klauzulę wykupu napastnika. Piłka po jego stronie",
+      "link": "https://weszlo.com/klub-z-premier-league-wplacil-klauzule-wykupu-napastnika-pilka-po-jego-stronie",
+      "summary": "  Zimowe okno transferowe tuż, tuż, w związku z czym zaczyna spływać coraz więcej konkretnych informacji o potencjalnych ruchach między klubami. Jedna z nich pochodzi z Anglii &#8211; David Ornstein informuje bowiem, że Everton jest zdecydowany na sprowadzenie Roberto Fernandeza z Espanyolu.   \n Roberto Fernandez rozgrywa świetny sezon w barwach Espanyolu. W 18 meczach we wszystkich rozgrywkach Hi",
+      "published": "2026-12-31T20:50:22+00:00",
+      "source": "weszlo.com",
+      "injury": false
+     },
+     {
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+      "published": "2026-12-31T20:03:49+00:00",
+      "source": "BBC Sport",
+      "injury": false
+     },
+     {
+      "title": "Everton aiming to have new owners by summer 2027",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+      "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+      "published": "2026-12-31T17:01:59+00:00",
+      "source": "BBC Sport",
+      "injury": false
+     },
+     {
+      "title": "Everton latest: Offer made for Espanyol striker",
+      "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "summary": "",
+      "published": "2026-12-31T17:00:00+00:00",
+      "source": "SkySports | News",
+      "injury": false
+     }
+    ]
+   },
+   "rest": {
+    "home": 3,
+    "away": 3
+   },
+   "source": "Dixon-Coles (gole + xG)",
+   "unknown": [],
+   "market_margin": 0.0459,
+   "options": [
+    {
+     "key": "1",
+     "label": "1 (gospodarz)",
+     "p": 0.528,
+     "p_model": 0.4949,
+     "p_market": 0.5316,
+     "odds_market": 1.83,
+     "odds_estimated": false,
+     "odds_sts_est": 1.77,
+     "fair": 1.89,
+     "min_sts": 2.15,
+     "edge": -0.0633,
+     "ev_after_tax": -0.1757,
+     "disagreement": -0.0367,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X",
+     "label": "X (remis)",
+     "p": 0.2705,
+     "p_model": 0.2995,
+     "p_market": 0.2673,
+     "odds_market": 3.53,
+     "odds_estimated": false,
+     "odds_sts_est": 3.42,
+     "fair": 3.7,
+     "min_sts": 4.2,
+     "edge": -0.074,
+     "ev_after_tax": -0.1851,
+     "disagreement": 0.0322,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "2",
+     "label": "2 (gość)",
+     "p": 0.2015,
+     "p_model": 0.2056,
+     "p_market": 0.2011,
+     "odds_market": 4.63,
+     "odds_estimated": false,
+     "odds_sts_est": 4.49,
+     "fair": 4.96,
+     "min_sts": 5.64,
+     "edge": -0.0944,
+     "ev_after_tax": -0.2031,
+     "disagreement": 0.0045,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.7985,
+     "p_model": 0.7944,
+     "p_market": 0.7989,
+     "odds_market": 1.19,
+     "odds_estimated": true,
+     "odds_sts_est": 1.16,
+     "fair": 1.25,
+     "min_sts": 1.42,
+     "edge": -0.0767,
+     "ev_after_tax": -0.1875,
+     "disagreement": -0.0045,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.472,
+     "p_model": 0.5051,
+     "p_market": 0.4684,
+     "odds_market": 2.03,
+     "odds_estimated": true,
+     "odds_sts_est": 1.97,
+     "fair": 2.12,
+     "min_sts": 2.41,
+     "edge": -0.0689,
+     "ev_after_tax": -0.1807,
+     "disagreement": 0.0367,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "12",
+     "label": "12",
+     "p": 0.7295,
+     "p_model": 0.7005,
+     "p_market": 0.7327,
+     "odds_market": 1.3,
+     "odds_estimated": true,
+     "odds_sts_est": 1.26,
+     "fair": 1.37,
+     "min_sts": 1.56,
+     "edge": -0.0802,
+     "ev_after_tax": -0.1906,
+     "disagreement": -0.0322,
+     "verified": true,
+     "pickable": true,
+     "calibrating": false
+    },
+    {
+     "key": "O1.5",
+     "label": "Powyżej 1.5 gola",
+     "p": 0.6815,
+     "p_model": 0.6815,
+     "p_market": null,
+     "odds_market": 1.37,
+     "odds_estimated": true,
+     "odds_sts_est": 1.33,
+     "fair": 1.47,
+     "min_sts": 1.67,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U1.5",
+     "label": "Poniżej 1.5 gola",
+     "p": 0.3185,
+     "p_model": 0.3185,
+     "p_market": null,
+     "odds_market": 2.93,
+     "odds_estimated": true,
+     "odds_sts_est": 2.85,
+     "fair": 3.14,
+     "min_sts": 3.57,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O2.5",
+     "label": "Powyżej 2.5 gola",
+     "p": 0.4367,
+     "p_model": 0.4005,
+     "p_market": 0.4407,
+     "odds_market": 2.12,
+     "odds_estimated": false,
+     "odds_sts_est": 2.06,
+     "fair": 2.29,
+     "min_sts": 2.6,
+     "edge": -0.1023,
+     "ev_after_tax": -0.21,
+     "disagreement": -0.0402,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U2.5",
+     "label": "Poniżej 2.5 gola",
+     "p": 0.5633,
+     "p_model": 0.5995,
+     "p_market": 0.5593,
+     "odds_market": 1.7,
+     "odds_estimated": false,
+     "odds_sts_est": 1.65,
+     "fair": 1.78,
+     "min_sts": 2.02,
+     "edge": -0.0692,
+     "ev_after_tax": -0.1809,
+     "disagreement": 0.0402,
+     "verified": true,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "O3.5",
+     "label": "Powyżej 3.5 gola",
+     "p": 0.198,
+     "p_model": 0.198,
+     "p_market": null,
+     "odds_market": 4.72,
+     "odds_estimated": true,
+     "odds_sts_est": 4.58,
+     "fair": 5.05,
+     "min_sts": 5.74,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "U3.5",
+     "label": "Poniżej 3.5 gola",
+     "p": 0.802,
+     "p_model": 0.802,
+     "p_market": null,
+     "odds_market": 1.17,
+     "odds_estimated": true,
+     "odds_sts_est": 1.13,
+     "fair": 1.25,
+     "min_sts": 1.42,
+     "edge": -0.0935,
+     "ev_after_tax": -0.2022,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS",
+     "label": "Obie strzelą: TAK",
+     "p": 0.4513,
+     "p_model": 0.4513,
+     "p_market": null,
+     "odds_market": 2.09,
+     "odds_estimated": true,
+     "odds_sts_est": 2.03,
+     "fair": 2.22,
+     "min_sts": 2.52,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    },
+    {
+     "key": "BTTS_NO",
+     "label": "Obie strzelą: NIE",
+     "p": 0.5487,
+     "p_model": 0.5487,
+     "p_market": null,
+     "odds_market": 1.72,
+     "odds_estimated": true,
+     "odds_sts_est": 1.67,
+     "fair": 1.82,
+     "min_sts": 2.07,
+     "edge": -0.0849,
+     "ev_after_tax": -0.1947,
+     "disagreement": null,
+     "verified": false,
+     "pickable": false,
+     "calibrating": true
+    }
+   ]
+  }
+ ],
+ "generated": "2027-01-01T10:08:08.620957+00:00",
+ "models": {
+  "EPL": {
+   "n": 940,
+   "home_adv": 0.16,
+   "rho": -0.124,
+   "avg_goals": 2.81,
+   "last": "2026-12-30",
+   "table": [
+    [
+     "Arsenal",
+     0.792
+    ],
+    [
+     "Man City",
+     0.624
+    ],
+    [
+     "Brighton",
+     0.515
+    ],
+    [
+     "Liverpool",
+     0.444
+    ],
+    [
+     "Brentford",
+     0.344
+    ],
+    [
+     "Leeds",
+     0.32
+    ],
+    [
+     "Chelsea",
+     0.254
+    ],
+    [
+     "Aston Villa",
+     0.242
+    ],
+    [
+     "Bournemouth",
+     0.193
+    ],
+    [
+     "Newcastle",
+     0.19
+    ],
+    [
+     "Hull",
+     0.119
+    ],
+    [
+     "Man United",
+     0.079
+    ],
+    [
+     "Nott'm Forest",
+     0.075
+    ],
+    [
+     "Tottenham",
+     -0.006
+    ],
+    [
+     "Everton",
+     -0.051
+    ],
+    [
+     "Fulham",
+     -0.133
+    ],
+    [
+     "Sunderland",
+     -0.151
+    ],
+    [
+     "Crystal Palace",
+     -0.215
+    ],
+    [
+     "Coventry",
+     -0.551
+    ],
+    [
+     "Ipswich",
+     -0.645
+    ]
+   ]
+  },
+  "LALIGA": {
+   "n": 932,
+   "home_adv": 0.233,
+   "rho": -0.054,
+   "avg_goals": 2.82,
+   "last": "2026-12-21",
+   "table": [
+    [
+     "Barcelona",
+     1.153
+    ],
+    [
+     "Real Madrid",
+     0.973
+    ],
+    [
+     "Ath Madrid",
+     0.601
+    ],
+    [
+     "Villarreal",
+     0.479
+    ],
+    [
+     "Betis",
+     0.277
+    ],
+    [
+     "Ath Bilbao",
+     0.234
+    ],
+    [
+     "Sevilla",
+     0.088
+    ],
+    [
+     "Celta",
+     0.075
+    ],
+    [
+     "Alaves",
+     0.045
+    ],
+    [
+     "Sociedad",
+     -0.009
+    ],
+    [
+     "Espanol",
+     -0.013
+    ],
+    [
+     "Valencia",
+     -0.071
+    ],
+    [
+     "Vallecano",
+     -0.072
+    ],
+    [
+     "Elche",
+     -0.123
+    ],
+    [
+     "Levante",
+     -0.153
+    ],
+    [
+     "La Coruna",
+     -0.172
+    ],
+    [
+     "Osasuna",
+     -0.176
+    ],
+    [
+     "Getafe",
+     -0.303
+    ],
+    [
+     "Santander",
+     -0.321
+    ],
+    [
+     "Malaga",
+     -0.742
+    ]
+   ]
+  },
+  "SERIEA": {
+   "n": 920,
+   "home_adv": 0.115,
+   "rho": 0.033,
+   "avg_goals": 2.7,
+   "last": "2026-12-20",
+   "table": [
+    [
+     "Inter",
+     0.782
+    ],
+    [
+     "Roma",
+     0.723
+    ],
+    [
+     "Como",
+     0.595
+    ],
+    [
+     "Juventus",
+     0.527
+    ],
+    [
+     "Milan",
+     0.512
+    ],
+    [
+     "Napoli",
+     0.478
+    ],
+    [
+     "Lazio",
+     0.468
+    ],
+    [
+     "Atalanta",
+     0.35
+    ],
+    [
+     "Bologna",
+     0.206
+    ],
+    [
+     "Frosinone",
+     0.195
+    ],
+    [
+     "Fiorentina",
+     -0.085
+    ],
+    [
+     "Torino",
+     -0.11
+    ],
+    [
+     "Sassuolo",
+     -0.15
+    ],
+    [
+     "Udinese",
+     -0.197
+    ],
+    [
+     "Genoa",
+     -0.21
+    ],
+    [
+     "Monza",
+     -0.216
+    ],
+    [
+     "Cagliari",
+     -0.271
+    ],
+    [
+     "Parma",
+     -0.405
+    ],
+    [
+     "Lecce",
+     -0.501
+    ],
+    [
+     "Venezia",
+     -0.532
+    ]
+   ]
+  },
+  "BUNDES": {
+   "n": 738,
+   "home_adv": 0.238,
+   "rho": -0.054,
+   "avg_goals": 3.31,
+   "last": "2026-12-20",
+   "table": [
+    [
+     "Bayern Munich",
+     1.033
+    ],
+    [
+     "Dortmund",
+     0.597
+    ],
+    [
+     "Leverkusen",
+     0.511
+    ],
+    [
+     "RB Leipzig",
+     0.389
+    ],
+    [
+     "Stuttgart",
+     0.25
+    ],
+    [
+     "Freiburg",
+     0.222
+    ],
+    [
+     "Hoffenheim",
+     0.096
+    ],
+    [
+     "Elversberg",
+     0.075
+    ],
+    [
+     "Ein Frankfurt",
+     0.041
+    ],
+    [
+     "Augsburg",
+     0.025
+    ],
+    [
+     "Mainz",
+     0.004
+    ],
+    [
+     "FC Koln",
+     -0.017
+    ],
+    [
+     "Paderborn",
+     -0.055
+    ],
+    [
+     "Werder Bremen",
+     -0.078
+    ],
+    [
+     "M'gladbach",
+     -0.213
+    ],
+    [
+     "Hamburg",
+     -0.303
+    ],
+    [
+     "Schalke 04",
+     -0.41
+    ],
+    [
+     "Union Berlin",
+     -0.434
+    ]
+   ]
+  },
+  "LIGUE1": {
+   "n": 738,
+   "home_adv": 0.199,
+   "rho": -0.012,
+   "avg_goals": 2.89,
+   "last": "2026-12-13",
+   "table": [
+    [
+     "Paris SG",
+     0.952
+    ],
+    [
+     "Marseille",
+     0.434
+    ],
+    [
+     "Lens",
+     0.412
+    ],
+    [
+     "Lyon",
+     0.344
+    ],
+    [
+     "Lille",
+     0.337
+    ],
+    [
+     "Monaco",
+     0.282
+    ],
+    [
+     "Paris FC",
+     0.28
+    ],
+    [
+     "Rennes",
+     0.202
+    ],
+    [
+     "Lorient",
+     0.179
+    ],
+    [
+     "Strasbourg",
+     0.142
+    ],
+    [
+     "Toulouse",
+     0.124
+    ],
+    [
+     "Nice",
+     0.055
+    ],
+    [
+     "Brest",
+     0.045
+    ],
+    [
+     "Le Mans",
+     -0.107
+    ],
+    [
+     "Auxerre",
+     -0.171
+    ],
+    [
+     "Troyes",
+     -0.322
+    ],
+    [
+     "Le Havre",
+     -0.339
+    ],
+    [
+     "Angers",
+     -0.495
+    ]
+   ]
+  },
+  "EKSTRA": {
+   "n": 774,
+   "home_adv": 0.243,
+   "rho": -0.09,
+   "avg_goals": 2.82,
+   "last": "2026-12-17",
+   "table": [
+    [
+     "Lech Poznan",
+     0.581
+    ],
+    [
+     "Gornik Zabrze",
+     0.356
+    ],
+    [
+     "Legia",
+     0.351
+    ],
+    [
+     "GKS Katowice",
+     0.261
+    ],
+    [
+     "Rakow",
+     0.252
+    ],
+    [
+     "Jagiellonia",
+     0.228
+    ],
+    [
+     "Pogon Szczecin",
+     0.189
+    ],
+    [
+     "Piast Gliwice",
+     0.149
+    ],
+    [
+     "Wisla",
+     0.065
+    ],
+    [
+     "Zaglebie",
+     0.038
+    ],
+    [
+     "Widzew Lodz",
+     0.035
+    ],
+    [
+     "Cracovia",
+     -0.048
+    ],
+    [
+     "Motor Lublin",
+     -0.09
+    ],
+    [
+     "Korona Kielce",
+     -0.104
+    ],
+    [
+     "Wisla Plock",
+     -0.205
+    ],
+    [
+     "Radomiak Radom",
+     -0.227
+    ],
+    [
+     "Wieczysta Krakow",
+     -0.251
+    ],
+    [
+     "Slask Wroclaw",
+     -0.271
+    ]
+   ]
+  }
+ },
+ "bridge_k": 0.0,
+ "day": "2027-01-01",
+ "kind": "daily",
+ "message": "🎯 <b>Typy · pt 01.01</b>\nMecze w analizie: 1\n\n<b>SINGLE</b> (graj tylko, gdy kurs STS ≥ „opłaca się od”)\n<code>S1</code> pt 21:00 🏴 Leeds – Everton: <b>1 (gospodarz)</b> (53%, ~1.77)\n     przewaga -6.3% · fair 1.89 · opłaca się od <b>2.15</b>\n<i>Dziś brak wyraźnej przewagi – to typy najbliżej wartości. Graj tylko, gdy STS da „opłaca się od”.</i>\n<code>D3</code> szalona: dziś nie ma – tylko 1 meczów z prawdziwymi kursami (potrzeba co najmniej 15).\n\nZapisz zagrany: /zagrane ID stawka kurs\n📊 <a href=\"https://mateuszpietruniewicz-arch.github.io/typy-bot/\">Pełna analiza meczów</a>"
+}
