@@ -4,7 +4,7 @@
   "LALIGA:2026-11-22:santander-sociedad",
   "LIGUE1:2026-11-07:paris_sg-troyes"
  ],
- "daily_done": "2027-01-01",
+ "daily_done": "2027-01-02",
  "preview_done": "2027-01-01",
  "prematch_sent": [
   "BUNDES:2026-11-06:hamburg-mgladbach",
@@ -47,6 +47,11 @@
   "EPL:2026-12-29:hull-leeds",
   "EPL:2026-12-29:tottenham-brighton",
   "EPL:2027-01-01:leeds-everton",
+  "EPL:2027-01-02:arsenal-ipswich",
+  "EPL:2027-01-02:brentford-crystal_palace",
+  "EPL:2027-01-02:liverpool-coventry",
+  "EPL:2027-01-02:nottm_forest-fulham",
+  "EPL:2027-01-02:sunderland-hull",
   "LALIGA:2026-11-07:osasuna-ath_bilbao",
   "LALIGA:2026-11-08:celta-levante",
   "LALIGA:2026-11-08:villarreal-getafe",
@@ -75,6 +80,8 @@
   "SERIEA:2026-12-19:roma-juventus",
   "SERIEA:2026-12-20:fiorentina-bologna",
   "SERIEA:2026-12-20:genoa-udinese",
+  "SERIEA:2027-01-02:fiorentina-lazio",
+  "SERIEA:2027-01-02:torino-venezia",
   "UCL:2026-11-24:fk_bod_glimt-lask_linz",
   "UCL:2026-11-24:galatasaray-aston_villa"
  ]
