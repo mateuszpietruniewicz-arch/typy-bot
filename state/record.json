@@ -26521,13 +26521,16 @@
      "odds": 1.77,
      "fair": 1.89,
      "min_sts": 2.15,
-     "edge": -0.0633
+     "edge": -0.0633,
+     "result": "3:1",
+     "won": true
     }
    ],
    "odds": 1.77,
    "p": 0.528,
    "stake": 10,
-   "status": "pending"
+   "status": "won",
+   "settled_at": "2027-01-02T05:24:35.203242+00:00"
   },
   {
    "uid": "2027-01-01:WS1",
@@ -37390,7 +37393,10 @@
     "O2.5": 0.4616,
     "U2.5": 0.5384
    },
-   "result": null
+   "result": [
+    3,
+    1
+   ]
   },
   {
    "match_id": "SERIEA:2027-01-02:cagliari-genoa",
